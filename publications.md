@@ -10,9 +10,9 @@ permalink: /publications/
 
 ## Journal articles and preprints
 
-Vengrovski, G., & Gardner, T. J. (2026, September 25). A Vision-Language Model as a Teacher for Bird Vocalization Detection. *bioRxiv* [Preprint]. <em class="submission-status">in submission</em> · [doi:10.64898/2026.09.23.753955](https://doi.org/10.64898/2026.09.23.753955)
+Vengrovski, G., & Gardner, T. J. (2026). SongMAE: A bioacoustic encoder for birdsong. *Transactions on Machine Learning Research (TMLR)*. [OpenReview](https://openreview.net/forum?id=MpqPwI6BRs) · [bioRxiv preprint](https://doi.org/10.64898/2026.08.17.745361)
 
-Vengrovski, G., & Gardner, T. J. (2026, August 21). SongMAE: A bioacoustic encoder for birdsong. *bioRxiv* [Preprint]. <em class="submission-status">in submission</em> · [doi:10.64898/2026.08.17.745361](https://doi.org/10.64898/2026.08.17.745361)
+Vengrovski, G., & Gardner, T. J. (2026, September 25). A Vision-Language Model as a Teacher for Bird Vocalization Detection. *bioRxiv* [Preprint]. <em class="submission-status">in submission</em> · [doi:10.64898/2026.09.23.753955](https://doi.org/10.64898/2026.09.23.753955)
 
 Hulsey-Vincent, M. R., Vengrovski, G. J., Sova, E., & Gardner, T. J. (2026, July 13). Lesions Involving Medial Anterior Forebrain Pathway Circuitry Destabilize Phrase Timing in Adult Canary Song. *bioRxiv* [Preprint]. <em class="submission-status">in submission</em> · [doi:10.64898/2026.07.11.737998](https://doi.org/10.64898/2026.07.11.737998)
 
