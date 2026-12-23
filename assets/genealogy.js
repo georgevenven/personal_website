@@ -747,54 +747,159 @@
     for (const n of visible) rowOf.set(n.id, n.tier === 'context' ? (n.generation || 0) + 1 : (n.generation || 0));
     const rowKeys = Array.from(new Set(visible.map(n => rowOf.get(n.id)))).sort((a, b) => a - b);
 
-    const CARD_W = 216, CARD_H = 66, GAP_X = 22, GAP_Y = 58, LEFT_G = 128, TOP_P = 24;
-    const pos = new Map();
-    let maxW = 900;
+    const CARD_W = 216, CARD_H = 66, GAP_X = 22, GAP_Y = 78, LEFT_G = 128, TOP_P = 24;
+    const COUPLE_GAP = 40, FAMILY_GAP = 56;
 
-    // First pass: lay out each row cleanly centered
-    const rowLists = rowKeys.map(rk => {
-      const list = visible.filter(n => rowOf.get(n.id) === rk);
-      list.sort((a, b) => {
-        const bp = br => br === 'paternal' ? 0 : (br === 'bukantas' ? 0 : 1);
-        if (bp(a.branch) !== bp(b.branch)) return bp(a.branch) - bp(b.branch);
-        return (direct.has(a.id) ? 0 : 1) - (direct.has(b.id) ? 0 : 1);
+    // Families: visible people who share exactly the same parents (father listed first)
+    const parentsOf = new Map();
+    for (const e of visEdges) {
+      if (e.kind !== 'parent' || rowOf.get(e.source) <= rowOf.get(e.target)) continue;
+      if (!parentsOf.has(e.target)) parentsOf.set(e.target, []);
+      parentsOf.get(e.target).push(e.source);
+    }
+    const famKey = id => (parentsOf.get(id) || []).slice().sort().join('+');
+    const families = new Map();
+    for (const n of visible) {
+      const key = famKey(n.id);
+      if (!key) continue;
+      if (!families.has(key)) families.set(key, { parents: parentsOf.get(n.id), children: [] });
+      families.get(key).children.push(n.id);
+    }
+    // People tied to someone in their own row only by an unproven link stand next to them
+    const besides = visEdges.filter(e => e.kind === 'candidate' && rowOf.get(e.source) === rowOf.get(e.target));
+
+    // A block is a set of placed cards plus its left and right edge in every row
+    const placed = new Set();
+    const shift = (b, dx) => {
+      b.x.forEach((v, k) => b.x.set(k, v + dx));
+      b.span.forEach(v => { v[0] += dx; v[1] += dx; });
+    };
+    const absorb = (a, b) => {
+      b.x.forEach((v, k) => a.x.set(k, v));
+      b.span.forEach((v, r) => {
+        const o = a.span.get(r);
+        a.span.set(r, o ? [Math.min(o[0], v[0]), Math.max(o[1], v[1])] : v.slice());
       });
-      return { rk, list, w: list.length * CARD_W + Math.max(0, list.length - 1) * GAP_X };
-    });
-    for (const r of rowLists) maxW = Math.max(maxW, LEFT_G + r.w + 48);
+    };
+    const putRight = (a, b, coupleRow) => {
+      let dx = -Infinity;
+      b.span.forEach((v, r) => {
+        const o = a.span.get(r);
+        if (o) dx = Math.max(dx, o[1] - v[0] + (r === coupleRow ? COUPLE_GAP : FAMILY_GAP));
+      });
+      if (dx === -Infinity) a.span.forEach(o => b.span.forEach(v => { dx = Math.max(dx, o[1] - v[0] + FAMILY_GAP); }));
+      shift(b, dx);
+      absorb(a, b);
+    };
 
-    const totalH = TOP_P + rowLists.length * (CARD_H + GAP_Y) + 40;
+    // Brothers and sisters side by side, with the ancestor nearest their spouse; parents centered below
+    const buildBlock = (id, side) => {
+      const fam = families.get(famKey(id));
+      const group = [id];
+      if (fam) for (const c of fam.children) if (c !== id && !placed.has(c)) group.push(c);
+      for (const e of besides) {
+        const at = group.indexOf(e.source);
+        if (at >= 0 && !group.includes(e.target) && !placed.has(e.target)) group.splice(at + 1, 0, e.target);
+      }
+      if (side === 'left') {
+        const rest = group.slice(1);
+        for (const e of besides) {
+          const a = rest.indexOf(e.source), b = rest.indexOf(e.target);
+          if (a >= 0 && b === a + 1) { rest[a] = e.target; rest[b] = e.source; }
+        }
+        group.splice(0, group.length, ...rest, id);
+      }
+      group.forEach(g => placed.add(g));
+      const block = { x: new Map(), span: new Map() };
+      group.forEach((g, k) => block.x.set(g, k * (CARD_W + GAP_X)));
+      const w = group.length * (CARD_W + GAP_X) - GAP_X;
+      block.span.set(rowOf.get(id), [0, w]);
+
+      const parents = fam ? fam.parents.filter(q2 => !placed.has(q2)) : [];
+      if (parents.length) {
+        const below = buildBlock(parents[0], parents.length > 1 ? 'left' : 'right');
+        for (const m of parents.slice(1)) if (!placed.has(m)) putRight(below, buildBlock(m, 'right'), rowOf.get(m));
+        const xs = parents.map(q2 => below.x.get(q2)).filter(v => v !== undefined);
+        const mid = (Math.min(...xs) + Math.max(...xs) + CARD_W) / 2;
+        const kids = fam.children.filter(c => block.x.has(c)).map(c => block.x.get(c));
+        shift(below, (Math.min(...kids) + Math.max(...kids) + CARD_W) / 2 - mid);
+        absorb(block, below);
+      }
+      return block;
+    };
+    const layout = buildBlock(rootId, 'right');
+
+    // Background records sit below the people they refer to; anyone left over goes to the end of the row
+    const refsOf = id => visEdges.filter(e => e.source === id && layout.x.has(e.target) && rowOf.get(e.target) < rowOf.get(id)).map(e => e.target);
+    const rest = visible.filter(n => !placed.has(n.id)).map(n => {
+      const xs = refsOf(n.id).map(r => layout.x.get(r));
+      return { n, want: xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : Infinity };
+    }).sort((a, b) => (a.want === b.want ? 0 : a.want - b.want));
+    for (const { n, want } of rest) {
+      const r = rowOf.get(n.id), o = layout.span.get(r);
+      const free = o ? o[1] + GAP_X : (want === Infinity ? 0 : want);
+      const x = want === Infinity ? free : Math.max(want, free);
+      layout.x.set(n.id, x);
+      layout.span.set(r, o ? [o[0], x + CARD_W] : [x, x + CARD_W]);
+    }
+
+    let minX = Infinity, maxX = -Infinity;
+    layout.span.forEach(v => { minX = Math.min(minX, v[0]); maxX = Math.max(maxX, v[1]); });
+    const maxW = Math.max(900, LEFT_G + (maxX - minX) + 48);
+    const offX = LEFT_G + (maxW - LEFT_G - 48 - (maxX - minX)) / 2 - minX;
+    const rowY = r => TOP_P + rowKeys.indexOf(r) * (CARD_H + GAP_Y);
+    const pos = new Map();
+    layout.x.forEach((x, id) => pos.set(id, { x: x + offX, y: rowY(rowOf.get(id)) }));
+
+    const totalH = TOP_P + rowKeys.length * (CARD_H + GAP_Y) + 40;
     els.pedCanvas.style.width = `${maxW}px`;
     els.pedCanvas.style.height = `${totalH}px`;
     els.pedEdges.setAttribute('width', String(maxW));
     els.pedEdges.setAttribute('height', String(totalH));
+    els.pedBands.innerHTML = rowKeys.map(r => `<div class="ft-ped-band" style="top:${rowY(r) - 18}px;height:${CARD_H + GAP_Y}px"><div class="ft-ped-band-label"><span class="ft-ped-band-num">${state.lang === 'ru' ? 'Пок.' : 'Gen'} ${r}</span></div></div>`).join('');
 
-    let bandsHtml = '';
-    rowLists.forEach((r, idx) => {
-      const y = TOP_P + idx * (CARD_H + GAP_Y);
-      const startX = LEFT_G + (maxW - LEFT_G - 48 - r.w) / 2;
-      bandsHtml += `<div class="ft-ped-band" style="top:${y - 18}px;height:${CARD_H + GAP_Y}px"><div class="ft-ped-band-label"><span class="ft-ped-band-num">${state.lang === 'ru' ? 'Пок.' : 'Gen'} ${r.rk}</span></div></div>`;
-      r.list.forEach((n, i) => {
-        pos.set(n.id, { x: startX + i * (CARD_W + GAP_X), y });
-      });
-    });
-    els.pedBands.innerHTML = bandsHtml;
-
+    // One line per family, with its own height and tint: couple → trunk → that couple's children only
+    const TINTS = ['#4f7a5b', '#b0653f', '#4a6f94', '#8a6d1f', '#7d5a86', '#2f7f80'];
+    const midX = id => pos.get(id).x + CARD_W / 2;
+    const famList = Array.from(families.entries())
+      .map(([key, f]) => ({ key, ...f, row: rowOf.get(f.children[0]), left: Math.min(...f.children.map(midX)) }))
+      .sort((a, b) => a.row - b.row || a.left - b.left);
     let edgeSvg = '';
+    const laneOf = new Map();
+    famList.forEach((f, idx) => {
+      const lane = laneOf.get(f.row) || 0;
+      laneOf.set(f.row, lane + 1);
+      const ps = f.parents.map(q2 => pos.get(q2)).sort((a, b) => a.x - b.x);
+      const kids = f.children.map(midX);
+      const top = pos.get(f.children[0]).y + CARD_H;
+      const busY = top + 22 + (lane % 3) * 16;
+      const first = ps[0], last = ps[ps.length - 1];
+      const trunkX = (first.x + last.x + CARD_W) / 2;
+      const trunkY = ps.length > 1 ? first.y + CARD_H / 2 : first.y;
+      let d = `M ${trunkX} ${trunkY} V ${busY} M ${Math.min(trunkX, ...kids)} ${busY} H ${Math.max(trunkX, ...kids)}`;
+      for (const k of kids) d += ` M ${k} ${busY} V ${top}`;
+      const color = TINTS[idx % TINTS.length];
+      edgeSvg += `<g data-family="${esc(f.key)}" fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round"><path d="${d}"/>`;
+      if (ps.length > 1) edgeSvg += `<path d="M ${first.x + CARD_W} ${trunkY} H ${last.x}" stroke-dasharray="4 4"/>`;
+      edgeSvg += '</g>';
+    });
+    // Unproven neighbors and background records: thin gray dots, never joined to a family line.
+    // Witness and godparent links are not kinship, so they are listed in the person's card only.
+    const ctxCount = new Map();
     for (const e of visEdges) {
+      if (e.kind !== 'candidate' && e.kind !== 'wildcard') continue;
       const a = pos.get(e.source), b = pos.get(e.target);
-      if (!a || !b) continue;
-      if (e.kind === 'spouse' && Math.abs(a.y - b.y) < 5) {
-        const x1 = Math.min(a.x, b.x) + CARD_W, x2 = Math.max(a.x, b.x);
-        const y = a.y + CARD_H / 2;
-        edgeSvg += `<line x1="${x1}" y1="${y}" x2="${x2}" y2="${y}" stroke="rgba(27,26,24,0.28)" stroke-width="1.5" stroke-dasharray="3 3"/>`;
+      let d;
+      if (a.y === b.y) {
+        d = `M ${Math.min(a.x, b.x) + CARD_W} ${a.y + CARD_H / 2} H ${Math.max(a.x, b.x)}`;
       } else {
-        const sx = a.x + CARD_W / 2, sy = a.y;
-        const tx = b.x + CARD_W / 2, ty = b.y + CARD_H;
-        const midY = (sy + ty) / 2;
-        const dash = e.kind === 'candidate' || e.kind === 'wildcard' ? ' stroke-dasharray="4 4"' : '';
-        edgeSvg += `<path d="M ${sx} ${sy} V ${midY} H ${tx} V ${ty}" fill="none" stroke="rgba(27,26,24,0.2)" stroke-width="1.4"${dash}/>`;
+        const refs = refsOf(e.source).sort((m, n) => pos.get(m).x - pos.get(n).x);
+        const k = ctxCount.get(e.source) || 0;
+        ctxCount.set(e.source, k + 1);
+        const sx = a.x + CARD_W * (refs.indexOf(e.target) + 1) / (refs.length + 1);
+        d = `M ${sx} ${a.y} V ${a.y - 24 - k * 12} H ${b.x + CARD_W / 2} V ${b.y + CARD_H}`;
       }
+      edgeSvg += `<path data-link="${esc(e.source)}" d="${d}" fill="none" stroke="rgba(27,26,24,0.38)" stroke-width="1.3" stroke-dasharray="1.5 4" stroke-linecap="round"/>`;
     }
     els.pedEdges.innerHTML = edgeSvg;
 
@@ -812,6 +917,13 @@
     els.pedNodes.querySelectorAll('[data-id]').forEach(btn => {
       btn.addEventListener('click', () => openDossier(btn.dataset.id));
     });
+
+    // Start each chart centered on its root person; keep the reader's place on re-render
+    const viewKey = `${compId}/${state.pedScope}`;
+    if (state.pedViewKey !== viewKey && els.pedScroll.clientWidth) {
+      state.pedViewKey = viewKey;
+      els.pedScroll.scrollLeft = els.pedCanvas.offsetLeft + midX(rootId) - els.pedScroll.clientWidth / 2;
+    }
   }
 
   /* ---------- Wildcards Grid ---------- */
