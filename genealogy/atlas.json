@@ -1,0 +1,2315 @@
+{
+  "meta": {
+    "updated": "2026-12-22",
+    "artifactCount": 56,
+    "storyCount": 18,
+    "placeCount": 20,
+    "chapterCount": 5
+  },
+  "artifacts": [
+    {
+      "id": "art-1713-narwoysz",
+      "year": 1713,
+      "date_en": "1713 (Oldest Original Scan)",
+      "date_ru": "1713 г. (старейший подлинный скан)",
+      "place_id": "sumskas",
+      "category": "document",
+      "title_en": "1713 Szumsk Dominican Opening Leaf — Kiena Narwoysz",
+      "title_ru": "Первый лист Шумской метрики 1713 г. — Нарвойши в Кене",
+      "summary_en": "The oldest original handwritten page in our archive (313 years old): Page 1 of the Szumsk Dominican baptismal book recording the Narwojsz clan in Kiena right beside Kołoboryszki.",
+      "summary_ru": "Самый древний рукописный документ в нашем архиве (313 лет): первая страница Шумской книги крещений с записью рода Нарвойш в Кене рядом с Колоборышками.",
+      "source_en": "Vilnius University Library (VUB01-000472323), Szumsk Baptisms 1713–1776, p. 1",
+      "source_ru": "Библиотека Вильнюсского университета (VUB01-000472323), метрики Шумска 1713–1776, с. 1",
+      "parsed_en": "1713 — Opening page of Szumsk Dominican parish baptisms recording the Narwoysz (Narwojsz) clan in Kiena — direct ancestral territory of Ewa Narwojsz (m. Jan Mikulicz 1825).",
+      "parsed_ru": "1713 г. — Первый лист метрик Шумского костёла, фиксирующий род Нарвойш в Кене — в округе Евы Нарвойш (брак с Яном Микуличем 1825 г.).",
+      "callouts": [],
+      "src": "/assets/genealogy/1713_szumsk_narwoysz.jpg",
+      "linkedNodeIds": [
+        "rukojnie-szumsk-1798-roots"
+      ]
+    },
+    {
+      "id": "art-1760-szumsk",
+      "year": 1760,
+      "date_en": "1760 (Latin Register)",
+      "date_ru": "1760 г. (латинская метрика)",
+      "place_id": "sumskas",
+      "category": "document",
+      "title_en": "1760 Szumsk Dominican Latin Baptismal Register (Kołoboryszki)",
+      "title_ru": "Латинская метрика Шумского доминиканского костёла (1760)",
+      "summary_en": "A baptism from Kołoboryszki in 1760: Agatha, daughter of Lawrence and Christina Chołchowski. Her godparents were Jacob Stankiewicz and Marianna Karwielowa. Pietrulewicz and Narwojsz appear on the same page, but in other entries and other villages. A shared surname and village, not a documented ancestor.",
+      "summary_ru": "Крещение в Колоборышках в 1760 году: Агата, дочь Лаврентия и Кристины Холховских. Крёстные – Якуб Станкевич и Марианна Карвелёва. Петрулевич и Нарвойш есть на той же странице, но в других записях и из других деревень. Совпадают фамилия и деревня, но родство не доказано.",
+      "source_en": "Vilnius University Library (VUB01-000472323), Szumsk Baptisms 1713–1776, p. 160",
+      "source_ru": "Библиотека Вильнюсского университета (VUB01-000472323), метрики Шумска 1713–1776, с. 160",
+      "parsed_en": "Entry no. 10, Kołoboryszki, January 27, 1760\n\"…baptisavi Agatham Patris Laurentii Chołchowski Matris Christinae… Patrini Jacobus Stankiewicz cum Marianna Karwielowa.\"",
+      "parsed_ru": "Запись № 10, Колоборышки, 27 января 1760 г.\n«…baptisavi Agatham Patris Laurentii Chołchowski Matris Christinae… Patrini Jacobus Stankiewicz cum Marianna Karwielowa».\nКрещена Агата, отец Лаврентий Холховский, мать Кристина; крёстные Якуб Станкевич и Марианна Карвелёва.",
+      "callouts": [
+        {
+          "x": 40,
+          "y": 24,
+          "zoom": 2.4,
+          "label_en": "Entry no. 10, Kołoboryszki",
+          "label_ru": "Запись № 10, Колоборышки",
+          "note_en": "Agatha Chołchowska; godparents Stankiewicz and Karwielowa.",
+          "note_ru": "Агата Холховская; крёстные Станкевич и Карвелёва."
+        }
+      ],
+      "src": "/assets/genealogy/1760_koloboryszki_chelchowska.jpg",
+      "linkedNodeIds": [
+        "rukojnie-szumsk-1798-roots"
+      ]
+    },
+    {
+      "id": "art-1874-piotr-magdalena",
+      "year": 1874,
+      "date_en": "May 12, 1874 (O.S.)",
+      "date_ru": "12 мая 1874 г. (ст. ст.)",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Marriage Act #17: Piotr Mikulewicz & Magdalena Chałkowska",
+      "title_ru": "Акт о браке № 17: Пётр Микулевич и Магдалена Халковская",
+      "summary_en": "Unlocks Generation 6: Piotr Mikulewicz (age 28, son of Jan & Ewa née Narwojsz) marries Magdalena Chałkowska (age 20, daughter of Dominik & Krystyna née Pietrulewicz) in Ławaryszki.",
+      "summary_ru": "Открывает 6-е поколение: Пётр Микулевич (28 лет, сын Ивана и Евы ур. Нарвойш) венчается с Магдаленой Халковской (20 лет, дочь Доминика и Кристины ур. Петрулевич).",
+      "source_en": "LVIA (Vilnius), Fond 1401, Inv. 1, Book 1, f. 79, Entry #17 · ePaveldas.lt",
+      "source_ru": "LVIA (Вильнюс), ф. 1401, оп. 1, д. 1, л. 79, запись № 17 · ePaveldas.lt",
+      "parsed_en": "ENTRY № 17 — May 12, 1874 (O.S.) · Ławaryszki RC Parish Church\nGroom: Piotr Mikulewicz (age 28, b. ~1846, Kołoboryszki), son of Jan Mikulewicz & Ewa née Narwojsz.\nBride: Magdalena Chałkowska (age 20, b. ~1854, Kołoboryszki), daughter of Dominik Chałkowski & Krystyna née Pietrulewicz.",
+      "parsed_ru": "ЗАПИСЬ № 17 — 12 мая 1874 г. (ст. ст.) · Лаваришский костёл\nЖених: Пётр Микулевич (28 лет, Колоборышки), сын Ивана и Евы ур. Нарвойш.\nНевеста: Магдалена Халковская (20 лет, Колоборышки), дочь Доминика и Кристины ур. Петрулевич.",
+      "callouts": [
+        {
+          "x": 48,
+          "y": 52,
+          "zoom": 2.3,
+          "label_en": "Four Gen-6 Ancestors Named",
+          "label_ru": "Указаны четверо предков 6-го поколения",
+          "note_en": "Jan Mikulewicz & Ewa Narwojsz; Dominik Chałkowski & Krystyna Pietrulewicz.",
+          "note_ru": "Иван Микулевич и Ева Нарвойш; Доминик Халковский и Кристина Петрулевич."
+        }
+      ],
+      "src": "/assets/genealogy/1874_marriage_Piotr_Mikulewicz_Magdalena_Chalkowska.jpg",
+      "linkedNodeIds": [
+        "piotr-mikulewicz",
+        "magdalena-chalkowska"
+      ]
+    },
+    {
+      "id": "art-1877-franciszka",
+      "year": 1877,
+      "date_en": "August 24, 1877 (O.S.)",
+      "date_ru": "24 августа 1877 г. (ст. ст.)",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Baptism #248: Franciszka Mikulewicz (Kołoboryszki)",
+      "title_ru": "Крещение № 248: Францишка Микулевич (Колоборышки)",
+      "summary_en": "Original baptism of George's 2nd great-grandmother Franciszka Mikulewicz, born Aug 24, 1877 in Kołoboryszki, with Ivan Cepuro and a maiden named Tekla Chałkowska as godparents.",
+      "summary_ru": "Подлинная запись о крещении прапрабабушки Францишки Микулевич, родившейся 24 авг. 1877 г. в Колоборышках; восприемники — девица Текля Халковская и Иван Цепуро.",
+      "source_en": "LVIA (Vilnius), Fond 1401, Inv. 1, Book 6, p. 35, Entry #248 · ePaveldas.lt",
+      "source_ru": "LVIA (Вильнюс), ф. 1401, оп. 1, д. 6, с. 35, запись № 248 · ePaveldas.lt",
+      "parsed_en": "ENTRY № 248 — Born Aug 24, 1877 (O.S.), Baptized Sept 18, 1877 · Kołoboryszki\nChild: Franciszka, daughter of peasants Piotr Mikulewicz and Magdalena née Chałkowska.\nGodparents: Ivan Cepuro and the maiden Tekla Chałkowska. Magdalena's sister Tekla had married on July 28, 1874, so this may be another Tekla or the priest's mistake.",
+      "parsed_ru": "ЗАПИСЬ № 248 — Род. 24 авг. 1877 (ст. ст.), крещена 18 сент. 1877 · Колоборышки\nМладенец: Францишка, дочь Петра Микулевича и Магдалены ур. Халковской.\nВосприемники: Иван Цепуро и девица Текля Халковская. Сестра Магдалены Текля вышла замуж ещё 28 июля 1874 г., так что это либо другая Текля, либо ошибка писаря.",
+      "callouts": [
+        {
+          "x": 48,
+          "y": 50,
+          "zoom": 2.4,
+          "label_en": "Franciszka · Aug 24, 1877",
+          "label_ru": "Францишка · 24 авг. 1877",
+          "note_en": "Gives her exact birth date and both parents.",
+          "note_ru": "Точная дата рождения и оба родителя."
+        }
+      ],
+      "src": "/assets/genealogy/1877_birth_Franciszka_Mikulewicz.jpg",
+      "linkedNodeIds": [
+        "franciszka-mikulewicz"
+      ]
+    },
+    {
+      "id": "art-1878-dominik-death",
+      "year": 1878,
+      "date_en": "September 18, 1878 (O.S.)",
+      "date_ru": "18 сентября 1878 г. (ст. ст.)",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Death Act #92: Dominik Chałkowski (Kołoboryszki, Age 60)",
+      "title_ru": "Акт о смерти № 92: Доминик Халковский (Колоборышки, 60 лет)",
+      "summary_en": "Original LVIA death record showing Dominik Chałkowski was born ~1818 and naming widow Krystyna née Pietrulewicz and daughters Rozalia, Magdalena, and Tekla.",
+      "summary_ru": "Подлинная запись о смерти Доминика Халковского (60 лет → род. ок. 1818), называющая вдову Кристину ур. Петрулевич и дочерей Розалию, Магдалену и Теклу.",
+      "source_en": "LVIA (Vilnius), Fond 1401, Inv. 1, Book 2, p. 78, Entry #92 · ePaveldas.lt",
+      "source_ru": "LVIA (Вильнюс), ф. 1401, оп. 1, д. 2, с. 78, запись № 92 · ePaveldas.lt",
+      "parsed_en": "ENTRY № 92 — Died Sept 18, 1878 (O.S.), zaścianek Kołoboryszki · Age 60 (b. ~1818)\nLeft widow Krystyna née Pietrulewicz and three daughters: Rozalia, Magdalena, and Tekla.",
+      "parsed_ru": "ЗАПИСЬ № 92 — Умер 18 сент. 1878 (ст. ст.), Колоборышки · 60 лет (род. ок. 1818)\nОставил вдову Кристину ур. Петрулевич и дочерей Розалию, Магдалену и Теклу.",
+      "callouts": [],
+      "src": "/assets/genealogy/portraits/1878_death_Dominik_Chalkowski_LVIA.jpg",
+      "linkedNodeIds": [
+        "dominik-krystyna-chalkowski"
+      ]
+    },
+    {
+      "id": "art-1882-crosses",
+      "year": 1882,
+      "date_en": "1882 (Premarital Examination)",
+      "date_ru": "1882 г. (предбрачный обыск)",
+      "place_id": "lavoriskes",
+      "category": "document",
+      "title_en": "Witnesses' crosses on an 1882 sheet",
+      "title_ru": "Крестики свидетелей на листе 1882 года",
+      "summary_en": "On this pre-marriage sheet from Ławaryszki the priest wrote the names, and crosses stand for witnesses who could not sign. One of them is Piotr Mikulewicz, probably our ancestor.",
+      "summary_ru": "На этом предбрачном листе из Лаваришек имена писал священник, а крестики стоят за тех, кто не умел писать. Один из свидетелей – Пётр Микулевич, вероятно, наш предок.",
+      "source_en": "LVIA (Vilnius), Fond 1401 · Ławaryszki Premarital Examination Register (1882)",
+      "source_ru": "LVIA (Вильнюс), ф. 1401 · Книга предбрачных обысков Лаваришского костёла (1882)",
+      "parsed_en": "Pre-marriage testimony, Ławaryszki parish, January 31, 1882.\nWitness: '+++ Piotr Mikulewicz', probably the father of Franciszka.",
+      "parsed_ru": "Предбрачные показания, Лаваришкский приход, 31 января 1882 года.\nСвидетель: «+++ Пётр Микулевич», вероятно, отец Францишки.",
+      "callouts": [
+        {
+          "x": 54,
+          "y": 62,
+          "zoom": 2.7,
+          "label_en": "Three crosses",
+          "label_ru": "Три крестика",
+          "note_en": "A mark in place of a signature.",
+          "note_ru": "Знак вместо подписи."
+        }
+      ],
+      "src": "/assets/genealogy/1882_premarital_Piotr_Mikulewicz_crosses.jpg",
+      "linkedNodeIds": [
+        "piotr-mikulewicz"
+      ]
+    },
+    {
+      "id": "art-1888-wincenty",
+      "year": 1888,
+      "date_en": "February 14, 1888 (O.S.)",
+      "date_ru": "14 февраля 1888 г. (ст. ст.)",
+      "place_id": "lavoriskes",
+      "category": "document",
+      "title_en": "Marriage no. 17: Wincenty Kondratowicz, probably an elder brother",
+      "title_ru": "Венчание № 17: Викентий Кондратович, вероятный старший брат",
+      "summary_en": "Wincenty of Mindyany married in Ławaryszki in 1888. His parents have the same names as Osip's, so he was probably Osip's elder brother.",
+      "summary_ru": "Викентий из Миндян обвенчался в Лаваришках в 1888 году. Его родителей зовут так же, как родителей Осипа, поэтому он, вероятно, старший брат Осипа.",
+      "source_en": "LVIA (Vilnius), Fond 1401, Inv. 1, Book 5, f. 191, Entry #17 · ePaveldas.lt",
+      "source_ru": "LVIA (Вильнюс), ф. 1401, оп. 1, д. 5, л. 191, запись № 17 · ePaveldas.lt",
+      "parsed_en": "ENTRY № 17 — February 14, 1888 (O.S.) · Ławaryszki RC Parish Church\nGroom: Peasant Wincenty Kondratowicz, age 24 (b. ~1864), of village Mindyany, Soly parish — son of Jan (Ivan) and Marianna née Pilecka Kondratowicz.\nBride: Urszula Wołkowicka, age 19, of zaścianek Ostatni Grosz.",
+      "parsed_ru": "ЗАПИСЬ № 17 — 14 февраля 1888 г. (ст. ст.) · Лаваришский костёл\nЖених: Викентий Кондратович, 24 лет, из дер. Миндзяны Сольского прихода — сын Ивана и Марианны из Пилецких.\nНевеста: Уршуля Волковицкая, 19 лет.",
+      "callouts": [
+        {
+          "x": 45,
+          "y": 48,
+          "zoom": 2.4,
+          "label_en": "Mindyany, Soly Parish",
+          "label_ru": "Дер. Миндзяны Сольского прихода",
+          "note_en": "Explicitly names village Mindyany & identical parents Jan and Marianna née Pilecka.",
+          "note_ru": "Указаны дер. Миндзяны и те же родители — Иван и Марианна ур. Пилецкая."
+        }
+      ],
+      "src": "/assets/genealogy/1888_wincenty_kondratowicz_marriage.jpg",
+      "linkedNodeIds": [
+        "wincenty-kondratowicz"
+      ]
+    },
+    {
+      "id": "art-1892-krystyna-death",
+      "year": 1892,
+      "date_en": "February 19, 1892 (O.S.)",
+      "date_ru": "19 февраля 1892 г. (ст. ст.)",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Death Act #72: Krystyna Chałkowska née Pietrulewicz (Tabolina)",
+      "title_ru": "Акт о смерти № 72: Кристина Казимировна Халковская ур. Петрулевич",
+      "summary_en": "Names her patronymic 'Kazimierzówna' (showing Gen-7 father Kazimierz Pietrulewicz) and shows she lived out her widowhood at daughter Magdalena's hamlet of Tabolina.",
+      "summary_ru": "Указывает отчество «Казимировна» (значит, её отца звали Казимир Петрулевич) и подтверждает проживание в застенке Таболина.",
+      "source_en": "LVIA (Vilnius), Fond 1401, Inv. 1, Book 10, p. 42, Entry #72 · ePaveldas.lt",
+      "source_ru": "LVIA (Вильнюс), ф. 1401, оп. 1, д. 10, с. 42, запись № 72 · ePaveldas.lt",
+      "parsed_en": "ENTRY № 72 — Died Feb 19, 1892 (O.S.), zaścianek Tabolina · recorded age 95\nWidow Krystyna Kazimierzówna Chałkowska (née Pietrulewicz), leaving daughters Rozalia, Magdalena, and Tekla.\nThe age is probably overstated: her daughter Tekla was then about 36.",
+      "parsed_ru": "ЗАПИСЬ № 72 — Умерла 19 февр. 1892 (ст. ст.), застенок Таболина · записано 95 лет\nВдова Кристина Казимировна Халковская (ур. Петрулевич), дочери Розалия, Магдалена, Текла.\nВозраст, скорее всего, преувеличен: дочери Текле было тогда около 36.",
+      "callouts": [],
+      "src": "/assets/genealogy/portraits/1892_death_Krystyna_Pietrulewicz_LVIA.jpg",
+      "linkedNodeIds": [
+        "dominik-krystyna-chalkowski"
+      ]
+    },
+    {
+      "id": "art-1895-marriage",
+      "year": 1895,
+      "date_en": "February 5, 1895 (O.S.)",
+      "date_ru": "5 февраля 1895 г. (ст. ст.)",
+      "place_id": "lavoriskes",
+      "category": "document",
+      "title_en": "Marriage Act #30: Osip Kondratowicz & Franciszka Mikulewicz",
+      "title_ru": "Акт о браке № 30: Осип Кондратович и Францишка Микулевич",
+      "summary_en": "The keystone church register connecting Belarus and Lithuania: peasant Osip (Józef) Kondratowicz of Polany volost (Soly parish, age 23) marries Franciszka Mikulewicz of Šumskas volost (Ławaryszki parish), naming all four parents.",
+      "summary_ru": "Ключевая метрическая запись, соединяющая Беларусь и Литву: крестьянин Полянской волости Осип Кондратович (Сольский приход, 23 года) венчается с крестьянкой Шумской волости Францишкой Микулевич, с указанием всех четырёх родителей.",
+      "source_en": "LVIA (Vilnius), Fond 1401, Inv. 1, Book 12, p. 34, Entry #30 · ePaveldas.lt",
+      "source_ru": "LVIA (Вильнюс), ф. 1401, оп. 1, д. 12, с. 34, запись № 30 · ePaveldas.lt",
+      "parsed_en": "ENTRY № 30 — February 5, 1895 (O.S. = Feb 17, 1895 N.S.) · Ławaryszki RC Parish Church\n• GROOM: Osip Kondratowicz, peasant of Polany volost, bachelor, age 23, parishioner of Soly Church — son of Jan (Ivan) & Maria née Pilecka Kondratowicz.\n• BRIDE: Franciszka Mikulewicz, peasant maiden of Šumskas volost, age 16 [actual 17] — daughter of Piotr & Magdalena née Chałkowska Mikulewicz.\n• WITNESSES: Jerzy Tworogan, Jan Pietrulewicz, Maciej Narwojsz, Józef Mackiewicz, Józef Zdanowicz, Jan Trajgis, Wincenty Pilecki.",
+      "parsed_ru": "ЗАПИСЬ № 30 — 5 февраля 1895 г. (ст. ст.) · Лаваришский костёл\n• ЖЕНИХ: Крестьянин Полянской волости Осип Кондратович, 23 лет, прихожанин Сольского костёла — сын Ивана и Марии из Пелецких.\n• НЕВЕСТА: Францишка Микулевич, девица Шумской волости — дочь Петра и Магдалены из Халковских Микулевичей.\n• СВИДЕТЕЛИ: Юрий Твороган, Иван Петрулевич, Мацей Нарвойш, Осип Мацкевич, Осип Зданович, Иван Трайгис, Викентий Пилецкий.",
+      "callouts": [
+        {
+          "x": 28,
+          "y": 42,
+          "zoom": 2.4,
+          "label_en": "Groom: Osip Kondratowicz (Soly parish)",
+          "label_ru": "Жених: Осип Кондратович",
+          "note_en": "Peasant of Polany volost, age 23, son of Ivan & Maria née Pilecka.",
+          "note_ru": "Крестьянин Полянской вол., 23 лет, сын Ивана и Марии ур. Пилецкой."
+        },
+        {
+          "x": 65,
+          "y": 54,
+          "zoom": 2.4,
+          "label_en": "Bride: Franciszka Mikulewicz",
+          "label_ru": "Невеста: Францишка Микулевич",
+          "note_en": "Daughter of Piotr Mikulewicz & Magdalena née Chałkowska.",
+          "note_ru": "Дочь Петра и Магдалены ур. Халковской Микулевичей."
+        },
+        {
+          "x": 60,
+          "y": 72,
+          "zoom": 2.5,
+          "label_en": "Seven witnesses",
+          "label_ru": "Семь свидетелей",
+          "note_en": "Three of them, Pietrulewicz, Narwojsz and Pilecki, share surnames with the two families.",
+          "note_ru": "У троих – Петрулевича, Нарвойша и Пилецкого – те же фамилии, что в двух семьях."
+        }
+      ],
+      "src": "/assets/genealogy/1895_marriage_Jozef_Kondratowicz_Franciszka_Mikulewicz.jpg",
+      "linkedNodeIds": [
+        "jozef-kondratowicz",
+        "franciszka-mikulewicz"
+      ]
+    },
+    {
+      "id": "art-1901-ivan-cert",
+      "year": 1901,
+      "date_en": "Jan 24, 1901 (dup. Mar 27, 1965)",
+      "date_ru": "24 янв. 1901 (повт. 27 мар. 1965)",
+      "place_id": "mindyany",
+      "category": "document",
+      "title_en": "Duplicate Birth Certificate of Ivan Iosifovich Kondratovich",
+      "title_ru": "Повторное свидетельство о рождении Ивана Иосифовича Кондратовича",
+      "summary_en": "The single photograph that launched the entire investigation. Issued March 27, 1965 by Smorgon ZAGS from Soly Catholic Church Entry #47 (Feb 10, 1901), right after the USSR's first kolkhoz old-age pension law took effect on January 1, 1965.",
+      "summary_ru": "Единственный снимок, с которого началось всё исследование. Выдано 27 марта 1965 г. Сморгонским бюро ЗАГС на основании записи № 47 Сольского костёла (10 февр. 1901 г.) — сразу после вступления в силу первого советского закона о пенсиях колхозникам.",
+      "source_en": "Family Archive · Soviet BSSR Form V-ПЯ № 217750 · Smorgon ZAGS / Soly RC Parish Entry #47",
+      "source_ru": "Семейный архив · Бланк БССР V-ПЯ № 217750 · Сморгонский ЗАГС / Сольский к/л, запись № 47",
+      "parsed_en": "BIRTH CERTIFICATE (Duplicate, V-ПЯ № 217750)\n\nCitizen: Kondratovich, Ivan Iosifovich\nBorn: January 24, 1901 (Old Style; Feb 6, 1901 N.S.)\nPlace of birth: village of Mindyany, Ostrovets District, Grodno Oblast\nOriginal entry: February 10, 1901, Entry No. 47\n\nPARENTS:\nFather: Kondratovich, Iosif · Mother: Kondratovich, Frantishka\nPlace of registration: Soly Roman Catholic Church (Сольский к/л)\nIssued by: Smorgon Bureau of ZAGS, March 27, 1965\n\nCENTER STAMP: Ostrovets ROVD, Grodno Oblast — Soviet passport ██ [number hidden] issued March 4, 1980 (so Ivan lived past age 79).",
+      "parsed_ru": "СВИДЕТЕЛЬСТВО О РОЖДЕНИИ (Повторное, V-ПЯ № 217750)\n\nГр. Кондратович Иван Иосифович · Родился: 24 января 1901 г.\nМесто рождения: с. Миндяны, Островецкий р-н, Гродненская обл.\nЗапись акта: 10 февраля 1901 года, запись № 47\n\nРОДИТЕЛИ: Кондратович Иосиф и Кондратович Франтишка\nМесто регистрации: Сольский к/л (Выдано Сморгонским бюро ЗАГС, 27 марта 1965 г.)\n\nШТАМП В ЦЕНТРЕ: Островецкий РОВД — выдан паспорт ██ [номер скрыт] от 4 марта 1980 г.",
+      "callouts": [
+        {
+          "x": 26,
+          "y": 24,
+          "zoom": 2.6,
+          "label_en": "Name: Ivan Iosifovich Kondratovich",
+          "label_ru": "Имя: Кондратович Иван Иосифович",
+          "note_en": "Born Jan 24, 1901 (O.S.) in village Mindyany, Ostrovets District.",
+          "note_ru": "Род. 24 января 1901 г. (ст. ст.) в д. Миндяны."
+        },
+        {
+          "x": 49,
+          "y": 27,
+          "zoom": 2.8,
+          "label_en": "1980 Passport Stamp",
+          "label_ru": "Штамп паспорта 1980 г.",
+          "note_en": "Ostrovets police issued a passport on March 4, 1980. The number is hidden.",
+          "note_ru": "Островецкий РОВД выдал паспорт 4 марта 1980 г. Номер скрыт."
+        },
+        {
+          "x": 75,
+          "y": 33,
+          "zoom": 2.6,
+          "label_en": "Parents: Iosif & Frantishka",
+          "label_ru": "Родители: Иосиф и Франтишка",
+          "note_en": "Registered at Soly Roman Catholic Church (Сольский к/л), Entry #47.",
+          "note_ru": "Зарегистрировано в Сольском костёле, запись № 47."
+        },
+        {
+          "x": 76,
+          "y": 63,
+          "zoom": 2.6,
+          "label_en": "Issued March 27, 1965",
+          "label_ru": "Выдано 27 марта 1965 г.",
+          "note_en": "Two months after the Jan 1, 1965 Soviet Kolkhoz Pension Law took effect.",
+          "note_ru": "Через 2 месяца после вступления закона о пенсиях колхозникам."
+        }
+      ],
+      "src": "/assets/genealogy/1965_birth_cert_Ivan_Iosifovich_Kondratovich_1901.jpg",
+      "linkedNodeIds": [
+        "ivan-iosifovich-kondratovich"
+      ]
+    },
+    {
+      "id": "art-1942-zenon-cert",
+      "year": 1942,
+      "date_en": "Nov 13, 1942 (issued 1957)",
+      "date_ru": "13 нояб. 1942 (выдано в 1957)",
+      "place_id": "stasiukiszki",
+      "category": "document",
+      "title_en": "Birth Certificate of Zenon Kondratovich",
+      "title_ru": "Свидетельство о рождении Зенона Кондратовича",
+      "summary_en": "Issued in Ostrovets in 1957 for Cheslav's younger brother. It names their mother Stanislava Kazimirovna, so her father was called Kazimir, and places the family at the Stasyukishki farmstead in 1942.",
+      "summary_ru": "Выдано в Островце в 1957 году младшему брату Чеслава. Мать записана Станиславой Казимировной, значит, её отца звали Казимир. Документ показывает, что в 1942 году семья жила на хуторе Стасюкишки.",
+      "source_en": "Family archive · Ostrovets civil registry, entry no. 313",
+      "source_ru": "Семейный архив · Островецкий ЗАГС, запись № 313",
+      "parsed_en": "Kondratovich, Zenon Ivanovich · born November 13, 1942\nPlace of birth: Stasyunishki, Ostrovets district\nFather: Kondratovich, Ivan Ivanovich (probably a mistake for Iosifovich)\nMother: Kondratovich, Stanislava Kazimirovna",
+      "parsed_ru": "Кондратович Зенон Иванович · родился 13 ноября 1942 года\nМесто рождения: Стасюнишки, Островецкий район\nОтец: Кондратович Иван Иванович (скорее всего, ошибка: Иосифович)\nМать: Кондратович Станислава Казимировна",
+      "callouts": [
+        {
+          "x": 29,
+          "y": 36,
+          "zoom": 2.5,
+          "label_en": "Date of birth",
+          "label_ru": "Дата рождения",
+          "note_en": "November 13, 1942.",
+          "note_ru": "13 ноября 1942 года."
+        },
+        {
+          "x": 42,
+          "y": 57,
+          "zoom": 2.6,
+          "label_en": "Stasyunishki",
+          "label_ru": "Стасюнишки",
+          "note_en": "The Stasyukishki farmstead, 2 km from Mindyany.",
+          "note_ru": "Хутор Стасюкишки, 2 км от Миндян."
+        },
+        {
+          "x": 74,
+          "y": 20,
+          "zoom": 2.5,
+          "label_en": "Father",
+          "label_ru": "Отец",
+          "note_en": "Ivan Kondratovich.",
+          "note_ru": "Иван Кондратович."
+        },
+        {
+          "x": 79,
+          "y": 35,
+          "zoom": 2.5,
+          "label_en": "Mother",
+          "label_ru": "Мать",
+          "note_en": "Stanislava Kazimirovna.",
+          "note_ru": "Станислава Казимировна."
+        }
+      ],
+      "src": "/assets/genealogy/evidence/zenon.jpg",
+      "linkedNodeIds": [
+        "zenon-kondratovich",
+        "ivan-iosifovich-kondratovich",
+        "stanislava-kazimirovna-kondratovich",
+        "kazimir-father-of-stanislava",
+        "khutor-stasiukiszki"
+      ]
+    },
+    {
+      "id": "art-gudogaj-kondratowicz",
+      "year": 1983,
+      "date_en": "1919–1977 & 1901–1983",
+      "date_ru": "1919–1977 и 1901–1983",
+      "place_id": "soly",
+      "category": "headstone",
+      "title_en": "Gudogaj: Headstone of Stanisława & Jan Kondratowicz",
+      "title_ru": "Гудогай: памятник Станиславе и Ивану (Jan) Кондратовичам",
+      "summary_en": "Cheslav's parents. Jan is the Polish form of Ivan, and the birth date is the same as on his 1965 certificate. The stone gives their death dates for the first time.",
+      "summary_ru": "Родители Чеслава. Jan – это Иван по-польски, а дата рождения та же, что в свидетельстве 1965 года. Благодаря памятнику стали известны даты смерти.",
+      "source_en": "Family photo, Gudogaj cemetery",
+      "source_ru": "Фото из семейного архива, кладбище в Гудогае",
+      "parsed_en": "KONDRATOWICZ\nSTANISŁAWA 19.07.1919 – 11.02.1977\nJAN 24.01.1901 – 25.12.1983",
+      "parsed_ru": "KONDRATOWICZ\nSTANISŁAWA 19.07.1919 – 11.02.1977\nJAN 24.01.1901 – 25.12.1983",
+      "callouts": [
+        {
+          "x": 38,
+          "y": 60,
+          "zoom": 2.4,
+          "label_en": "Stanisława",
+          "label_ru": "Станислава",
+          "note_en": "19.07.1919 – 11.02.1977",
+          "note_ru": "19.07.1919 – 11.02.1977"
+        },
+        {
+          "x": 60,
+          "y": 60,
+          "zoom": 2.4,
+          "label_en": "Jan (Ivan)",
+          "label_ru": "Jan (Иван)",
+          "note_en": "24.01.1901 – 25.12.1983",
+          "note_ru": "24.01.1901 – 25.12.1983"
+        }
+      ],
+      "src": "/assets/genealogy/evidence/gudogaj.jpg",
+      "linkedNodeIds": [
+        "ivan-iosifovich-kondratovich",
+        "stanislava-kazimirovna-kondratovich"
+      ]
+    },
+    {
+      "id": "art-zakhary-portrait",
+      "year": 1910,
+      "date_en": "Portrait ca. 1900–1915 (1869–1963)",
+      "date_ru": "Портрет ок. 1900–1915 (1869–1963)",
+      "place_id": "aukstakalniai",
+      "category": "portrait",
+      "title_en": "Zakhary Mikhailovich Kuznetsov (1869–1963)",
+      "title_ru": "Захарий Михайлович Кузнецов (1869–1963)",
+      "summary_en": "Porcelain portrait medallion preserved on George's maternal great-grandfather's pink granite headstone at Aukštakalniai Old Believer Cemetery II.",
+      "summary_ru": "Фарфоровый портретный медальон на памятнике прадеда по материнской линии на II старообрядческом кладбище в Аукштакальняе.",
+      "source_en": "Family Cemetery Visit (July 7, 2024) · Aukštakalniai Cemetery II, Plot AKSTKII-1-000-013",
+      "source_ru": "Семейная съёмка (7 июля 2024 г.) · II кладбище д. Аукштакальняй, уч. AKSTKII-1-000-013",
+      "parsed_en": "Zakhary Mikhailovich Kuznetsov (1869–1963). His patronymic tells us that his father was Mikhail.",
+      "parsed_ru": "Захарий Михайлович Кузнецов (1869–1963). По отчеству видно, что его отца звали Михаил.",
+      "callouts": [],
+      "src": "/assets/genealogy/portraits/zakhary_mikhailovich_kuznetsov.jpg",
+      "linkedNodeIds": [
+        "zakhar-kuznetsov",
+        "aukstakalniai-zacharij-tatjana"
+      ]
+    },
+    {
+      "id": "art-imperial-couple",
+      "year": 1912,
+      "date_en": "Portraits ca. 1907–1915 (Photo 2024)",
+      "date_ru": "Портреты ок. 1907–1915 (фото 2024)",
+      "place_id": "aukstakalniai",
+      "category": "headstone",
+      "title_en": "Mystery Imperial-Era Couple Inside Zakhary & Tatyana's Fence",
+      "title_ru": "Загадочная пара начала XX в. внутри ограды Захария и Татьяны",
+      "summary_en": "Standing 2.2 m north inside Zakhary & Tatyana's exact iron fence: weathered stone with crisp porcelain portraits of a young man in an Imperial Russian M1907 uniform and a young woman in Edwardian lace.",
+      "summary_ru": "В 2,2 м к северу внутри той же железной ограды: выветренный памятник с яркими медальонами — молодой человек в двубортном мундире Российской империи обр. 1907 г. и женщина в кружевном платье.",
+      "source_en": "Family Visit July 7, 2024 · EXIF GPS 55.53934°N, 26.23972°E · Plot AKSTKII-1-000-013",
+      "source_ru": "Семейный визит 7 июля 2024 г. · EXIF GPS 55.53934°N, 26.23972°E · Уч. AKSTKII-1-000-013",
+      "parsed_en": "Inscription >85% flaked off. Uniformology dates the double-breasted standing-collar tunic with shoulder boards sharply to ca. 1907–1915 (M1907 Imperial Army dress tunic or St. Petersburg–Warsaw Railway uniform at Dūkštas station).",
+      "parsed_ru": "Надпись осыпалась на >85%. Двубортный мундир со стоячим воротником и погонами датируется 1907–1915 гг. (мундир обр. 1907 г. либо форма С.-Петербургско-Варшавской ж/д).",
+      "callouts": [
+        {
+          "x": 38,
+          "y": 46,
+          "zoom": 2.6,
+          "label_en": "Imperial Russian M1907 Uniform",
+          "label_ru": "Двубортный мундир Российской империи",
+          "note_en": "Standing collar, shoulder board, two rows of metallic buttons.",
+          "note_ru": "Стоячий воротник, погон и два ряда металлических пуговиц."
+        },
+        {
+          "x": 63,
+          "y": 46,
+          "zoom": 2.6,
+          "label_en": "Edwardian Lace Dress",
+          "label_ru": "Кружевное платье с брошью",
+          "note_en": "High-collared dark late-Imperial dress with throat brooch.",
+          "note_ru": "Тёмное платье с высоким кружевным воротом и белой брошью."
+        }
+      ],
+      "src": "/assets/genealogy/portraits/aukstakalniai_imperial_couple_2024.jpg",
+      "linkedNodeIds": [
+        "zakhar-kuznetsov",
+        "aukstakalniai-zacharij-tatjana"
+      ]
+    },
+    {
+      "id": "art-1918-alex-draft",
+      "year": 1918,
+      "date_en": "September 12, 1918",
+      "date_ru": "12 сентября 1918 г.",
+      "place_id": "boston",
+      "category": "document",
+      "title_en": "WWI Draft Registration Card of Alexander Bukantis",
+      "title_ru": "Военно-учётная карточка Первой мировой Александра Букантиса",
+      "summary_en": "Signed by Alexander Bukantis on Sept 12, 1918 — confirming his Buffalo/Boston trail, wife Mary, and physical description.",
+      "summary_ru": "Подписана Александром Букантисом 12 сент. 1918 г. — подтверждает его маршрут, супругу Марию и словесный портрет.",
+      "source_en": "U.S. National Archives (NARA) · Balzekas Museum Genealogy Packet",
+      "source_ru": "Национальный архив США (NARA) · Материалы музея Бальзекаса",
+      "parsed_en": "WWI DRAFT REGISTRATION CARD — September 12, 1918 · Alexander Bukantis · Nearest relative: Mary Bukantis (wife).",
+      "parsed_ru": "КАРТОЧКА ПРИЗЫВНИКА ПЕРВОЙ МИРОВОЙ — 12 сентября 1918 г. · Alexander Bukantis · Ближайший родственник: жена Mary Bukantis.",
+      "callouts": [],
+      "src": "/assets/genealogy/1918_WWI_draft_registration_Buffalo_Alexander_Bukantis.jpg",
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-tatyana-portrait",
+      "year": 1965,
+      "date_en": "Portrait (1876–1977, Age 101)",
+      "date_ru": "Портрет (1876–1977, 101 год)",
+      "place_id": "aukstakalniai",
+      "category": "portrait",
+      "title_en": "Tatyana Mikhailovna Kuznetsova (1876–1977)",
+      "title_ru": "Татьяна Михайловна Кузнецова (1876–1977)",
+      "summary_en": "Porcelain portrait medallion of George's centenarian maternal great-grandmother Tatyana Mikhailovna (lived to 101) at Aukštakalniai Cemetery II.",
+      "summary_ru": "Фарфоровый портретный медальон прабабушки-долгожительницы Татьяны Михайловны (101 год) на II старообрядческом кладбище в Аукштакальняе.",
+      "source_en": "Family Cemetery Visit (July 7, 2024) · Aukštakalniai Cemetery II, Plot AKSTKII-1-000-013",
+      "source_ru": "Семейная съёмка (7 июля 2024 г.) · II кладбище д. Аукштакальняй, уч. AKSTKII-1-000-013",
+      "parsed_en": "Tatyana Mikhailovna Kuznetsova (1876–1977, age 101) · Dedication: 'ОТ СЫНОВ И ДОЧЕРЕЙ' ('From sons and daughters').",
+      "parsed_ru": "Татьяна Михайловна Кузнецова (1876–1977, 101 год) · Посвящение: «ОТ СЫНОВ И ДОЧЕРЕЙ».",
+      "callouts": [],
+      "src": "/assets/genealogy/portraits/tatyana_mikhailovna_kuznetsova.jpg",
+      "linkedNodeIds": [
+        "tatyana-kuznetsova"
+      ]
+    },
+    {
+      "id": "art-sumskas-czeslaw-alina",
+      "year": 1992,
+      "date_en": "1938–1992 & 1942–2010",
+      "date_ru": "1938–1992 и 1942–2010",
+      "place_id": "sumskas",
+      "category": "headstone",
+      "title_en": "Šumskas, plot 872: Czesław & Alina Wiengrowski",
+      "title_ru": "Шумскас, участок 872: Чеслав и Алина Венгровские",
+      "summary_en": "The grave of George's paternal grandparents. We found it in the cemetery register, and their son Ivan confirmed in December 2026 that it is theirs.",
+      "summary_ru": "Могила деда и бабушки Георгия по отцу. Мы нашли её в реестре кладбищ, а в декабре 2026 года их сын Иван подтвердил, что это они.",
+      "source_en": "Family photo · GraveAtlas, Šumskas, Mėnulio Street, plot 872",
+      "source_ru": "Фото из семейного архива · GraveAtlas, Шумскас, ул. Mėnulio, участок 872",
+      "parsed_en": "LEFT: ALINA WIENGROWSKA · 06.03.1942 – 03.06.2010 (civil register: Alina Petkevičienė)\nRIGHT: CZESŁAW WIENGROWSKI · 08.07.1938 – 14.01.1992",
+      "parsed_ru": "СЛЕВА: ALINA WIENGROWSKA · 06.03.1942 – 03.06.2010 (реестр: Alina Petkevičienė)\nСПРАВА: CZESŁAW WIENGROWSKI · 08.07.1938 – 14.01.1992",
+      "callouts": [
+        {
+          "x": 27,
+          "y": 61,
+          "zoom": 2.4,
+          "label_en": "Alina",
+          "label_ru": "Алина",
+          "note_en": "06.03.1942 – 03.06.2010. The register says June 2 and lists her as Petkevičienė, from a second marriage.",
+          "note_ru": "06.03.1942 – 03.06.2010. В реестре 2 июня и фамилия Petkevičienė, по второму браку."
+        },
+        {
+          "x": 70,
+          "y": 60,
+          "zoom": 2.4,
+          "label_en": "Czesław",
+          "label_ru": "Чеслав",
+          "note_en": "08.07.1938 – 14.01.1992. Born Kondratovich.",
+          "note_ru": "08.07.1938 – 14.01.1992. Родился Кондратовичем."
+        }
+      ],
+      "src": "/assets/genealogy/evidence/sumskas872.jpg",
+      "linkedNodeIds": [
+        "cheslav-ivanovich-vengrovski",
+        "alina-konstantinovna-vengrovskaya"
+      ]
+    },
+    {
+      "id": "art-vilnius-savva-anna",
+      "year": 2007,
+      "date_en": "1926–2007 & 1929–2017",
+      "date_ru": "1926–2007 и 1929–2017",
+      "place_id": "vilnius",
+      "category": "headstone",
+      "title_en": "Headstone of Savva & Anna Kuznetsov (Vilnius Old Believer Cemetery)",
+      "title_ru": "Памятник Саввы и Анны Кузнецовых (Вильнюсское старообрядческое кладбище)",
+      "summary_en": "Confirmed resting place of George's maternal grandparents Savva Zakharovich Kuznetsov (Mar 1926 – Feb 27, 2007) and Anna Timofeyevna née Konstantinova (Feb 25, 1929 – Dec 14, 2017).",
+      "summary_ru": "Подтверждённое захоронение деда и бабушки по матери: Саввы Захаровича Кузнецова (1926–2007) и Анны Тимофеевны ур. Константиновой (1929–2017).",
+      "source_en": "KPL.lt / Vilnius Old Believer Cemetery, Sector 13, Plot 126H",
+      "source_ru": "KPL.lt / Вильнюсское старообрядческое кладбище, сектор 13, место 126H",
+      "parsed_en": "КУЗНЕЦОВ САВА · 1926–2007 (Mar 1926 – Feb 27, 2007)\nКУЗНЕЦОВА АННА · 1929–2017 (Feb 25, 1929 – Dec 14, 2017)",
+      "parsed_ru": "КУЗНЕЦОВ САВА · 1926–2007 · КУЗНЕЦОВА АННА · 1929–2017",
+      "callouts": [],
+      "src": "/assets/genealogy/portraits/vilnius_savva_anna_kuznetsov_headstone.jpg",
+      "linkedNodeIds": [
+        "savva-kuznetsov",
+        "anna-konstantinova"
+      ]
+    },
+    {
+      "id": "art-aukstakalniai-headstone",
+      "year": 2024,
+      "date_en": "Photographed July 7, 2024",
+      "date_ru": "Фото от 7 июля 2024 г.",
+      "place_id": "aukstakalniai",
+      "category": "headstone",
+      "title_en": "Headstone of Zakhary & Tatyana Kuznetsov (Aukštakalniai II)",
+      "title_ru": "Памятник Захария и Татьяны Кузнецовых (Аукштакальняй II)",
+      "summary_en": "Pink granite headstone bearing the 8-pointed Old Believer cross, both full patronymics (Михайлович / Михайловна), portrait medallions, and dedication 'ОТ СЫНОВ И ДОЧЕРЕЙ'.",
+      "summary_ru": "Гранитный памятник с 8-конечным старообрядческим крестом, полными отчествами, портретными медальонами и надписью «ОТ СЫНОВ И ДОЧЕРЕЙ».",
+      "source_en": "Family Visit July 7, 2024 · EXIF GPS 55.53932°N, 26.23972°E · Plot AKSTKII-1-000-013",
+      "source_ru": "Семейный визит 7 июля 2024 г. · EXIF GPS 55.53932°N, 26.23972°E · Уч. AKSTKII-1-000-013",
+      "parsed_en": "КУЗНЕЦОВЫ · ЗАХАРИИ МИХАИЛОВИЧ (1869–1963) · ТАТЬЯНА МИХАИЛОВНА (1876–1977) · ОТ СЫНОВ И ДОЧЕРЕИ",
+      "parsed_ru": "КУЗНЕЦОВЫ · ЗАХАРИЙ МИХАЙЛОВИЧ (1869–1963) · ТАТЬЯНА МИХАЙЛОВНА (1876–1977) · ОТ СЫНОВ И ДОЧЕРЕЙ",
+      "callouts": [
+        {
+          "x": 28,
+          "y": 24,
+          "zoom": 2.4,
+          "label_en": "8-Pointed Old Believer Cross",
+          "label_ru": "Восьмиконечный старообрядческий крест",
+          "note_en": "Traditional Pomorian Old Believer cross.",
+          "note_ru": "Традиционный старообрядческий поморский крест."
+        },
+        {
+          "x": 49,
+          "y": 40,
+          "zoom": 2.5,
+          "label_en": "Enamel Portrait Medallions",
+          "label_ru": "Фарфоровые портретные медальоны",
+          "note_en": "Tatyana (left) and Zakhary (right).",
+          "note_ru": "Татьяна (слева) и Захарий (справа)."
+        },
+        {
+          "x": 50,
+          "y": 65,
+          "zoom": 2.5,
+          "label_en": "Carved Patronymics",
+          "label_ru": "Высеченные отчества",
+          "note_en": "'Михайлович' tells us that Zakhary's father was Mikhail.",
+          "note_ru": "Отчество «Михайлович» говорит, что отца Захария звали Михаил."
+        }
+      ],
+      "src": "/assets/genealogy/portraits/aukstakalniai_zakhary_tatyana_headstone_2024.jpg",
+      "linkedNodeIds": [
+        "zakhar-kuznetsov",
+        "tatyana-kuznetsova",
+        "aukstakalniai-zacharij-tatjana"
+      ]
+    },
+    {
+      "id": "art-050",
+      "src": "/assets/genealogy/portraits/kalistrat_babakhin.jpg",
+      "year": 1518,
+      "date_en": "1518 – 1987",
+      "date_ru": "1518 – 1987",
+      "place_id": "necenai",
+      "category": "portrait",
+      "title_en": "Babakhin Surname Origins (1518) & WWII Heroes",
+      "title_ru": "Происхождение фамилии Бабахин (1518 г.) и герои ВОВ",
+      "summary_en": "Babakhin Surname Origins (1518) & WWII Heroes",
+      "summary_ru": "Происхождение фамилии Бабахин (1518 г.) и герои ВОВ",
+      "source_en": "Tver / Pskov → Baltic Old Believer Belt & Siberia",
+      "source_ru": "Тверь / Псков → Балтийский старообрядческий пояс и Сибирь",
+      "parsed_en": "Derived from the Russian dialect nickname Babakha (a hearty thick pancake or loud 'booming' voice), the rare Babakhin surname appears in Muscovite records by 1518–1540 and spread in three narrow historic streams: Tver/Kaluga, Siberian Old Believer settlers, and the Pskov–Vitebsk–Latgale–Utena Old Believer belt.",
+      "parsed_ru": "Образованная от русского диалектного прозвища «Бабаха» (пышный толстый блин либо человек с зычным, «гремящим» голосом), редкая фамилия Бабахин встречается в московских актах уже в 1518–1540 гг. и распространилась тремя узкими историческими потоками: Тверь/Калуга, сибирские старообрядцы-переселенцы и старообрядческий пояс Псков–Витебск–Латгалия–Утена.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "babakhin-wwii-heroes"
+      ]
+    },
+    {
+      "id": "art-039",
+      "src": "/assets/genealogy/portraits/siauliai_cathedral_1930s_exterior.jpg",
+      "year": 1594,
+      "date_en": "fl. 1880s – 1890s",
+      "date_ru": "упом. в 1880-х – 1890-х гг.",
+      "place_id": "siauliai",
+      "category": "place",
+      "title_en": "Jakubas (Jokūbas) Bukantis — Archival Scan",
+      "title_ru": "Якубас (Йокубас) Букантис — архивный скан",
+      "summary_en": "Šiauliai St. Peter and Paul Church / Cathedral (built 1594–1625; primary RC parish of Šiauliai), pre-WWII 1930s exterior (Wikimedia Commons, Public Domain).",
+      "summary_ru": "Костёл (ныне кафедральный собор) Св. Петра и Павла в Шяуляе (построен в 1594–1625 гг.; главный католический приход Шяуляя), довоенный вид 1930-х гг. (Викисклад, общественное достояние).",
+      "source_en": "Šiauliai (Samogitia / Kovno Gov.), Lithuania",
+      "source_ru": "Шяуляй (Жемайтия / Ковенская губ.), Литва",
+      "parsed_en": "American records of both brothers name their father as Jacob, or Jakub, Bukantis: the passenger lists of 1907 and 1908, Julius's Boston marriage of 1915 and the Pennsylvania death certificate of 1924.\n\nHe is very probably the Jakub Bukantis, 27, who married Emilia Bartoszewicz in Kelmė on January 29, 1880. That entry names his parents as Benedykt and Marta née Andrzejewska.",
+      "parsed_ru": "Американские документы обоих братьев называют отцом Якуба (Jacob) Букантиса: списки пассажиров 1907 и 1908 годов, бостонский брак Юлиуса 1915 года и пенсильванское свидетельство о смерти 1924 года.\n\nОчень вероятно, что это Яков Букантис, 27 лет, который обвенчался с Эмилией Бартошевич в Кельме 29 января 1880 года. В той записи его родители – Бенедикт и Марта, урождённая Андржеевская.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jakubas-bukantis"
+      ]
+    },
+    {
+      "id": "art-042",
+      "src": "/assets/genealogy/portraits/dominykas_bukontas.jpg",
+      "year": 1658,
+      "date_en": "1528 – 1796",
+      "date_ru": "1528 – 1796",
+      "place_id": "siauliai",
+      "category": "portrait",
+      "title_en": "Samogitian Nobility & 1658 Kražiai Roots",
+      "title_ru": "Жемайтская шляхта и корни в Кражае (1658)",
+      "summary_en": "Samogitian Nobility & 1658 Kražiai Roots",
+      "summary_ru": "Жемайтская шляхта и корни в Кражае (1658)",
+      "source_en": "Kražiai (Kroże) & Šiauliai–Kelmė Corridor, Samogitia",
+      "source_ru": "Кражай (Кроже / Kražiai) и коридор Шяуляй–Кельме, Жемайтия",
+      "parsed_en": "Bukantas / Bukantis / Bukontas is an exceptionally rare ancient pre-Christian Lithuanian compound surname (~77 households total in Lithuania's surname dictionary, with only 15 under exact spelling Bukantis). Historic Samogitian gentry (szlachta żmudzka) of the clan appear in the 1528 Grand Duchy of Lithuania Military Census and bore Coats of Arms Belina, Bukont, and Ślepowron (confirmed in Kovno Governorate in 1850; 1863 Kovno landowner roll lists Pantaleon, Franciszek & Piotr Bukont in Telšiai uyezd). Geneteka preserves 22 verified 17th–18th c. Kražiai records starting with Kazimierz Bukantis (1658).",
+      "parsed_ru": "Букантас / Букантис / Буконтас — исключительно редкая древняя дохристианская двусоставная литовская фамилия (всего ~77 хозяйств в словаре литовских фамилий, из них лишь 15 в точном написании Bukantis). Историческая жемайтская шляхта (szlachta żmudzka) этого рода фигурирует в Переписи войска Великого княжества Литовского 1528 года и пользовалась гербами Белина (Belina), собственным гербом Буконт (Bukont) и Слеповрон (Ślepowron; утверждены в дворянстве по Ковенской губернии в 1850 г.; список землевладельцев Ковенской губернии 1863 г. называет Панталеона, Францишка и Петра Буконтов в Тельшевском уезде). В базе Geneteka сохранились 22 проверенные метрические записи XVII–XVIII вв. по Кражаю, начиная с Казимира Букантиса (1658).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "kraziai-1658-samogitia"
+      ]
+    },
+    {
+      "id": "art-046",
+      "src": "/assets/genealogy/portraits/wladyslaw_syrokomla.jpg",
+      "year": 1823,
+      "date_en": "1823 – 1932",
+      "date_ru": "1823 – 1932",
+      "place_id": "mindyany",
+      "category": "portrait",
+      "title_en": "Władysław Syrokomla & Gen. Cyprian Kondratowicz",
+      "title_ru": "Владислав Сырокомля и генерал Киприан Кондратович",
+      "summary_en": "Władysław Syrokomla & Gen. Cyprian Kondratowicz",
+      "summary_ru": "Владислав Сырокомля и генерал Киприан Кондратович",
+      "source_en": "Borejkowszczyzna (Rukojnie Parish) & Lida Uyezd, Vilna Gov.",
+      "source_ru": "Борейковщина (Рукойнский приход) и Лидский уезд, Виленская губ.",
+      "parsed_en": "While George's direct Kondratowicz ancestors in Mindyany were consistently recorded as Roman Catholic state peasants, the wider Vilna–Oshmyany surname clan (Herb Syrokomla & Herb Kondratowicz, ennobled 1567) produced two towering regional figures.",
+      "parsed_ru": "Хотя прямые предки Георгия по фамилии Кондратович в Миндянах неизменно записывались как государственные крестьяне римско-католического вероисповедания, более широкий виленско-ошмянский род этой фамилии (гербы Сырокомля и Кондратович, нобилитация 1567 г.) дал две выдающиеся исторические фигуры региона.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "syrokomla-general-cyprian"
+      ]
+    },
+    {
+      "id": "art-045",
+      "src": "/assets/genealogy/portraits/cyprian_kondratowicz.jpg",
+      "year": 1859,
+      "date_en": "1823 – 1932",
+      "date_ru": "1823 – 1932",
+      "place_id": "mindyany",
+      "category": "portrait",
+      "title_en": "Gen. Cyprian Kondratowicz (1859–1932), 1908 military portrait (Wikimedia Commons PD)",
+      "title_ru": "Владислав Сырокомля и генерал Киприан Кондратович — архивный скан",
+      "summary_en": "Gen. Cyprian Kondratowicz (1859–1932), 1908 military portrait (Wikimedia Commons PD)",
+      "summary_ru": "Ген. Киприан Кондратович (1859–1932), военный портрет 1908 г. (Wikimedia Commons, общественное достояние)",
+      "source_en": "Borejkowszczyzna (Rukojnie Parish) & Lida Uyezd, Vilna Gov.",
+      "source_ru": "Борейковщина (Рукойнский приход) и Лидский уезд, Виленская губ.",
+      "parsed_en": "While George's direct Kondratowicz ancestors in Mindyany were consistently recorded as Roman Catholic state peasants, the wider Vilna–Oshmyany surname clan (Herb Syrokomla & Herb Kondratowicz, ennobled 1567) produced two towering regional figures.",
+      "parsed_ru": "Хотя прямые предки Георгия по фамилии Кондратович в Миндянах неизменно записывались как государственные крестьяне римско-католического вероисповедания, более широкий виленско-ошмянский род этой фамилии (гербы Сырокомля и Кондратович, нобилитация 1567 г.) дал две выдающиеся исторические фигуры региона.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "syrokomla-general-cyprian"
+      ]
+    },
+    {
+      "id": "art-041",
+      "src": "/assets/genealogy/portraits/kazimieras_bukantas.jpg",
+      "year": 1872,
+      "date_en": "1528 – 1796",
+      "date_ru": "1528 – 1796",
+      "place_id": "siauliai",
+      "category": "portrait",
+      "title_en": "Rev. Kazimieras Bukantas (1872–1961), 1908 portrait (Maironis Museum / LIMIS)",
+      "title_ru": "Ксёндз Казимерас Букантас (1872–1961), портрет 1908 года (Музей Майрониса / LIMIS)",
+      "summary_en": "Rev. Kazimieras Bukantas (1872–1961), 1908 portrait (Maironis Museum / LIMIS)",
+      "summary_ru": "Ксёндз Казимерас Букантас (1872–1961), портрет 1908 года (Музей Майрониса / LIMIS)",
+      "source_en": "Kražiai (Kroże) & Šiauliai–Kelmė Corridor, Samogitia",
+      "source_ru": "Кражай (Кроже / Kražiai) и коридор Шяуляй–Кельме, Жемайтия",
+      "parsed_en": "Bukantas / Bukantis / Bukontas is an exceptionally rare ancient pre-Christian Lithuanian compound surname (~77 households total in Lithuania's surname dictionary, with only 15 under exact spelling Bukantis). Historic Samogitian gentry (szlachta żmudzka) of the clan appear in the 1528 Grand Duchy of Lithuania Military Census and bore Coats of Arms Belina, Bukont, and Ślepowron (confirmed in Kovno Governorate in 1850; 1863 Kovno landowner roll lists Pantaleon, Franciszek & Piotr Bukont in Telšiai uyezd). Geneteka preserves 22 verified 17th–18th c. Kražiai records starting with Kazimierz Bukantis (1658).",
+      "parsed_ru": "Букантас / Букантис / Буконтас — исключительно редкая древняя дохристианская двусоставная литовская фамилия (всего ~77 хозяйств в словаре литовских фамилий, из них лишь 15 в точном написании Bukantis). Историческая жемайтская шляхта (szlachta żmudzka) этого рода фигурирует в Переписи войска Великого княжества Литовского 1528 года и пользовалась гербами Белина (Belina), собственным гербом Буконт (Bukont) и Слеповрон (Ślepowron; утверждены в дворянстве по Ковенской губернии в 1850 г.; список землевладельцев Ковенской губернии 1863 г. называет Панталеона, Францишка и Петра Буконтов в Тельшевском уезде). В базе Geneteka сохранились 22 проверенные метрические записи XVII–XVIII вв. по Кражаю, начиная с Казимира Букантиса (1658).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "kraziai-1658-samogitia"
+      ]
+    },
+    {
+      "id": "art-021",
+      "src": "/assets/genealogy/portraits/1874_marriage_Tekla_Chalkowska_LVIA.jpg",
+      "year": 1874,
+      "date_en": "fl. 1874 – 1892",
+      "date_ru": "упом. 1874 – 1892",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Tekla & Rozalia Chałkowska — Archival Scan",
+      "title_ru": "Текля и Розалия Халковские — архивный скан",
+      "summary_en": "Original July 28, 1874 O.S. marriage scan of Tekla Chałkowska × Jan Żukowski (LVIA 1401/1/1, #47).",
+      "summary_ru": "Оригинальный скан брака Теклы Халковской и Яна Жуковского (28 июля 1874 ст. ст.; LVIA 1401/1/1, № 47).",
+      "source_en": "Kołoboryszki, Ławaryszki parish, Lithuania",
+      "source_ru": "Колоборышки, Лаваришкский приход, Литва",
+      "parsed_en": "Daughters of Dominik Chałkowski and Krystyna Pietrulewicz named alongside Magdalena in their parents' 1878 and 1892 death records in Kołoboryszki (Kałabaryszki).",
+      "parsed_ru": "Дочери Доминика Халковского и Кристины Петрулевич, упомянутые наряду с Магдаленой в записях о смерти их родителей за 1878 и 1892 годы в Колоборышках.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "tekla-chalkowska"
+      ]
+    },
+    {
+      "id": "art-022",
+      "src": "/assets/genealogy/1878_death_Dominik_Chalkowski.jpg",
+      "year": 1878,
+      "date_en": "Dominik d. 1878 · Krystyna d. 1892",
+      "date_ru": "Доминик ум. 1878 · Кристина ум. 1892",
+      "place_id": "sumskas",
+      "category": "document",
+      "title_en": "Dominik Chałkowski & Krystyna Pietrulewicz — Archival Scan",
+      "title_ru": "Доминик Халковский и Кристина Петрулевич — архивный скан",
+      "summary_en": "1878 Death of Dominik Chałkowski (Sept 18, 1878, Kołoboryszki, age 60 — LVIA 1401/1/2 f.78 #92)",
+      "summary_ru": "Запись о смерти Доминика Халковского 1878 г. (18 сентября 1878, Колоборышки, 60 лет — LVIA 1401/1/2, л. 78, № 92)",
+      "source_en": "Kołoboryszki, Szumsk / Ławaryszki parish, Lithuania",
+      "source_ru": "Колоборышки, Шумский / Лаваришкский приход, Литва",
+      "parsed_en": "Peasant couple of Kołoboryszki (Kalabariškės) whose 1878 and 1892 death records independently name their three daughters: Rozalia, Magdalena (wife of Piotr Mikulewicz), and Tekla.",
+      "parsed_ru": "Крестьянская пара из Колоборышек (Калабаришкес), чьи записи о смерти 1878 и 1892 годов независимо перечисляют трёх их дочерей: Розалию, Магдалену (жену Петра Микулевича) и Теклю.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "dominik-krystyna-chalkowski"
+      ]
+    },
+    {
+      "id": "art-020",
+      "src": "/assets/genealogy/1883_tomasz_mikulewicz_crosses.jpg",
+      "year": 1883,
+      "date_en": "b. ~1846",
+      "date_ru": "род. ок. 1846",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Piotr Mikulewicz — Archival Scan",
+      "title_ru": "Пётр Микулевич — архивный скан",
+      "summary_en": "Original Nov 20, 1883 premarital exam (LVIA 1401/1/62, f. 180) bearing handwritten crosses (XXX) of Piotr's elder brother Tomasz Mikulewicz.",
+      "summary_ru": "Подлинный протокол предбрачного экзамена от 20 ноября 1883 г. (LVIA 1401/1/62, л. 180) с рукописными крестиками (XXX) старшего брата Петра — Томаша Микулевича.",
+      "source_en": "Kołoboryszki & Tabolina, Ławaryszki parish, Lithuania",
+      "source_ru": "Колоборышки и Таболина, Лаваришкский приход, Литва",
+      "parsed_en": "Father of Franciszka and son of Jan Mikulicz and Ewa née Narwojsz. At 28 he married Magdalena Chałkowska, 20, in Ławaryszki on May 12, 1874. They raised a large family in Kołoboryszki and neighboring Tabolina.\n\nOn a witness sheet of 1882 three crosses stand beside the name Piotr Mikulewicz. The priest wrote the names, and the crosses were made for people who could not sign. This is probably our Piotr. Neither he nor Magdalena appears among the Ławaryszki deaths for 1895–1922.",
+      "parsed_ru": "Отец Францишки, сын Яна Микулича и Евы, урождённой Нарвойш. В 28 лет обвенчался с Магдаленой Халковской, 20 лет, в Лаваришках 12 мая 1874 года. У них была большая семья в Колоборышках и соседней Таболине.\n\nНа листе свидетелей 1882 года рядом с именем Петра Микулевича стоят три крестика. Имена писал священник, а крестики ставили за тех, кто не умел писать. Вероятно, это наш Пётр. Среди умерших в Лаваришках за 1895–1922 годы нет ни его, ни Магдалены.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "piotr-mikulewicz"
+      ]
+    },
+    {
+      "id": "art-035",
+      "src": "/assets/genealogy/portraits/ss_moskwa_1894_photo.jpg",
+      "year": 1894,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "place",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Contemporary 1894 photograph of SS Fürst Bismarck (later SS Moskwa) under HAPAG flag (Wikimedia Commons, Public Domain).",
+      "summary_ru": "Фотография 1894 года парохода SS Fürst Bismarck (будущей «Москвы») под флагом HAPAG (Викисклад, общественное достояние).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-017",
+      "src": "/assets/genealogy/1895_franciszek_mikulewicz_birth.jpg",
+      "year": 1895,
+      "date_en": "1882 – 1895+",
+      "date_ru": "1882 – 1895+",
+      "place_id": "koloboryszki",
+      "category": "document",
+      "title_en": "Marcin-Jan, Adam, Franciszek, Stefan & Dominik Mikulewicz — Archival Scan",
+      "title_ru": "Марцин-Ян, Адам, Францишек, Стефан и Доминик Микулевичи — архивный скан",
+      "summary_en": "Original July 14, 1895 O.S. Birth #290 (unindexed LVIA 1401/1/69, f. 57): Franciszek Mikulewicz, youngest of the 8 children (died July 27, 1895).",
+      "summary_ru": "Подлинная запись о рождении № 290 от 14 июля 1895 г. (ст. ст., неиндексированный том LVIA 1401/1/69, л. 57): Францишек Микулевич, младший из 8 детей (умер 27 июля 1895 г.).",
+      "source_en": "Kołoboryszki / Tabolina, Ławaryszki parish, Lithuania",
+      "source_ru": "Колоборышки / Таболина, Лаваришкский приход, Литва",
+      "parsed_en": "LVIA Ławaryszki birth and death indexes confirm a large household for Piotr Mikulewicz and Magdalena Chałkowska: Marcin-Jan (born 1882, Entry #307), Adam (born 1888, Entry #220), and young Franciszek (died 1895, Entry #137, the exact year Franciszka wed Józef Kondratowicz).",
+      "parsed_ru": "Указатели рождений и смертей Лаваришкского прихода в LVIA подтверждают большую семью Петра Микулевича и Магдалены Халковской: Марцин-Ян (род. 1882, № 307), Адам (род. 1888, № 220) и младенец Францишек (ум. 1895, № 137 — в тот самый год, когда Францишка вышла замуж за Юзефа Кондратовича).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "mikulewicz-younger-siblings"
+      ]
+    },
+    {
+      "id": "art-034",
+      "src": "/assets/genealogy/portraits/ss_moskwa_1898_painting.jpg",
+      "year": 1898,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "place",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "SS Moskwa depicted under her original HAPAG name SS Fürst Bismarck (painting by Willy Stöwer / Stanton King, 1898; Wikimedia Commons, Public Domain).",
+      "summary_ru": "Пароход «Москва» под своим первоначальным именем SS Fürst Bismarck (HAPAG; картина Вилли Штёвера / Стэнтона Кинга, 1898; Викисклад, общественное достояние).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-049",
+      "src": "/assets/genealogy/portraits/nikolai_babakhin.jpg",
+      "year": 1898,
+      "date_en": "1518 – 1987",
+      "date_ru": "1518 – 1987",
+      "place_id": "necenai",
+      "category": "portrait",
+      "title_en": "Maj. Gen. Nikolai Ivanovich Babakhin (1898–1944), killed liberating Polotsk, Belarus",
+      "title_ru": "Ген.-майор Николай Иванович Бабахин (1898–1944), погиб при освобождении Полоцка, Беларусь",
+      "summary_en": "Maj. Gen. Nikolai Ivanovich Babakhin (1898–1944), killed liberating Polotsk, Belarus",
+      "summary_ru": "Ген.-майор Николай Иванович Бабахин (1898–1944), погиб при освобождении Полоцка, Беларусь",
+      "source_en": "Tver / Pskov → Baltic Old Believer Belt & Siberia",
+      "source_ru": "Тверь / Псков → Балтийский старообрядческий пояс и Сибирь",
+      "parsed_en": "Derived from the Russian dialect nickname Babakha (a hearty thick pancake or loud 'booming' voice), the rare Babakhin surname appears in Muscovite records by 1518–1540 and spread in three narrow historic streams: Tver/Kaluga, Siberian Old Believer settlers, and the Pskov–Vitebsk–Latgale–Utena Old Believer belt.",
+      "parsed_ru": "Образованная от русского диалектного прозвища «Бабаха» (пышный толстый блин либо человек с зычным, «гремящим» голосом), редкая фамилия Бабахин встречается в московских актах уже в 1518–1540 гг. и распространилась тремя узкими историческими потоками: Тверь/Калуга, сибирские старообрядцы-переселенцы и старообрядческий пояс Псков–Витебск–Латгалия–Утена.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "babakhin-wwii-heroes"
+      ]
+    },
+    {
+      "id": "art-014",
+      "src": "/assets/genealogy/1900_marcin_kondratowicz_osip_witness.jpg",
+      "year": 1900,
+      "date_en": "b. ~1872",
+      "date_ru": "род. ок. 1872",
+      "place_id": "mindyany",
+      "category": "document",
+      "title_en": "Osip / Józef / Iosif Kondratowicz — Archival Scan",
+      "title_ru": "Осип / Юзеф / Иосиф Кондратович — архивный скан",
+      "summary_en": "February 13, 1900 (O.S.), Ławaryszki marriage no. 40 (LVIA 1401/1/25, f. 34v): Michał, son of Kazimierz Kondratowicz of Mindyany. Józef (Osip) Kondratowicz was a witness.",
+      "summary_ru": "13 февраля 1900 г. (ст. ст.), Лаваришки, венчание № 40 (LVIA 1401/1/25, л. 34 об.): Михаил, сын Казимира Кондратовича из Миндян. Юзеф (Осип) Кондратович – свидетель.",
+      "source_en": "Mindyany, Polany volost (Soly RC parish), Belarus",
+      "source_ru": "Миндяны, Полянская волость (Сольский РК приход), Беларусь",
+      "parsed_en": "Osip (Józef) Kondratowicz of Polany volost, 23, married Franciszka Mikulewicz in Ławaryszki on February 5, 1895. The entry names his parents, Jan and Marianna née Pilecka.\n\nHe is possibly the father of Ivan Iosifovich, whose certificate names his parents as Iosif and Frantishka, of the same parish. The last check is Ivan's 1901 baptism in the Grodno archive, which should give his mother's maiden name.\n\nHe was also a witness in Ławaryszki in 1900, when Michał, son of Kazimierz Kondratowicz of Mindyany, married, and in 1905 at the wedding of his brother-in-law Józef Mikulewicz.",
+      "parsed_ru": "Осип (Юзеф) Кондратович из Полянской волости, 23 лет, обвенчался с Францишкой Микулевич в Лаваришках 5 февраля 1895 года. В записи названы его родители, Ян и Марианна, урождённая Пилецкая.\n\nПочти наверняка он отец Ивана Иосифовича: в свидетельстве Ивана родители – Иосиф и Франтишка, приход тот же. Последняя проверка – крещение Ивана 1901 года в гродненском архиве, где должна быть девичья фамилия матери.\n\nОн был и свидетелем в Лаваришках: в 1900 году на венчании Михаила, сына Казимира Кондратовича из Миндян, и в 1905 году на свадьбе шурина Юзефа Микулевича.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jozef-kondratowicz"
+      ]
+    },
+    {
+      "id": "art-040",
+      "src": "/assets/genealogy/portraits/siauliai_cathedral_1930s_front.jpg",
+      "year": 1900,
+      "date_en": "fl. 1880s – 1890s",
+      "date_ru": "упом. в 1880-х – 1890-х гг.",
+      "place_id": "siauliai",
+      "category": "place",
+      "title_en": "Jakubas (Jokūbas) Bukantis — Archival Scan",
+      "title_ru": "Якубас (Йокубас) Букантис — архивный скан",
+      "summary_en": "Šiauliai St. Peter and Paul Cathedral front façade and 70-meter octagonal tower, 1930s (Wikimedia Commons, Public Domain).",
+      "summary_ru": "Главный фасад и 70-метровая восьмигранная башня собора Св. Петра и Павла в Шяуляе, 1930-е гг. (Викисклад, общественное достояние).",
+      "source_en": "Šiauliai (Samogitia / Kovno Gov.), Lithuania",
+      "source_ru": "Шяуляй (Жемайтия / Ковенская губ.), Литва",
+      "parsed_en": "American records of both brothers name their father as Jacob, or Jakub, Bukantis: the passenger lists of 1907 and 1908, Julius's Boston marriage of 1915 and the Pennsylvania death certificate of 1924.\n\nHe is very probably the Jakub Bukantis, 27, who married Emilia Bartoszewicz in Kelmė on January 29, 1880. That entry names his parents as Benedykt and Marta née Andrzejewska.",
+      "parsed_ru": "Американские документы обоих братьев называют отцом Якуба (Jacob) Букантиса: списки пассажиров 1907 и 1908 годов, бостонский брак Юлиуса 1915 года и пенсильванское свидетельство о смерти 1924 года.\n\nОчень вероятно, что это Яков Букантис, 27 лет, который обвенчался с Эмилией Бартошевич в Кельме 29 января 1880 года. В той записи его родители – Бенедикт и Марта, урождённая Андржеевская.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jakubas-bukantis"
+      ]
+    },
+    {
+      "id": "art-043",
+      "src": "/assets/genealogy/portraits/antoni_wegrowski_grave.jpg",
+      "year": 1902,
+      "date_en": "Sep 20, 1902 – Mar 18, 1945",
+      "date_ru": "20 сент. 1902 – 18 марта 1945",
+      "place_id": "drewieniki",
+      "category": "headstone",
+      "title_en": "Antoni Węgrowski (Monte Cassino & Bologna)",
+      "title_ru": "Антони Венгровский (Монте-Кассино и Болонья)",
+      "summary_en": "Antoni Węgrowski (Monte Cassino & Bologna)",
+      "summary_ru": "Антони Венгровский (Монте-Кассино и Болонья)",
+      "source_en": "Born: Drewieniki (5 km N of Mindyany) → Italy",
+      "source_ru": "Род.: Дровяники (5 км к С от Миндян) → Италия",
+      "parsed_en": "Born September 20, 1902 in Drewieniki (Drovyaniki)—just 5 km north of Mindyany and adjacent to Smilgi inside Gudogay selsoviet. Antoni's birth directly bridges the 18th-century Drewieniki Węgrowski parish records (1771–1798) into the 20th century.",
+      "parsed_ru": "Родился 20 сентября 1902 года в Дровяниках (Drewieniki) — всего в 5 км к северу от Миндян и рядом со Смилгами, в том же Гудогайском сельсовете. Рождение Антони напрямую связывает метрические записи Венгровских в Дровяниках XVIII века (1771–1798) с XX столетием.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "antoni-wegrowski-drewieniki"
+      ]
+    },
+    {
+      "id": "art-051",
+      "src": "/assets/genealogy/portraits/alfonsas_bukontas_childhood.jpg",
+      "year": 1903,
+      "date_en": "Jeronimas 1903–1945 · Alfonsas 1941–2026",
+      "date_ru": "Иеронимас 1903–1945 · Альфонсас 1941–2026",
+      "place_id": "mindyany",
+      "category": "portrait",
+      "title_en": "Jeronimas (1903–1945) & Marija Bukontas — Archival Scan",
+      "title_ru": "Иеронимас (1903–1945) и Мария Буконтасы — архивный скан",
+      "summary_en": "Rescued child Alfonsas Bukontas (born Mordechai Michnicky), Vilna Gaon Museum / rescuedchild.lt",
+      "summary_ru": "Спасённый ребёнок Альфонсас Буконтас (урожд. Мордехай Михницкий), Музей Виленского Гаона / rescuedchild.lt",
+      "source_en": "Dapšiai, Mažeikiai Dist., Samogitia, Lithuania",
+      "source_ru": "Дапшяй, Мажейкяйский р-н, Жемайтия, Литва",
+      "parsed_en": "In Dapšiai, Samogitia, Jeronimas and Marija Bukontas sheltered and adopted Jewish infant Mordechajus Michnickis during the Holocaust, saving his life at mortal peril. Arrested by Soviet NKVD/MGB in 1945, Jeronimas tragically perished in an Arkhangelsk Gulag camp (later rehabilitated).",
+      "parsed_ru": "В жемайтской деревне Дапшяй Иеронимас и Мария Буконтасы в годы Холокоста со смертельным риском укрыли и усыновили еврейского младенца Мордехаюса Михницкиса, сохранив ему жизнь. В 1945 г. Иеронимас был арестован советскими органами НКВД/МГБ и трагически погиб в лагере ГУЛАГа в Архангельской области (впоследствии реабилитирован).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jeronimas-marija-bukontas"
+      ]
+    },
+    {
+      "id": "art-053",
+      "src": "/assets/genealogy/portraits/jeronimas_bukontas.jpg",
+      "year": 1903,
+      "date_en": "Jeronimas 1903–1945 · Alfonsas 1941–2026",
+      "date_ru": "Иеронимас 1903–1945 · Альфонсас 1941–2026",
+      "place_id": "mindyany",
+      "category": "portrait",
+      "title_en": "Jeronimas (1903–1945) & Marija Bukontas",
+      "title_ru": "Иеронимас (1903–1945) и Мария Буконтасы",
+      "summary_en": "Jeronimas (1903–1945) & Marija Bukontas",
+      "summary_ru": "Иеронимас (1903–1945) и Мария Буконтасы",
+      "source_en": "Dapšiai, Mažeikiai Dist., Samogitia, Lithuania",
+      "source_ru": "Дапшяй, Мажейкяйский р-н, Жемайтия, Литва",
+      "parsed_en": "In Dapšiai, Samogitia, Jeronimas and Marija Bukontas sheltered and adopted Jewish infant Mordechajus Michnickis during the Holocaust, saving his life at mortal peril. Arrested by Soviet NKVD/MGB in 1945, Jeronimas tragically perished in an Arkhangelsk Gulag camp (later rehabilitated).",
+      "parsed_ru": "В жемайтской деревне Дапшяй Иеронимас и Мария Буконтасы в годы Холокоста со смертельным риском укрыли и усыновили еврейского младенца Мордехаюса Михницкиса, сохранив ему жизнь. В 1945 г. Иеронимас был арестован советскими органами НКВД/МГБ и трагически погиб в лагере ГУЛАГа в Архангельской области (впоследствии реабилитирован).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jeronimas-marija-bukontas"
+      ]
+    },
+    {
+      "id": "art-013",
+      "src": "/assets/genealogy/1905_marriage_Jozef_Mikulewicz_witness_Jozef_Kondratowicz.jpg",
+      "year": 1905,
+      "date_en": "b. ~1872",
+      "date_ru": "род. ок. 1872",
+      "place_id": "mindyany",
+      "category": "document",
+      "title_en": "Osip / Józef / Iosif Kondratowicz — Archival Scan",
+      "title_ru": "Осип / Юзеф / Иосиф Кондратович — архивный скан",
+      "summary_en": "June 19, 1905 marriage of brother-in-law Józef Mikulewicz (Ławaryszki #36, LVIA 1401/1/25), naming Józef Kondratowicz as witness.",
+      "summary_ru": "Запись о венчании шурина Юзефа Микулевича от 19 июня 1905 г. (Лаваришки, № 36, LVIA 1401/1/25), где Юзеф Кондратович указан свидетелем.",
+      "source_en": "Mindyany, Polany volost (Soly RC parish), Belarus",
+      "source_ru": "Миндяны, Полянская волость (Сольский РК приход), Беларусь",
+      "parsed_en": "Father of Ivan Iosifovich Kondratovich and son of Jan Kondratowicz and Marianna née Pilecka. Recorded as a 23-year-old bachelor and peasant of Polany volost (parishioner of Soly Catholic Church) when he traveled ~15 km west across what is today the Belarus–Lithuania border to marry Franciszka Mikulewicz on February 5, 1895 at Ławaryszki (Lavoriškės) Parish Church.",
+      "parsed_ru": "Отец Ивана Иосифовича Кондратовича и сын Яна Кондратовича и Марианны урожд. Пилецкой. Записан как 23-летний холостой крестьянин Полянской волости (прихожанин Сольского католического костёла), когда проехал около 15 км на запад через нынешнюю белорусско-литовскую границу, чтобы 5 февраля 1895 года обвенчаться с Францишкой Микулевич в приходском костёле в Лаваришках.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jozef-kondratowicz",
+        "jozef-mikulewicz"
+      ]
+    },
+    {
+      "id": "art-038",
+      "src": "/assets/genealogy/portraits/siauliai_1906_sadovaya.jpg",
+      "year": 1906,
+      "date_en": "fl. 1880s – 1890s",
+      "date_ru": "упом. в 1880-х – 1890-х гг.",
+      "place_id": "siauliai",
+      "category": "place",
+      "title_en": "Jakubas (Jokūbas) Bukantis — Archival Scan",
+      "title_ru": "Якубас (Йокубас) Букантис — архивный скан",
+      "summary_en": "Šiauliai (Szawle), Sadovaya Street — photographed in 1906, the exact year before Alexander Bukantis emigrated (Wikimedia Commons, Public Domain).",
+      "summary_ru": "Шяуляй (Шавли / Szawle), Садовая улица — фотография 1906 года, за год до эмиграции Александра Букантиса (Викисклад, общественное достояние).",
+      "source_en": "Šiauliai (Samogitia / Kovno Gov.), Lithuania",
+      "source_ru": "Шяуляй (Жемайтия / Ковенская губ.), Литва",
+      "parsed_en": "American records of both brothers name their father as Jacob, or Jakub, Bukantis: the passenger lists of 1907 and 1908, Julius's Boston marriage of 1915 and the Pennsylvania death certificate of 1924.\n\nHe is very probably the Jakub Bukantis, 27, who married Emilia Bartoszewicz in Kelmė on January 29, 1880. That entry names his parents as Benedykt and Marta née Andrzejewska.",
+      "parsed_ru": "Американские документы обоих братьев называют отцом Якуба (Jacob) Букантиса: списки пассажиров 1907 и 1908 годов, бостонский брак Юлиуса 1915 года и пенсильванское свидетельство о смерти 1924 года.\n\nОчень вероятно, что это Яков Букантис, 27 лет, который обвенчался с Эмилией Бартошевич в Кельме 29 января 1880 года. В той записи его родители – Бенедикт и Марта, урождённая Андржеевская.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jakubas-bukantis"
+      ]
+    },
+    {
+      "id": "art-028",
+      "src": "/assets/genealogy/1907_manifest_alexander_bukantis.jpg",
+      "year": 1907,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Sept 19, 1907 SS Moskwa Ellis Island manifest (Page 1): Alexander Buksnitzky (penciled Impetigo / Hold), father Mr. Jacob Bukantis of Schaulen, bound for Millinocket, ME.",
+      "summary_ru": "Судовой список п/х «Москва» от 19 сентября 1907 г., Эллис-Айленд (стр. 1): Alexander Buksnitzky (пометка Impetigo / Hold), отец Mr. Jacob Bukantis из Шавли, следовал в Миллинокет (Мэн).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-031",
+      "src": "/assets/genealogy/1916_cert_of_arrival_1907_Moskwa_Alexander_Buksnitzky.jpg",
+      "year": 1907,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Certificate of Arrival (#791973) confirming Sept 19, 1907 arrival on SS Moskwa under alias Alexander Buksnitzky.",
+      "summary_ru": "Свидетельство о прибытии (№ 791973), подтверждающее прибытие 19 сентября 1907 г. на пароходе «Москва» (SS Moskwa) под именем Alexander Buksnitzky.",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-029",
+      "src": "/assets/genealogy/1910_declaration_julius_alexander_bukantis.jpg",
+      "year": 1910,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Nov 7, 1910 consecutive Boston Declarations of Intention: Julius Bukantis (#11324, b. Sept 17, 1883) and Alexander Bukantis (#11325, b. Nov 17, 1881).",
+      "summary_ru": "Смежные бостонские декларации о намерениях от 7 ноября 1910 г.: Юлиус Букантис (№ 11324, р. 17 сент. 1883) и Александр Букантис (№ 11325, р. 17 нояб. 1881).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis",
+        "julius-bukantis"
+      ]
+    },
+    {
+      "id": "art-032",
+      "src": "/assets/genealogy/1916_declaration_of_intention_1910_Alexander_Bukantis.jpg",
+      "year": 1910,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Nov 7, 1910 Boston Declaration of Intention (#11325) swearing Nov 17, 1881 birth in Šiauliai (Szauli).",
+      "summary_ru": "Бостонская декларация о намерениях от 7 ноября 1910 г. (№ 11325) с присяжным указанием даты рождения 17 ноября 1881 г. в Шяуляе (Szauli).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-054",
+      "src": "/assets/genealogy/portraits/anele_bukantiene.jpg",
+      "year": 1910,
+      "date_en": "1910 – 1984 (Awarded 2018)",
+      "date_ru": "1910 – 1984 (награждены в 2018 г.)",
+      "place_id": "siauliai",
+      "category": "portrait",
+      "title_en": "Aleksandras Bukantis (1910–1984) & Anelė Bukantienė",
+      "title_ru": "Александрас Букантис (1910–1984) и Анеле Букантене",
+      "summary_en": "Aleksandras Bukantis (1910–1984) & Anelė Bukantienė",
+      "summary_ru": "Александрас Букантис (1910–1984) и Анеле Букантене",
+      "source_en": "Vimžiai, Kelmė Dist. (Šiauliai County), Lithuania",
+      "source_ru": "Вимжяй, Кельмеский р-н (Шяуляйский уезд), Литва",
+      "parsed_en": "Posthumously awarded Lithuania's Life Saviour's Cross (Žūvančiųjų gelbėjimo kryžius) in 2018 for rescuing Josifas Senzulis during the Holocaust (documented in Lithuania's rescuedchild.lt archive, Fond V-147).",
+      "parsed_ru": "Посмертно награждены литовским Крестом Спасения погибающих (Žūvančiųjų gelbėjimo kryžius) в 2018 г. за спасение Иосифаса Сензулиса в годы Холокоста (документально зафиксировано в литовском архиве rescuedchild.lt, Fond V-147).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "aleksandras-anele-bukantis"
+      ]
+    },
+    {
+      "id": "art-027",
+      "src": "/assets/genealogy/1915_birth_jacob_bukantis_shavli.jpg",
+      "year": 1915,
+      "date_en": "Feb 23, 1915 – Feb 25, 1983",
+      "date_ru": "23 февр. 1915 – 25 февр. 1983",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Jacob George Bukantas — Archival Scan",
+      "title_ru": "Джейкоб Джордж Букантас — архивный скан",
+      "summary_en": "Feb 23, 1915 Boston Birth Return (#2594, 377A/399A Broadway) for Jacob Bukantis — naming parents Alexander & Mary (with Alexander's handwritten 'Shavli. Kowna' for Mary's birthplace).",
+      "summary_ru": "Бостонское свидетельство о рождении от 23 февраля 1915 г. (№ 2594, 377A/399A Broadway) для Джейкоба Букантиса — указаны родители Александр и Мэри (с записью рукой Александра «Shavli. Kowna» для места рождения Мэри).",
+      "source_en": "Boston, MA → Brooklyn & Long Island → Orange Co., NY",
+      "source_ru": "Бостон, Массачусетс → Бруклин и Лонг-Айленд → округ Ориндж, Нью-Йорк",
+      "parsed_en": "Born February 23, 1915 in Boston, Massachusetts—the very day his uncle Julius Bukantis's South Boston marriage was officially recorded—to Lithuanian immigrants Alexander Bukantis and Mary Yankaskis. Raised in Buffalo and Brooklyn, he finished four years of high school and married Valentina D. Malinowski around 1938.",
+      "parsed_ru": "Родился 23 февраля 1915 года в Бостоне (штат Массачусетс) — именно в тот день, когда была официально зарегистрирована свадьба его дяди Юлиуса Букантиса в Южном Бостоне, — в семье литовских иммигрантов Александра Букантиса и Мэри Янкаскис. Вырос в Буффало и Бруклине, окончил четыре класса старшей школы и около 1938 года женился на Валентине Д. Малиновски.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jacob-george-bukantas",
+        "mary-yankaskis"
+      ]
+    },
+    {
+      "id": "art-036",
+      "src": "/assets/genealogy/portraits/libau_harbor_1915.jpg",
+      "year": 1915,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "place",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Port of Libau (Liepāja, Latvia), 1915 postcard — Imperial Russia's ice-free Baltic emigration port where Alexander embarked ca. Sept 3, 1907 (Wikimedia Commons, Public Domain).",
+      "summary_ru": "Порт Либава (Лиепая, Латвия), почтовая открытка 1915 г. — незамерзающий балтийский порт эмиграции Российской империи, откуда Александр отплыл ок. 3 сентября 1907 г. (Викисклад, общественное достояние).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-037",
+      "src": "/assets/genealogy/1915_marriage_Julius_Bukantis_Boston_MA.jpg",
+      "year": 1915,
+      "date_en": "b. Sept 17, 1883",
+      "date_ru": "р. 17 сент. 1883",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Julius Bukantis (Bukautis) — Archival Scan",
+      "title_ru": "Юлиус Букантис (Букаутис) — архивный скан",
+      "summary_en": "Feb 7, 1915 South Boston marriage return (#1045) for Julius Bukantis & Constance V. Stankovitch, naming parents Jacob Bukautis & Amelia Bartasivitch.",
+      "summary_ru": "Запись о браке от 7 февраля 1915 г. в Южном Бостоне (№ 1045): Юлиус Букантис и Констанс В. Станкович; указаны родители — Джейкоб Букаутис и Амелия Бартасивич.",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → South Boston & North End, MA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Южный Бостон и Норт-Энд, Массачусетс",
+      "parsed_en": "Completely unmentioned in modern family lore, Julius Bukantis emerged from Boston's 1915 marriage registers (#1045) and primary scans as Alexander's confirmed younger brother — independently naming parents Jacob Bukantis and Amelia Bartašiūtė.\n\nEXACT DOB & 1908 ARRIVAL: His consecutive Nov 7, 1910 Boston Declaration of Intention (#11324, filed right beside Alexander's #11325) shows Julius was born SEPTEMBER 17, 1883 in Šiauliai (his 1915 marriage return understated his age as 27). He sailed aboard RMS Saxonia, arriving in Boston on May 29, 1908 with passage paid by brother Alexander at P.O. Box 630, Millinocket, ME. By April 1910 both brothers shared a boarding house at 30 W. Broadway, South Boston — the same tenement as Keleivis founder Jurgis G. Gegužis — and in 1913 co-resided at 278 Broadway. Married Constance V. Stankovitch on Feb 7, 1915 at St. Peter Lithuanian RC Church; operated at 77A Endicott St. and 94 Blackstone St. as custom tailor, steamship ticket agent, banking broker & Lithuanian book distributor. South Boston's 1919 Darbininkas also documents kinswoman Paulina Bukantis at 89 Swallow St., South Boston (near tailor John Bukantis at 39 Swallow St.), alongside cousin George R. Bukantis (Bourne 1948) and Joseph V. Bukantis (Trenton, NJ / Bourne 1977).\n\nAUG 13, 1916 ST. LOUIS MARRIAGE LEAD: Four months after disappearing from Boston/Cambridge (Apr 1916), St. Joseph Lithuanian Catholic Church in St. Louis, MO records the Aug 13, 1916 marriage of Julius Bukantis × Ida Gedvilas (Gailus), explicitly naming Jacob Bukantis.",
+      "parsed_ru": "Не упоминавшийся в поздних семейных преданиях, Юлиус Букантис найден по бостонской брачной записи 1915 г. (№ 1045) и первоисточникам  как подтверждённый младший брат Александра — в документах независимо указаны те же родители, Джейкоб Букантис и Амелия Барташюте.\n\nТОЧНАЯ ДАТА РОЖДЕНИЯ И ПРИБЫТИЕ 1908 Г.: Смежная бостонская декларация о намерениях от 7 ноября 1910 г. (№ 11324, на том же листе рядом с № 11325 Александра) показывает, что Юлиус родился 17 СЕНТЯБРЯ 1883 года в Шяуляе (в брачной записи 1915 г. его возраст был занижен до 27 лет). Он прибыл в Бостон 29 мая 1908 года на пароходе RMS Saxonia — билет оплатил брат Александр с адреса P.O. Box 630 в Миллинокете, штат Мэн. В апреле 1910 г. оба брата жили в Южном Бостоне (30 W. Broadway) — в одном доме с основателем газеты «Keleivis» Юргисом Г. Гегужисом, а в 1913 г. вместе снимали жильё на 278 Broadway. 7 февраля 1915 г. обвенчался с Констанс В. Станкович в церкви Св. Петра; держал ателье и агентство на 77A Endicott St. и 94 Blackstone St. В газете «Darbininkas» за 1919 г. также выявлена родственница Паулина Букантис (89 Swallow St., Южный Бостон — рядом с портным Джоном Букантисом на 39 Swallow St.), а в индексах Массачусетса — Джордж Р. Букантис (Борн, 1948) и Джозеф В. Букантис (Трентон / Борн, 1977).\n\nЗАЦЕПКА В СЕНТ-ЛУИСЕ (13 авг. 1916): После исчезновения из Бостона/Кембриджа в апреле 1916 г. приходская книга литовского костёла св. Иосифа в Сент-Луисе (Миссури) фиксирует брак Julius Bukantis × Ida Gedvilas (13 авг. 1916 г.) с прямым упоминанием Jacob Bukantis.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "julius-bukantis"
+      ]
+    },
+    {
+      "id": "art-004",
+      "src": "/assets/genealogy/portraits/vilnius_ivan_zakharovich_kuznetsov_headstone.jpg",
+      "year": 1920,
+      "date_en": "1920 – bur. Apr 9, 1980",
+      "date_ru": "1920 – пох. 9 апр. 1980",
+      "place_id": "vilnius",
+      "category": "headstone",
+      "title_en": "Ivan Zakharovich Kuznetsov — Archival Scan",
+      "title_ru": "Иван Захарович Кузнецов — архивный скан",
+      "summary_en": "Vilnius Old Believer Cemetery (Sector 14, Plot 14): Headstone of Ivan Zakharovich Kuznetsov (1920–1980, 'ОТ СЫНА') and adjacent family stone of wife Juljana (1926–1994), daughter Nadežda, & grandson Ruslan.",
+      "summary_ru": "Вильнюсское старообрядческое кладбище (сектор 14, место 14): памятник Ивана Захаровича Кузнецова (1920–1980, «ОТ СЫНА») и семейный памятник супруги Юльяны (1926–1994), дочери Надежды и внука Руслана.",
+      "source_en": "Vilnius, Lithuania (bur. Vilnius Old Believer Cemetery, Sec. 14 Plot 14)",
+      "source_ru": "Вильнюс, Литва (Вильнюсское старообрядческое кладбище, сектор 14, уч. 14)",
+      "parsed_en": "Ivan Zakharovich Kuznetsov is buried in the same Vilnius cemetery as Savva and Anna, in section 14, plot 14. The surname, the patronymic Zakharovich and the birth year fit an older brother of Savva. No record says so, and the family has not confirmed it.\n\nBuried beside him are Juljana Kuznetsova (1926–1994), probably his wife; Nadežda Ivanovna Sereikienė (1950–1974), probably his daughter; and Ruslanas Sereika (1970–2005). The stone is dedicated \"From his son\".",
+      "parsed_ru": "Иван Захарович Кузнецов похоронен на том же вильнюсском кладбище, что Савва и Анна: сектор 14, участок 14. Фамилия, отчество Захарович и год рождения подходят старшему брату Саввы. Но ни в одном документе этого нет, и семья это пока не подтвердила.\n\nРядом похоронены Юлиана Кузнецова (1926–1994), вероятно, жена; Надежда Ивановна Серейкене (1950–1974), вероятно, дочь; и Руслан Серейка (1970–2005). На камне надпись «От сына».",
+      "callouts": [],
+      "linkedNodeIds": [
+        "ivan-zakharovich-kuznetsov"
+      ]
+    },
+    {
+      "id": "art-030",
+      "src": "/assets/genealogy/1924_death_alex_bukentis_pa.jpg",
+      "year": 1924,
+      "date_en": "Nov 17, 1881 – July 31, 1924",
+      "date_ru": "17 нояб. 1881 – 31 июля 1924",
+      "place_id": "siauliai",
+      "category": "document",
+      "title_en": "Alexander Bukantis (Buksnitzky) — Archival Scan",
+      "title_ru": "Александр Букантис (Буксницкий) — архивный скан",
+      "summary_en": "Pennsylvania Death Certificate #72522: Alex Bukentis (Hanover Twp. machinist, parents Jacob & Amelia), struck by automobile and died July 31, 1924 at Wilkes-Barre City Hospital; buried Aug 4, 1924, Plymouth, PA.",
+      "summary_ru": "Свидетельство о смерти штата Пенсильвания № 72522: Alex Bukentis (механик из Хановер-Тауншип, родители Jacob и Amelia), сбит автомобилем и умер 31 июля 1924 г. в больнице Уилкс-Барре; похоронен 4 авг. 1924 г. в Плимуте (PA).",
+      "source_en": "Šiauliai, Lithuania → Millinocket, ME → Boston → Buffalo → Brooklyn → Wilkes-Barre, PA",
+      "source_ru": "Шяуляй, Литва → Миллинокет (Мэн) → Бостон → Буффало → Бруклин → Уилкс-Барре (Пенсильвания)",
+      "parsed_en": "Born November 17, 1881 in Šiauliai (Szauli), Lithuania (Kovno Governorate) to Jakubas (Jacob) Bukantis and Emilija Bartašiūtė. Embarked at Libau ca. Sept 3, 1907 aboard Russian Volunteer Fleet liner SS Moskwa (ex-SS Fürst Bismarck, which carried Tchaikovsky in 1891 and made only ~4 Libau–NY trips in 1907), arriving at Ellis Island on Sept 19, 1907 under alias 'Alexander Buksnitzky' (Certificate of Arrival #791973; manifest bears a penciled 'Impetigo / Hold' detention note and lists father 'Mr. Jacob Bukantis, Schaulen, Gouv Kowno').",
+      "parsed_ru": "Родился 17 ноября 1881 года в Шяуляе (Шавли / Szauli), Литва (Ковенская губ.), в семье Якубаса (Джейкоба) Букантиса и Эмилии Барташюте. Около 3 сентября 1907 года отплыл из Либавы на пароходе Добровольного флота «Москва» (бывш. SS Fürst Bismarck, который в 1891 г. вёз Чайковского и в 1907 г. совершил всего ~4 рейса Либава–Нью-Йорк) и прибыл на остров Эллис 19 сентября 1907 года под записью «Alexander Buksnitzky» (Свидетельство № 791973; на полях судового списка карандашная пометка «Impetigo / Hold» — краткий карантин, отец указан как «Mr. Jacob Bukantis, Schaulen, Gouv Kowno»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "alexander-bukantis"
+      ]
+    },
+    {
+      "id": "art-044",
+      "src": "/assets/genealogy/portraits/boleslaw_mikulewicz_turwid.jpg",
+      "year": 1925,
+      "date_en": "Dec 15, 1925 – Mar 2, 1949",
+      "date_ru": "15 дек. 1925 – 2 марта 1949",
+      "place_id": "koloboryszki",
+      "category": "portrait",
+      "title_en": "Bolesław Mikulewicz \"Turwid\"",
+      "title_ru": "Болеслав Микулевич «Турвид»",
+      "summary_en": "Bolesław Mikulewicz \"Turwid\"",
+      "summary_ru": "Болеслав Микулевич «Турвид»",
+      "source_en": "Vilnius (25 km from Lavoriškės) → Gdańsk Prison",
+      "source_ru": "Вильнюс (25 км от Лаваришек) → Гданьская тюрьма",
+      "parsed_en": "Born in Vilnius just ~25 km west of Lavoriškės and Kołoboryszki, Bolesław Mikulewicz joined the anti-Nazi underground as a 13-year-old Scout in September 1939. In 1944 he fought in the 4th Wilno AK Brigade 'Narocz' (sabotage platoon of Lt. Feliks Selmanowicz 'Zagończyk').",
+      "parsed_ru": "Родился в Вильно всего в ~25 км к западу от Лаваришек и Колоборышек. В сентябре 1939 года 13-летним харцером вступил в антинацистское подполье. В 1944 году сражался в 4-й Виленской бригаде Армии Крайовой (АК) «Нарочь» (диверсионный взвод поручика Феликса Сельмановича «Загоньчика»).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "boleslaw-mikulewicz-turwid"
+      ]
+    },
+    {
+      "id": "art-047",
+      "src": "/assets/genealogy/portraits/deguciai_old_believers_1930.jpg",
+      "year": 1930,
+      "date_en": "1890 – 1968",
+      "date_ru": "1890 – 1968",
+      "place_id": "aukstakalniai",
+      "category": "headstone",
+      "title_en": "Aukštakalniai Kuznetsov Cantors & Degučiai Savva — Archival Scan",
+      "title_ru": "Головщики Кузнецовы из Аукштакальняя и Савва из Дегучая — архивный скан",
+      "summary_en": "Old Believers by the Degučiai village Old Believer cemetery fence, Zarasai District (~1930, photographer Juozas Daubaras; Lithuanian National Museum, LIMIS-1140408522, Public Domain).",
+      "summary_ru": "Старообрядцы у ограды старообрядческого кладбища д. Дегучай, Зарасайский район (~1930, фотограф Юозас Даубарас; Национальный музей Литвы, LIMIS-1140408522, общественное достояние).",
+      "source_en": "Aukštakalniai (Ignalina) & Degučiai (Zarasai), Lithuania",
+      "source_ru": "Аукштакальняй (Игналина) и Дегучай (Зарасай), Литва",
+      "parsed_en": "FOUNDED IN 1864: the Old Believer newspaper Mech Dukhovny (no. 10, p. 5) says local Old Believers created the Aukštakalniai community in 1864. Other histories put it earlier. Baltic Old Believer histories (Baranovsky & Potashenko 2005; Degučiai Chronicle by V. I. Zolotov, 1656–1851) place its founding around 1850, in the aftermath of the Tsarist destruction of the Degučiai Old Believer Monastery—institutionally linking Aukštakalniai's Kuznetsov and Ragozin families to the Degučiai diaspora (20 km north, where Savva Polikarpovich Kuznecov [1890–1968] is buried).",
+      "parsed_ru": "ОБЩИНА СОЗДАНА В 1864 ГОДУ: так пишет старообрядческая газета «Меч духовный» (№ 10, с. 5). По другим источникам, раньше. Историография старообрядцев-поморцев Прибалтики (Барановский и Поташенко, 2005; «Дегуцкий летописец» В. И. Золотова, 1656–1851) относит её основание примерно к 1850 г., после закрытия царскими властями Дегуцкого старообрядческого монастыря — это институционально связывает семьи Кузнецовых и Рагозиных из Аукштакальняя с дегуцкой диаспорой (в 20 км к северу, где похоронен Савва Поликарпович Кузнецов, 1890–1968).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "aukstakalniai-cantors-deguciai",
+        "rogozin-aukstakalniai-mentor"
+      ]
+    },
+    {
+      "id": "art-048",
+      "src": "/assets/genealogy/portraits/aukstakalniai_house_1936.jpg",
+      "year": 1936,
+      "date_en": "1890 – 1968",
+      "date_ru": "1890 – 1968",
+      "place_id": "aukstakalniai",
+      "category": "place",
+      "title_en": "Aukštakalniai Kuznetsov Cantors & Degučiai Savva — Archival Scan",
+      "title_ru": "Головщики Кузнецовы из Аукштакальняя и Савва из Дегучая — архивный скан",
+      "summary_en": "Traditional Old Believer timber homestead in Aukštakalniai, 1936 (Lithuanian National Museum / ePaveldas, Public Domain).",
+      "summary_ru": "Традиционная деревянная старообрядческая усадьба в Аукштакальняе, 1936 г. (Национальный музей Литвы / ePaveldas, общественное достояние).",
+      "source_en": "Aukštakalniai (Ignalina) & Degučiai (Zarasai), Lithuania",
+      "source_ru": "Аукштакальняй (Игналина) и Дегучай (Зарасай), Литва",
+      "parsed_en": "FOUNDED IN 1864: the Old Believer newspaper Mech Dukhovny (no. 10, p. 5) says local Old Believers created the Aukštakalniai community in 1864. Other histories put it earlier. Baltic Old Believer histories (Baranovsky & Potashenko 2005; Degučiai Chronicle by V. I. Zolotov, 1656–1851) place its founding around 1850, in the aftermath of the Tsarist destruction of the Degučiai Old Believer Monastery—institutionally linking Aukštakalniai's Kuznetsov and Ragozin families to the Degučiai diaspora (20 km north, where Savva Polikarpovich Kuznecov [1890–1968] is buried).",
+      "parsed_ru": "ОБЩИНА СОЗДАНА В 1864 ГОДУ: так пишет старообрядческая газета «Меч духовный» (№ 10, с. 5). По другим источникам, раньше. Историография старообрядцев-поморцев Прибалтики (Барановский и Поташенко, 2005; «Дегуцкий летописец» В. И. Золотова, 1656–1851) относит её основание примерно к 1850 г., после закрытия царскими властями Дегуцкого старообрядческого монастыря — это институционально связывает семьи Кузнецовых и Рагозиных из Аукштакальняя с дегуцкой диаспорой (в 20 км к северу, где похоронен Савва Поликарпович Кузнецов, 1890–1968).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "aukstakalniai-cantors-deguciai"
+      ]
+    },
+    {
+      "id": "art-052",
+      "src": "/assets/genealogy/portraits/alfonsas_bukontas.jpg",
+      "year": 1941,
+      "date_en": "Jeronimas 1903–1945 · Alfonsas 1941–2026",
+      "date_ru": "Иеронимас 1903–1945 · Альфонсас 1941–2026",
+      "place_id": "mindyany",
+      "category": "portrait",
+      "title_en": "Poet & translator Alfonsas Bukontas (1941–2026) in Vilnius, 1989 (Vilna Gaon Museum)",
+      "title_ru": "Иеронимас (1903–1945) и Мария Буконтасы — архивный скан",
+      "summary_en": "Poet & translator Alfonsas Bukontas (1941–2026) in Vilnius, 1989 (Vilna Gaon Museum)",
+      "summary_ru": "Поэт и переводчик Альфонсас Буконтас (1941–2026) в Вильнюсе, 1989 г. (Музей Виленского Гаона)",
+      "source_en": "Dapšiai, Mažeikiai Dist., Samogitia, Lithuania",
+      "source_ru": "Дапшяй, Мажейкяйский р-н, Жемайтия, Литва",
+      "parsed_en": "In Dapšiai, Samogitia, Jeronimas and Marija Bukontas sheltered and adopted Jewish infant Mordechajus Michnickis during the Holocaust, saving his life at mortal peril. Arrested by Soviet NKVD/MGB in 1945, Jeronimas tragically perished in an Arkhangelsk Gulag camp (later rehabilitated).",
+      "parsed_ru": "В жемайтской деревне Дапшяй Иеронимас и Мария Буконтасы в годы Холокоста со смертельным риском укрыли и усыновили еврейского младенца Мордехаюса Михницкиса, сохранив ему жизнь. В 1945 г. Иеронимас был арестован советскими органами НКВД/МГБ и трагически погиб в лагере ГУЛАГа в Архангельской области (впоследствии реабилитирован).",
+      "callouts": [],
+      "linkedNodeIds": [
+        "jeronimas-marija-bukontas"
+      ]
+    },
+    {
+      "id": "art-001",
+      "src": "/assets/images/gardner-lab-portrait.jpg",
+      "year": 2001,
+      "date_en": "b. ██",
+      "date_ru": "род. ██",
+      "place_id": "mindyany",
+      "category": "portrait",
+      "title_en": "George Vengrovski",
+      "title_ru": "Георгий (Джордж) Венгровский",
+      "summary_en": "George Vengrovski",
+      "summary_ru": "Георгий (Джордж) Венгровский",
+      "source_en": "United States",
+      "source_ru": "США",
+      "parsed_en": "George Vengrovski began this archival investigation from a single family heirloom: a 1965 Soviet Belarusian duplicate birth certificate for Ivan Iosifovich Kondratovich (born 1901 in Mindyany, Ostrovets District), shared by his father Ivan Vengrovski.\n\nCross-referencing handwritten 19th-century Lithuanian church registers, Polish interwar archives, and Eastern Lithuanian Old Believer cemetery databases led to records of the family in the 1800s, and of the same surnames in the same parishes back to 1700–1703.",
+      "parsed_ru": "Георгий Венгровский начал это архивное исследование с единственной семейной реликвии: повторного советского свидетельства о рождении 1965 года, выданного на имя Ивана Иосифовича Кондратовича (родившегося в 1901 году в деревне Миндяны Островецкого района), которым поделился его отец Иван Венгровский.\n\nСопоставление рукописных литовских костёльных метрик XIX века, польских межвоенных архивов и баз данных старообрядческих кладбищ Восточной Литвы привело к записям о семье в XIX веке и о тех же фамилиях в тех же приходах с 1700–1703 годов.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "george-vengrovski"
+      ]
+    },
+    {
+      "id": "art-010",
+      "src": "/assets/genealogy/portraits/aukstakalniai_prov_kuznetsov_headstone_2024.jpg",
+      "year": 2024,
+      "date_en": "1871 – 1945",
+      "date_ru": "1871 – 1945",
+      "place_id": "aukstakalniai",
+      "category": "headstone",
+      "title_en": "Prov Mikhailovich Kuznetsov — Archival Scan",
+      "title_ru": "Пров Михайлович Кузнецов — архивный скан",
+      "summary_en": "July 7, 2024 photo — Black granite plaque of Prov Mikhailovich Kuznetsov (1871–1945) and family, 5 m NW of Zakhary & Tatyana.",
+      "summary_ru": "Фото от 7 июля 2024 г. — Чёрная гранитная плита Прова Михайловича Кузнецова (1871–1945) и семьи, в 5 м к СЗ от Захария и Татьяны.",
+      "source_en": "Aukštakalniai Old Believer Church & Cemetery II, Lithuania",
+      "source_ru": "Аукштакальняйский старообрядческий храм и II кладбище, Литва",
+      "parsed_en": "Prov Kuznetsov is buried about five meters from Zakhary in Aukštakalniai. A 2005 book on Baltic Old Believers calls him Prov Mikhailovich and lists him as a church reader there. The shared patronymic, surname and cemetery suggest that he was Zakhary's brother, but no record says so.\n\nHis family plaque names Kapitalina (1876–1941), Kondraty (1900–1980), Stefan (1943–1974) and Dariya (1944–1946). Next to it lies Grigory Provich Kuznetsov (1912–1946), also a church reader, with his wife Nadezhda (1915–1995). Their daughter was Fotiniya Kurakina, who chaired the Zarasai Old Believer community.",
+      "parsed_ru": "Пров Кузнецов похоронен примерно в пяти метрах от Захария в Аукштакальняе. Книга 2005 года о староверах Балтии называет его Провом Михайловичем и причетником местного храма. Общие отчество, фамилия и кладбище говорят о том, что он мог быть братом Захария, но прямо это нигде не записано.\n\nНа семейной плите названы Капиталина (1876–1941), Кондратий (1900–1980), Стефан (1943–1974) и Дария (1944–1946). Рядом лежит Григорий Провович Кузнецов (1912–1946), тоже причетник, с женой Надеждой (1915–1995). Их дочь Фотиния Куракина возглавляла старообрядческую общину Зарасая.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "prov-mikhailovich-kuznetsov",
+        "aukstakalniai-cantors-deguciai"
+      ]
+    },
+    {
+      "id": "art-011",
+      "src": "/assets/genealogy/portraits/aukstakalniai_grigory_kuznetsov_headstone_2024.jpg",
+      "year": 2024,
+      "date_en": "1871 – 1945",
+      "date_ru": "1871 – 1945",
+      "place_id": "aukstakalniai",
+      "category": "headstone",
+      "title_en": "Prov Mikhailovich Kuznetsov — Archival Scan",
+      "title_ru": "Пров Михайлович Кузнецов — архивный скан",
+      "summary_en": "July 7, 2024 photo — Adjacent headstone of son Grigory Provich Kuznetsov (1912–1946, church reader) & wife Nadezhda (1915–1995).",
+      "summary_ru": "Фото от 7 июля 2024 г. — Соседний памятник сына, причетника Григория Провича Кузнецова (1912–1946) и жены Надежды (1915–1995).",
+      "source_en": "Aukštakalniai Old Believer Church & Cemetery II, Lithuania",
+      "source_ru": "Аукштакальняйский старообрядческий храм и II кладбище, Литва",
+      "parsed_en": "Prov Kuznetsov is buried about five meters from Zakhary in Aukštakalniai. A 2005 book on Baltic Old Believers calls him Prov Mikhailovich and lists him as a church reader there. The shared patronymic, surname and cemetery suggest that he was Zakhary's brother, but no record says so.\n\nHis family plaque names Kapitalina (1876–1941), Kondraty (1900–1980), Stefan (1943–1974) and Dariya (1944–1946). Next to it lies Grigory Provich Kuznetsov (1912–1946), also a church reader, with his wife Nadezhda (1915–1995). Their daughter was Fotiniya Kurakina, who chaired the Zarasai Old Believer community.",
+      "parsed_ru": "Пров Кузнецов похоронен примерно в пяти метрах от Захария в Аукштакальняе. Книга 2005 года о староверах Балтии называет его Провом Михайловичем и причетником местного храма. Общие отчество, фамилия и кладбище говорят о том, что он мог быть братом Захария, но прямо это нигде не записано.\n\nНа семейной плите названы Капиталина (1876–1941), Кондратий (1900–1980), Стефан (1943–1974) и Дария (1944–1946). Рядом лежит Григорий Провович Кузнецов (1912–1946), тоже причетник, с женой Надеждой (1915–1995). Их дочь Фотиния Куракина возглавляла старообрядческую общину Зарасая.",
+      "callouts": [],
+      "linkedNodeIds": [
+        "prov-mikhailovich-kuznetsov",
+        "aukstakalniai-cantors-deguciai"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "id": "st-1528",
+      "year": 1528,
+      "year_label": "1528",
+      "title_en": "The Grand Duchy Military Census",
+      "title_ru": "Перепись войска Великого княжества Литовского",
+      "summary_en": "The 1528 military census of the Grand Duchy of Lithuania lists landowners with surnames like Kondratowicz, Pilecki, Narwojsz, Bukontowicz and Bartoszewicz. No connection to these families is known.",
+      "summary_ru": "В переписи войска Великого княжества Литовского 1528 года есть землевладельцы с похожими фамилиями: Кондратович, Пилецкий, Нарвойш, Буконтович, Бартошевич. Связь с нашими семьями неизвестна.",
+      "image": "/assets/genealogy/1713_szumsk_narwoysz.jpg",
+      "place_id": "vilnius",
+      "nodeIds": [
+        "pre1700-1528-gdl-census",
+        "ostrowiec-1701-roots"
+      ]
+    },
+    {
+      "id": "st-1700",
+      "year": 1700,
+      "year_label": "1700–1713",
+      "title_en": "Earliest Parish Entries in Ostrowiec & Szumsk",
+      "title_ru": "Первые приходские записи в Островце и Шумске",
+      "summary_en": "Inside the earliest surviving Catholic books of Ostrowiec, Marcin & Zofia Węgrowski baptize Magdalena in Węgrele (1700), Stefan Pielak appears in 1701, and Kondratowicz enters in 1703 — while Page 1 of the 1713 Szumsk book names Narwojsz in Kiena.",
+      "summary_ru": "В древнейших книгах Островецкого прихода Мартин и Зофия Венгровские крестят Магдалену в Венгреле (1700), Стефан Пеляк записан в 1701-м, Кондратовичи — в 1703-м, а первая страница Шумской книги 1713 г. называет Нарвойшей в Кене.",
+      "image": "/assets/genealogy/1713_szumsk_narwoysz.jpg",
+      "place_id": "ostrovets",
+      "nodeIds": [
+        "ostrowiec-1701-roots",
+        "vengrovskaya-viktya-smilgi"
+      ]
+    },
+    {
+      "id": "st-1760",
+      "year": 1760,
+      "year_label": "1760",
+      "title_en": "A Chołchowski Baptism in Kołoboryszki",
+      "title_ru": "Крещение у Холховских в Колоборышках",
+      "summary_en": "Page 160 of the Szumsk register records Agatha, daughter of Lawrence and Christina Chołchowski of Kołoboryszki. Pietrulewicz and Narwojsz families appear on the same page, in other entries. The surnames match our lines, but no descent has been traced this far back.",
+      "summary_ru": "На странице 160 Шумской книги записано крещение Агаты, дочери Лаврентия и Кристины Холховских из Колоборышек. На той же странице, в других записях, есть Петрулевич и Нарвойш. Фамилии те же, что у наших предков, но родство так далеко пока не прослежено.",
+      "image": "/assets/genealogy/1760_koloboryszki_chelchowska.jpg",
+      "place_id": "koloboryszki",
+      "nodeIds": [
+        "rukojnie-szumsk-1798-roots",
+        "dominik-krystyna-chalkowski"
+      ]
+    },
+    {
+      "id": "st-1825",
+      "year": 1825,
+      "year_label": "1825",
+      "title_en": "Two Weddings Fifteen Kilometers Apart",
+      "title_ru": "Две свадьбы в пятнадцати километрах друг от друга",
+      "summary_en": "In 1825, Michał Kondratowicz marries Rozalia Dziemidowicz in Gudogaj (July 27, Mindyany) while across the future border Jan Mikulicz marries Ewa Narwojsz in Rukojnie — setting up the union of their grandchildren seventy years later.",
+      "summary_ru": "В один и тот же год Михал Кондратович венчается с Розалией Демидович в Гудогае (27 июля 1825 г., Миндяны), а в 15 км западнее Ян Микулич венчается с Евой Нарвойш в Рукойнях.",
+      "image": "/assets/genealogy/1874_marriage_Piotr_Mikulewicz_Magdalena_Chalkowska.jpg",
+      "place_id": "mindyany",
+      "nodeIds": [
+        "michal-rozalia-kondratowicz",
+        "jan-ewa-mikulicz"
+      ]
+    },
+    {
+      "id": "st-1861",
+      "year": 1861,
+      "year_label": "1861",
+      "title_en": "A Marriage in Słobódka",
+      "title_ru": "Венчание в Слободке",
+      "summary_en": "According to an index, Jan Kondratowicz and Marianna Pilecka of Mindyany married in Słobódka parish in 1861, no. 47. We have not yet seen the original page.",
+      "summary_ru": "По указателю, Ян Кондратович и Марианна Пилецкая из Миндян обвенчались в Слободском приходе в 1861 году, № 47. Подлинную страницу мы ещё не видели.",
+      "image": "/assets/genealogy/1888_wincenty_kondratowicz_marriage.jpg",
+      "place_id": "mindyany",
+      "nodeIds": [
+        "jan-kondratowicz",
+        "marianna-pilecka"
+      ]
+    },
+    {
+      "id": "st-1869",
+      "year": 1869,
+      "year_label": "1869–1873",
+      "title_en": "Old Believers Under Pressure in Aukštakalniai",
+      "title_ru": "Старообрядцы Аукштакальняя в годы гонений",
+      "summary_en": "The exact year Zakhary Mikhailovich Kuznetsov is born (1869), Tsarist authorities seal the Aukštakalniai Old Believer prayer house. Four years later (Jan 1873), 500 parishioners sign a collective petition to the Vilnius Governor-General (LVIA f. 378).",
+      "summary_ru": "В год рождения Захария Михайловича Кузнецова (1869) власти опечатали Аукштакальняйскую моленную. В январе 1873 г. 500 прихожан подали прошение виленскому генерал-губернатору (LVIA ф. 378).",
+      "image": "/assets/genealogy/portraits/zakhary_mikhailovich_kuznetsov.jpg",
+      "place_id": "aukstakalniai",
+      "nodeIds": [
+        "mikhail-kuznetsov",
+        "zakhar-kuznetsov",
+        "prov-mikhailovich-kuznetsov"
+      ]
+    },
+    {
+      "id": "st-1874",
+      "year": 1874,
+      "year_label": "1874–1882",
+      "title_en": "Piotr and Magdalena Marry",
+      "title_ru": "Венчание Петра и Магдалены",
+      "summary_en": "In May 1874 Piotr Mikulewicz marries Magdalena Chałkowska in Ławaryszki; two months later her sister Tekla marries Jan Żukowski. On a witness sheet of 1882 three crosses stand beside Piotr's name.",
+      "summary_ru": "В мае 1874 года Пётр Микулевич венчается с Магдаленой Халковской в Лаваришках, а два месяца спустя её сестра Текля выходит за Яна Жуковского. На листе свидетелей 1882 года рядом с именем Петра стоят три крестика.",
+      "image": "/assets/genealogy/1882_premarital_Piotr_Mikulewicz_crosses.jpg",
+      "place_id": "koloboryszki",
+      "nodeIds": [
+        "piotr-mikulewicz",
+        "magdalena-chalkowska",
+        "dominik-krystyna-chalkowski",
+        "tekla-chalkowska"
+      ]
+    },
+    {
+      "id": "st-1889",
+      "year": 1889,
+      "year_label": "1889",
+      "title_en": "124 Hectares in Tauragnai Volost",
+      "title_ru": "124 гектара в Таурагнайской волости",
+      "summary_en": "The printed 1889 Alphabetical List of Landowners of Kovno Governorate (p. 12, #134) lists only one Babakhin in the entire province: burgher Egor Grigorjevich Babakhin, owning 113½ desyatiny (≈ 124 hectares) in Tauragnai volost.",
+      "summary_ru": "В «Списке землевладельцев Ковенской губернии» (1889, с. 12, № 134) значится единственный Бабахин на всю губернию — мещанин Егор Григорьевич Бабахин, владевший 113½ десятинами (≈ 124 га).",
+      "image": "/assets/genealogy/portraits/necenai_village_1936.jpg",
+      "place_id": "necenai",
+      "nodeIds": [
+        "grigory-babakhin",
+        "domna-babakhina"
+      ]
+    },
+    {
+      "id": "st-1895",
+      "year": 1895,
+      "year_label": "1895",
+      "title_en": "Osip and Franciszka Marry in Ławaryszki",
+      "title_ru": "Венчание Осипа и Францишки в Лаваришках",
+      "summary_en": "On February 5, 1895, Osip Kondratowicz, 23, of Polany volost and Soly parish, marries Franciszka Mikulewicz, 17, in Ławaryszki. Seven witnesses are named.",
+      "summary_ru": "5 февраля 1895 года Осип Кондратович, 23 лет, из Полянской волости и Сольского прихода, венчается в Лаваришках с Францишкой Микулевич, 17 лет. Названы семь свидетелей.",
+      "image": "/assets/genealogy/1895_marriage_Jozef_Kondratowicz_Franciszka_Mikulewicz.jpg",
+      "place_id": "lavoriskes",
+      "nodeIds": [
+        "jozef-kondratowicz",
+        "franciszka-mikulewicz",
+        "wincenty-kondratowicz"
+      ]
+    },
+    {
+      "id": "st-1901",
+      "year": 1901,
+      "year_label": "1901",
+      "title_en": "Birth of Ivan Iosifovich in Mindyany",
+      "title_ru": "Рождение Ивана Иосифовича в Миндянах",
+      "summary_en": "Ivan is born in Mindyany on January 24, 1901. His baptism is registered at Soly church on February 10, entry no. 47.",
+      "summary_ru": "24 января 1901 года в Миндянах рождается Иван. Крещение записано в Сольском костёле 10 февраля, № 47.",
+      "image": "/assets/genealogy/1965_birth_cert_Ivan_Iosifovich_Kondratovich_1901.jpg",
+      "place_id": "mindyany",
+      "nodeIds": [
+        "ivan-iosifovich-kondratovich",
+        "jozef-kondratowicz",
+        "franciszka-mikulewicz"
+      ]
+    },
+    {
+      "id": "st-1907",
+      "year": 1907,
+      "year_label": "1907–1915",
+      "title_en": "Aboard SS Moskwa from Šiauliai to Boston",
+      "title_ru": "На пароходе «Москва» из Шяуляя в Бостон",
+      "summary_en": "In 1907, Alexander Bukantis leaves Šiauliai via Libau aboard SS Moskwa, followed by brother Julius in 1908. Alexander marries Mary Jankauskaitė in Brooklyn (1914) and welcomes son Jacob in Boston (1915).",
+      "summary_ru": "В 1907 г. Александр Букантис отплывает из Либавы на пароходе «Москва»; в 1908-м за ним следует брат Юлиус. В 1914 г. Александр женится на Марии Янкаускайте в Бруклине, в 1915-м в Бостоне рождается Джейкоб.",
+      "image": "/assets/genealogy/portraits/ss_moskwa_1898_painting.jpg",
+      "place_id": "libau",
+      "nodeIds": [
+        "alexander-bukantis",
+        "julius-bukantis",
+        "mary-yankaskis",
+        "jacob-george-bukantas"
+      ]
+    },
+    {
+      "id": "st-1909",
+      "year": 1909,
+      "year_label": "1909",
+      "title_en": "Seven Burgher Households on Perpetual Lease",
+      "title_ru": "Семь мещанских дворов на бессрочной аренде",
+      "summary_en": "The 1909 Vilensky Vremennik survey documents all of Aukštakalniai: just 7 Old Believer households (47 souls), legally burghers (мещане) rather than peasants, farming 160 desyatinas with 45% male literacy.",
+      "summary_ru": "«Виленский временник» (1909) описывает всё селение Аукштакальни: всего 7 старообрядческих дворов (47 душ), по сословию мещан, на 160 десятинах бессрочной аренды с 45% грамотности мужчин.",
+      "image": "/assets/genealogy/portraits/aukstakalniai_church_1936.jpg",
+      "place_id": "aukstakalniai",
+      "nodeIds": [
+        "mikhail-kuznetsov",
+        "zakhar-kuznetsov",
+        "prov-mikhailovich-kuznetsov"
+      ]
+    },
+    {
+      "id": "st-1926",
+      "year": 1926,
+      "year_label": "1926–1929",
+      "title_en": "Signatures in Mindyany, Births in Eastern Lithuania",
+      "title_ru": "Подписи в Миндянах и рождения в Восточной Литве",
+      "summary_en": "In 1926 the Mindyany school signs Poland's tribute to the United States for 150 years of independence. It carries 14 Kondratowicz signatures; how they were related to us is unknown. In March 1926 Savva Kuznetsov is born in Eastern Lithuania, and on February 25, 1929 Anna Konstantinova.",
+      "summary_ru": "В 1926 году школа в Миндянах подписывает польское приветствие Соединённым Штатам к 150-летию независимости. Там 14 подписей Кондратовичей; кем они нам приходятся, неизвестно. В марте 1926 года в Восточной Литве рождается Савва Кузнецов, а 25 февраля 1929 года – Анна Константинова.",
+      "image": "/assets/genealogy/portraits/aukstakalniai_house_1936.jpg",
+      "place_id": "mindyany",
+      "nodeIds": [
+        "mindziany-1926-school",
+        "savva-kuznetsov",
+        "anna-konstantinova"
+      ]
+    },
+    {
+      "id": "st-1935",
+      "year": 1935,
+      "year_label": "1935",
+      "title_en": "Timofej Konstantinov's Voice Preserved in Print",
+      "title_ru": "Голос Тимофея Константинова, сохранённый в печати",
+      "summary_en": "Lithuanian folklorist J. Preibys interviews Timofej Fomich Konstantinov (1898–1980), who recounts his birthplace in Jovainiškės ('Domicijanai') and legends along the road to Nečėnai — preserving our great-grandfather's own words.",
+      "summary_ru": "Фольклорист Ю. Прейбис записывает рассказ Тимофея Фомича Константинова (1898–1980), который называет место рождения — Йовайнишкес («Домициянай») — и предания у дороги на Неченай.",
+      "image": "/assets/genealogy/portraits/deguciai_old_believers_1930.jpg",
+      "place_id": "necenai",
+      "nodeIds": [
+        "t-konstantinov",
+        "foma-konstantinov",
+        "domna-babakhina"
+      ]
+    },
+    {
+      "id": "st-1942",
+      "year": 1942,
+      "year_label": "1938–1942",
+      "title_en": "From Mindyany to the Stasyukishki Farmstead",
+      "title_ru": "Из Миндян на хутор Стасюкишки",
+      "summary_en": "Cheslav, the eldest son of Ivan and Stanislava Kondratovich, is born in Mindyany in July 1938. By November 1942, when Zenon is born, the family is living on the Stasyukishki farmstead, about two kilometers away.",
+      "summary_ru": "В июле 1938 года в Миндянах родился Чеслав, старший сын Ивана и Станиславы Кондратовичей. К ноябрю 1942 года, когда родился Зенон, семья уже жила на хуторе Стасюкишки, примерно в двух километрах.",
+      "image": "/assets/genealogy/evidence/zenon.jpg",
+      "place_id": "stasiukiszki",
+      "nodeIds": [
+        "cheslav-ivanovich-vengrovski",
+        "zenon-kondratovich",
+        "ivan-iosifovich-kondratovich",
+        "stanislava-kazimirovna-kondratovich"
+      ]
+    },
+    {
+      "id": "st-1945",
+      "year": 1945,
+      "year_label": "1945–1947",
+      "title_en": "Monte Cassino, Vorkuta & The House of Mikulewicz",
+      "title_ru": "Монте-Кассино, Воркута и «дом Микулевича»",
+      "summary_en": "March 1945: Gunner Antoni Węgrowski of Drewieniki (3.5 km from Smilgi) falls in Italy after earning Monte Cassino Cross #22023. The same winter, Mikulewicz cousins from Kołoboryszki are sent to Vorkutlag — yet by Nov 1947 the local polling center is still 'Kowalczuki, dom Mikulewicza'.",
+      "summary_ru": "Март 1945 г.: канонир Антон Венгровский из Дровяников погибает в Италии (крест Монте-Кассино № 22023). Той же зимой Микулевичей из Колоборышек отправляют в Воркуту — но в ноябре 1947 г. избирательным пунктом вновь значится «Ковальчуки, дом Микулевича».",
+      "image": "/assets/genealogy/portraits/antoni_wegrowski_grave.jpg",
+      "place_id": "bologna",
+      "nodeIds": [
+        "antoni-wegrowski-drewieniki",
+        "waclaw-mikulewicz-1923",
+        "michal-aleksander-mikulewicz"
+      ]
+    },
+    {
+      "id": "st-1965",
+      "year": 1965,
+      "year_label": "1965–1981",
+      "title_en": "From Ostrovets Across the Border to Vilnius District",
+      "title_ru": "Из Островца через границу в Вильнюсский район",
+      "summary_en": "In March 1965, 64-year-old Ivan Iosifovich Kondratovich secures his duplicate birth cert for the kolkhoz pension. Later his grandson Ivan is born in Ostrovets to Cheslav (born Kondratovich, adopted in Smilgi by Viktya Vengrovskaya) and Alina, née Senyut.",
+      "summary_ru": "В марте 1965 г. 64-летний Иван Иосифович получает дубликат для колхозной пенсии. Позже в Островце у Чеслава (урождённого Кондратовича, усыновлённого в Смилгах Виктей Венгровской) и Алины, урождённой Сенють, рождается сын Иван.",
+      "image": "/assets/genealogy/evidence/sumskas872.jpg",
+      "place_id": "ostrovets",
+      "nodeIds": [
+        "ivan-vengrovski",
+        "cheslav-ivanovich-vengrovski",
+        "alina-konstantinovna-vengrovskaya",
+        "vengrovskaya-viktya-smilgi",
+        "ivan-iosifovich-kondratovich",
+        "konstantin-senyut"
+      ]
+    },
+    {
+      "id": "st-2024",
+      "year": 2024,
+      "year_label": "2024",
+      "title_en": "The Enamel Portraits of Aukštakalniai",
+      "title_ru": "Фарфоровые портреты Аукштакальняя",
+      "summary_en": "On July 7, 2024 the family visits the cemetery in Aukštakalniai and photographs the portraits of Zakhary (1869–1963) and Tatyana (1876–1977). Prov Kuznetsov (1871–1945), possibly Zakhary's brother, is buried nearby. An unidentified couple from about 1910 stands inside the same fence.",
+      "summary_ru": "7 июля 2024 года семья приезжает на кладбище в Аукштакальняе и фотографирует портреты Захария (1869–1963) и Татьяны (1876–1977). Рядом похоронен Пров Кузнецов (1871–1945), возможно, брат Захария. В той же ограде – портреты неизвестной пары примерно 1910 года.",
+      "image": "/assets/genealogy/portraits/aukstakalniai_zakhary_tatyana_headstone_2024.jpg",
+      "place_id": "aukstakalniai",
+      "nodeIds": [
+        "zakhar-kuznetsov",
+        "tatyana-kuznetsova",
+        "prov-mikhailovich-kuznetsov"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "mindyany",
+      "lat": 54.5852,
+      "lng": 25.8548,
+      "name_en": "Mindyany",
+      "name_ru": "Миндяны",
+      "region_en": "Ostrovets Dist., Belarus",
+      "region_ru": "Островецкий р-н, Беларусь",
+      "years": "1798–1980",
+      "nodeIds": [
+        "george-vengrovski",
+        "ivan-iosifovich-kondratovich",
+        "jozef-kondratowicz",
+        "wincenty-kondratowicz",
+        "jan-kondratowicz",
+        "marianna-pilecka",
+        "michal-rozalia-kondratowicz",
+        "maciej-wiktoria-pilecki",
+        "ostrowiec-1701-roots",
+        "radzima-smilgi-adoption",
+        "vengrovskaya-viktya-smilgi",
+        "khutor-stasiukiszki",
+        "antoni-wegrowski-drewieniki",
+        "kazimierz-karolina-nowa-wilejka",
+        "gudogay-modern-descendants",
+        "stanislav-kursk-hero",
+        "mindziany-1926-school",
+        "waclaw-polany-stalag342",
+        "wilno-ak-kondratowicz",
+        "mikhail-frantsevich-1895",
+        "gudogaje-1922-portrait",
+        "wwi-polany-szumsk-1914",
+        "syrokomla-general-cyprian",
+        "necenu-timofej-domna",
+        "anton-stanislawa-kondratowicz",
+        "libau-romny-railway",
+        "shared-vilna-kovno-map",
+        "malinowski-kresy-wildcard",
+        "cheslav-ivanovich-vengrovski",
+        "stanislava-kazimirovna-kondratovich"
+      ]
+    },
+    {
+      "id": "smilgi",
+      "lat": 54.6518,
+      "lng": 25.8851,
+      "name_en": "Smilgi (Śmiłgi)",
+      "name_ru": "Смилги",
+      "region_en": "Ostrovets Dist., Belarus",
+      "region_ru": "Островецкий р-н, Беларусь",
+      "years": "1744–2022",
+      "nodeIds": [
+        "cheslav-ivanovich-vengrovski",
+        "radzima-smilgi-adoption",
+        "vengrovskaya-viktya-smilgi",
+        "khutor-stasiukiszki",
+        "antoni-wegrowski-drewieniki",
+        "ostrowiec-1700-wegrowski",
+        "wwi-polany-szumsk-1914",
+        "tereza-vengrovskaya-smilgi",
+        "alina-konstantinovna-vengrovskaya",
+        "konstantin-senyut",
+        "stanislava-senyut",
+        "kozyulyanka-smilgi",
+        "kazimir-father-of-stanislava",
+        "mechislav-senyut",
+        "zenon-senyut",
+        "maria-stekh"
+      ]
+    },
+    {
+      "id": "stasiukiszki",
+      "lat": 54.5714,
+      "lng": 25.8217,
+      "name_en": "Khutor Stasiukiszki",
+      "name_ru": "Хутор Стасюкишки",
+      "region_en": "Ostrovets Dist., Belarus",
+      "region_ru": "Островецкий р-н, Беларусь",
+      "years": "1927–2011",
+      "nodeIds": [
+        "khutor-stasiukiszki",
+        "ivan-iosifovich-kondratovich",
+        "stanislava-kazimirovna-kondratovich",
+        "zenon-kondratovich",
+        "eduard-kondratovich",
+        "jadwiga-lapshevich",
+        "grigory-kondratovich"
+      ]
+    },
+    {
+      "id": "drewieniki",
+      "lat": 54.6462,
+      "lng": 25.8325,
+      "name_en": "Drewieniki & Olesino",
+      "name_ru": "Дровяники и Олесино",
+      "region_en": "Ostrovets Dist., Belarus",
+      "region_ru": "Островецкий р-н, Беларусь",
+      "years": "1811–1945",
+      "nodeIds": [
+        "khutor-stasiukiszki",
+        "antoni-wegrowski-drewieniki",
+        "ostrowiec-1700-wegrowski",
+        "wwi-polany-szumsk-1914",
+        "montecassino-wegrowski-veterans",
+        "openlist-1914-wegrowski-olesino"
+      ]
+    },
+    {
+      "id": "ostrovets",
+      "lat": 54.6145,
+      "lng": 25.9665,
+      "name_en": "Ostrovets (Ostrowiec)",
+      "name_ru": "Островец",
+      "region_en": "Grodno Oblast, Belarus",
+      "region_ru": "Гродненская обл., Беларусь",
+      "years": "1700–1980",
+      "nodeIds": [
+        "george-vengrovski",
+        "ivan-vengrovski",
+        "cheslav-ivanovich-vengrovski",
+        "alina-konstantinovna-vengrovskaya",
+        "ivan-iosifovich-kondratovich",
+        "ostrowiec-1701-roots",
+        "radzima-smilgi-adoption",
+        "vengrovskaya-viktya-smilgi",
+        "khutor-stasiukiszki",
+        "kazimierz-karolina-nowa-wilejka",
+        "ostrowiec-1700-wegrowski",
+        "gudogay-modern-descendants",
+        "shared-vilna-kovno-map",
+        "pre1700-malewski-wegrowski-serfs",
+        "openlist-1914-wegrowski-olesino",
+        "tereza-vengrovskaya-smilgi",
+        "konstantin-senyut",
+        "stanislava-senyut",
+        "mechislav-senyut",
+        "maria-stekh"
+      ]
+    },
+    {
+      "id": "soly",
+      "lat": 54.5167,
+      "lng": 26.1833,
+      "name_en": "Soly & Gudogaj",
+      "name_ru": "Солы и Гудогай",
+      "region_en": "Smorgon / Ostrovets, Belarus",
+      "region_ru": "Сморгонь / Островец, Беларусь",
+      "years": "1825–1965",
+      "nodeIds": [
+        "ivan-iosifovich-kondratovich",
+        "jozef-kondratowicz",
+        "wincenty-kondratowicz",
+        "jan-kondratowicz",
+        "michal-rozalia-kondratowicz",
+        "ostrowiec-1701-roots",
+        "radzima-smilgi-adoption",
+        "vengrovskaya-viktya-smilgi",
+        "khutor-stasiukiszki",
+        "antoni-wegrowski-drewieniki",
+        "kazimierz-karolina-nowa-wilejka",
+        "rasos-vilnius-wegrowski",
+        "ostrowiec-1700-wegrowski",
+        "izabella-mikulewicz-kiena",
+        "gudogay-modern-descendants",
+        "stanislav-kursk-hero",
+        "waclaw-polany-stalag342",
+        "gudogaje-1922-portrait",
+        "wwi-polany-szumsk-1914",
+        "anton-stanislawa-kondratowicz",
+        "libau-romny-railway",
+        "shared-vilna-kovno-map",
+        "zuprany-1822-bukant",
+        "tereza-vengrovskaya-smilgi",
+        "stanislava-kazimirovna-kondratovich"
+      ]
+    },
+    {
+      "id": "sumskas",
+      "lat": 54.6037,
+      "lng": 25.7209,
+      "name_en": "Šumskas (Szumsk)",
+      "name_ru": "Шумскас (Шумск)",
+      "region_en": "Vilnius Dist., Lithuania",
+      "region_ru": "Вильнюсский р-н, Литва",
+      "years": "1713–2018",
+      "nodeIds": [
+        "dominik-krystyna-chalkowski",
+        "rukojnie-szumsk-1798-roots",
+        "waclaw-mikulewicz-1923",
+        "michal-aleksander-mikulewicz",
+        "wwi-polany-szumsk-1914",
+        "cheslav-ivanovich-vengrovski",
+        "alina-konstantinovna-vengrovskaya",
+        "zenon-kondratovich",
+        "eduard-kondratovich"
+      ]
+    },
+    {
+      "id": "koloboryszki",
+      "lat": 54.633,
+      "lng": 25.675,
+      "name_en": "Kołoboryszki & Tabolina",
+      "name_ru": "Колоборышки и Таболина",
+      "region_en": "Vilnius Dist., Lithuania",
+      "region_ru": "Вильнюсский р-н, Литва",
+      "years": "1760–1947",
+      "nodeIds": [
+        "franciszka-mikulewicz",
+        "jozef-mikulewicz",
+        "ludwik-mikulewicz",
+        "mikulewicz-younger-siblings",
+        "piotr-mikulewicz",
+        "magdalena-chalkowska",
+        "tekla-chalkowska",
+        "dominik-krystyna-chalkowski",
+        "rukojnie-szumsk-1798-roots",
+        "waclaw-mikulewicz-1923",
+        "michal-aleksander-mikulewicz",
+        "izabella-mikulewicz-kiena",
+        "boleslaw-mikulewicz-turwid",
+        "auszra-929-jan-1901"
+      ]
+    },
+    {
+      "id": "lavoriskes",
+      "lat": 54.711,
+      "lng": 25.643,
+      "name_en": "Lavoriškės (Ławaryszki)",
+      "name_ru": "Лаваришкес",
+      "region_en": "Vilnius Dist., Lithuania",
+      "region_ru": "Вильнюсский р-н, Литва",
+      "years": "1874–1923",
+      "nodeIds": [
+        "wincenty-kondratowicz",
+        "franciszka-mikulewicz",
+        "jozef-mikulewicz",
+        "ludwik-mikulewicz",
+        "mikulewicz-younger-siblings",
+        "piotr-mikulewicz",
+        "magdalena-chalkowska",
+        "tekla-chalkowska",
+        "dominik-krystyna-chalkowski",
+        "boleslaw-mikulewicz-turwid",
+        "wilno-ak-kondratowicz",
+        "libau-romny-railway",
+        "shared-vilna-kovno-map"
+      ]
+    },
+    {
+      "id": "vilnius",
+      "lat": 54.6652,
+      "lng": 25.2929,
+      "name_en": "Vilnius & Old Believer Cemetery",
+      "name_ru": "Вильнюс и старообрядческое кладбище",
+      "region_en": "Lithuania",
+      "region_ru": "Литва",
+      "years": "1528–2017",
+      "nodeIds": [
+        "ivan-vengrovski",
+        "cheslav-ivanovich-vengrovski",
+        "alina-konstantinovna-vengrovskaya",
+        "savva-kuznetsov",
+        "ivan-zakharovich-kuznetsov",
+        "anna-konstantinova",
+        "franciszka-mikulewicz",
+        "jan-ewa-mikulicz",
+        "rukojnie-szumsk-1798-roots",
+        "kazimierz-karolina-nowa-wilejka",
+        "rasos-vilnius-wegrowski",
+        "osip-mikulewicz-stalinogorsk",
+        "boleslaw-mikulewicz-turwid",
+        "wilno-ak-kondratowicz",
+        "auszra-929-jan-1901",
+        "syrokomla-general-cyprian",
+        "libau-romny-railway",
+        "zuprany-1822-bukant",
+        "malinowski-kresy-wildcard",
+        "pre1700-gdl-1528-paternal",
+        "pre1700-malewski-wegrowski-serfs",
+        "openlist-1914-wegrowski-olesino",
+        "uprising-1863-borderland"
+      ]
+    },
+    {
+      "id": "necenai",
+      "lat": 55.527,
+      "lng": 25.9768,
+      "name_en": "Nečėnai & Jovainiškės",
+      "name_ru": "Неченай и Йовайнишкес",
+      "region_en": "Utena Dist., Lithuania",
+      "region_ru": "Утенский р-н, Литва",
+      "years": "1889–2016",
+      "nodeIds": [
+        "anna-konstantinova",
+        "t-konstantinov",
+        "domna-babakhina",
+        "foma-konstantinov",
+        "grigory-babakhin",
+        "stalnioniskis-daugavpils-anna",
+        "necenu-timofej-domna",
+        "necenu-babachin-clan",
+        "rogozin-necenu-jefrem-kesar",
+        "rogozin-aukstakalniai-mentor",
+        "shared-vilna-kovno-map",
+        "oldbelievers-ww2-postwar-crossfire"
+      ]
+    },
+    {
+      "id": "aukstakalniai",
+      "lat": 55.5393,
+      "lng": 26.2397,
+      "name_en": "Aukštakalniai",
+      "name_ru": "Аукштакальняй",
+      "region_en": "Ignalina Dist., Lithuania",
+      "region_ru": "Игналинский р-н, Литва",
+      "years": "1864–2024",
+      "nodeIds": [
+        "savva-kuznetsov",
+        "zakhar-kuznetsov",
+        "tatyana-kuznetsova",
+        "prov-mikhailovich-kuznetsov",
+        "mikhail-kuznetsov",
+        "aukstakalniai-zacharij-tatjana",
+        "aukstakalniai-cantors-deguciai",
+        "rogozin-aukstakalniai-mentor"
+      ]
+    },
+    {
+      "id": "deguciai",
+      "lat": 55.661,
+      "lng": 26.058,
+      "name_en": "Degučiai & Zarasai",
+      "name_ru": "Дегучай и Зарасай",
+      "region_en": "Zarasai Dist., Lithuania",
+      "region_ru": "Зарасайский р-н, Литва",
+      "years": "1850–2010",
+      "nodeIds": [
+        "aukstakalniai-cantors-deguciai",
+        "rogozin-1666-raskol-audit",
+        "rogozhin-vilna-caucasus-1855"
+      ]
+    },
+    {
+      "id": "siauliai",
+      "lat": 55.9349,
+      "lng": 23.3137,
+      "name_en": "Šiauliai",
+      "name_ru": "Шяуляй",
+      "region_en": "Samogitia, Lithuania",
+      "region_ru": "Жемайтия, Литва",
+      "years": "1658–1908",
+      "nodeIds": [
+        "alexander-bukantis",
+        "mary-yankaskis",
+        "julius-bukantis",
+        "jakubas-bukantis",
+        "emilija-bartasiute",
+        "kraziai-1658-samogitia",
+        "aleksandras-anele-bukantis",
+        "libau-romny-railway",
+        "shared-vilna-kovno-map",
+        "pre1700-samogitia-1528-bukont"
+      ]
+    },
+    {
+      "id": "libau",
+      "lat": 56.5047,
+      "lng": 21.0108,
+      "name_en": "Libau (Liepāja) Port",
+      "name_ru": "Порт Либава (Лиепая)",
+      "region_en": "Latvia · Libau–Romny Line",
+      "region_ru": "Латвия · Либаво-Роменская ж/д",
+      "years": "1873–1915",
+      "nodeIds": [
+        "alexander-bukantis",
+        "libau-romny-railway"
+      ]
+    },
+    {
+      "id": "vorkuta",
+      "lat": 67.498,
+      "lng": 64.052,
+      "name_en": "Vorkuta (Vorkutlag)",
+      "name_ru": "Воркута (Воркутлаг)",
+      "region_en": "Komi, Arctic Russia",
+      "region_ru": "Коми, Россия",
+      "years": "1944–1946",
+      "nodeIds": [
+        "waclaw-mikulewicz-1923",
+        "izabella-mikulewicz-kiena"
+      ]
+    },
+    {
+      "id": "bologna",
+      "lat": 44.477,
+      "lng": 11.404,
+      "name_en": "Bologna & Monte Cassino",
+      "name_ru": "Болонья и Монте-Кассино",
+      "region_en": "Italy · 2nd Polish Corps",
+      "region_ru": "Италия · 2-й Польский корпус",
+      "years": "1944–1945",
+      "nodeIds": [
+        "antoni-wegrowski-drewieniki",
+        "montecassino-wegrowski-veterans",
+        "montecassino-kondratowicz-uk"
+      ]
+    },
+    {
+      "id": "boston",
+      "lat": 42.3601,
+      "lng": -71.0589,
+      "name_en": "Boston & Cambridge",
+      "name_ru": "Бостон и Кембридж",
+      "region_en": "Massachusetts, USA",
+      "region_ru": "Массачусетс, США",
+      "years": "1907–1924",
+      "nodeIds": [
+        "jacob-george-bukantas",
+        "alexander-bukantis",
+        "mary-yankaskis",
+        "julius-bukantis",
+        "joseph-bukantis",
+        "jakubas-bukantis",
+        "emilija-bartasiute"
+      ]
+    },
+    {
+      "id": "brooklyn",
+      "lat": 40.6782,
+      "lng": -73.9442,
+      "name_en": "Brooklyn & Green-Wood",
+      "name_ru": "Бруклин и Грин-Вуд",
+      "region_en": "New York, USA",
+      "region_ru": "Нью-Йорк, США",
+      "years": "1914–1983",
+      "nodeIds": [
+        "robert-anthony-bukantas",
+        "carl-bukantas",
+        "kenneth-bukantas",
+        "jacqueline-audrey-bukantas",
+        "jacob-george-bukantas",
+        "valentina-malinowski",
+        "alexander-bukantis",
+        "mary-yankaskis",
+        "malinowski-polish-parents",
+        "malinowski-kresy-wildcard"
+      ]
+    },
+    {
+      "id": "usa",
+      "lat": 37.55,
+      "lng": -77.45,
+      "name_en": "New Jersey & North Carolina",
+      "name_ru": "Нью-Джерси и Северная Каролина",
+      "region_en": "United States",
+      "region_ru": "США",
+      "years": "1965–2026",
+      "nodeIds": [
+        "george-vengrovski",
+        "ivan-vengrovski",
+        "jessica-bukantas",
+        "robert-anthony-bukantas",
+        "carl-bukantas",
+        "kenneth-bukantas",
+        "valentina-malinowski",
+        "mindziany-1926-school"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-1",
+      "num": 1,
+      "kicker_en": "Chapter 1 · 1701–1901",
+      "kicker_ru": "Глава 1 · 1701–1901",
+      "title_en": "The State Peasants of Mindyany",
+      "title_ru": "Казённые крестьяне деревни Миндяны",
+      "paragraphs_en": [
+        "Everything began with a single faded green Soviet booklet: a duplicate birth certificate issued on March 27, 1965 in Smorgon for Ivan Iosifovich Kondratovich, born on January 24, 1901 in the village of Mindyany, Ostrovets District. Stamped across the center fold is an ink mark from March 4, 1980 — which shows that he was still living in Ostrovets at age seventy-nine.",
+        "Why did a sixty-four-year-old farmer request a duplicate birth certificate in March 1965? On January 1, 1965, the Soviet Union's first universal old-age pension law for collective farmers took effect, setting male retirement at sixty-five. Ivan turned sixty-four three weeks later, and went to ZAGS to show his age from the pre-revolutionary Soly Roman Catholic register — Entry #47, February 10, 1901.",
+        "Mindyany was a small royal state estate — thirteen houses beside a pond in 1885, thirty-six buildings by 1931. According to indexes, Ivan's grandparents Jan Kondratowicz and Marianna Pilecka married in Słobódka parish in 1861, and Jan's parents Michał Kondratowicz and Rozalia Dziemidowicz in Gudogaj in July 1825. The same surnames appear in the Ostrowiec parish books from 1701–1716, but no descent has been traced that far."
+      ],
+      "paragraphs_ru": [
+        "Всё началось с одной выцветшей зелёной советской книжечки: повторного свидетельства о рождении, выданного 27 марта 1965 года в Сморгони на имя Ивана Иосифовича Кондратовича, родившегося 24 января 1901 года в деревне Миндяны Островецкого района. Поперёк сгиба стоит штамп от 4 марта 1980 года — значит, он жил в Островецком районе как минимум до семидесяти девяти лет.",
+        "Почему 64-летний крестьянин заказал дубликат свидетельства именно в марте 1965-го? 1 января 1965 года вступил в силу первый в истории СССР закон о пенсиях членам колхозов (мужской пенсионный возраст — 65 лет). Спустя три недели Ивану исполнилось 64, и он обратился в ЗАГС за выпиской из дореволюционной метрики Сольского костёла — запись № 47 от 10 февраля 1901 года.",
+        "Миндяны были небольшим казённым имением — 13 дворов у пруда в 1885 году, 36 домов в 1931-м. По указателям, дед и бабушка Ивана, Ян Кондратович и Марианна Пилецкая, венчались в Слободском приходе в 1861 году, а родители Яна, Михаил Кондратович и Розалия Демидович, – в Гудогае в июле 1825 года. Те же фамилии есть в книгах Островецкого прихода с 1701–1716 годов, но родство так далеко не прослежено."
+      ],
+      "figure": {
+        "src": "/assets/genealogy/1965_birth_cert_Ivan_Iosifovich_Kondratovich_1901.jpg",
+        "caption_en": "Duplicate birth certificate V-ПЯ № 217750 (issued March 27, 1965) from Soly Catholic Church Entry #47 (Feb 10, 1901).",
+        "caption_ru": "Повторное свидетельство о рождении V-ПЯ № 217750 (выдано 27 марта 1965 г.) по записи № 47 Сольского костёла (10 февр. 1901 г.)."
+      }
+    },
+    {
+      "id": "ch-2",
+      "num": 2,
+      "kicker_en": "Chapter 2 · 1713–1947",
+      "kicker_ru": "Глава 2 · 1713–1947",
+      "title_en": "Across the Border to Kołoboryszki & Vorkuta",
+      "title_ru": "Через границу в Колоборышки и Воркуту",
+      "paragraphs_en": [
+        "On February 5, 1895, Osip Kondratowicz, a twenty-three-year-old peasant of Polany volost and Soly parish, married seventeen-year-old Franciszka Mikulewicz of Kołoboryszki in the church of Ławaryszki. Wincenty Kondratowicz of Mindyany, probably his elder brother, had married there seven years earlier.",
+        "Inside the open volumes of Vilnius's historical archive (LVIA Fond 1401) and the 1713–1776 Latin Dominican register of Szumsk, we found Franciszka's family: her seven brothers, a witness sheet of 1882 with three crosses beside the name of Piotr Mikulewicz, probably her father, the 1878 and 1892 death acts of grandparents Dominik Chałkowski (b. ~1818) and Krystyna Kazimierzówna née Pietrulewicz, and a 1760 Latin page with a Chołchowski baptism in Kołoboryszki.",
+        "In 1945 several men named Mikulewicz from Kołoboryszki were arrested and sent to the camps of Vorkuta. They may have been Ivan's first cousins, but no record we have read says so. In November 1947 the newspaper Prawda Wileńska still listed the polling station for Kołoboryszki as 'Kowalczuki, Mikulewicz's house'."
+      ],
+      "paragraphs_ru": [
+        "5 февраля 1895 года Осип Кондратович, двадцатитрёхлетний крестьянин Полянской волости и Сольского прихода, обвенчался в Лаваришках с семнадцатилетней Францишкой Микулевич из Колоборышек. Семью годами раньше там же венчался Викентий Кондратович из Миндян, вероятно, его старший брат.",
+        "В открытых книгах Вильнюсского исторического архива (LVIA ф. 1401) и латинской метрике Шумских доминиканцев 1713–1776 гг. нашлась семья Францишки: её семеро братьев, лист свидетелей 1882 года с тремя крестиками у имени Петра Микулевича, вероятно, её отца, записи о смерти деда Доминика Халковского (1878, род. ок. 1818) и бабушки Кристины Казимировны ур. Петрулевич (1892) и латинский лист 1760 года с крещением у Холховских в Колоборышках.",
+        "В 1945 году нескольких Микулевичей из Колоборышек арестовали и отправили в воркутинские лагеря. Возможно, это двоюродные братья Ивана, но ни одна прочитанная нами запись этого не говорит. В ноябре 1947 года газета «Правда Виленская» всё ещё указывала избирательный участок для Колоборышек так: «Ковальчуки, дом Микулевича»."
+      ],
+      "figure": {
+        "src": "/assets/genealogy/1895_marriage_Jozef_Kondratowicz_Franciszka_Mikulewicz.jpg",
+        "caption_en": "Original February 5, 1895 marriage record of Osip Kondratowicz & Franciszka Mikulewicz (LVIA 1401/1/12, #30).",
+        "caption_ru": "Подлинная запись о браке Осипа Кондратовича и Францишки Микулевич от 5 февраля 1895 г. (LVIA 1401/1/12, № 30)."
+      }
+    },
+    {
+      "id": "ch-3",
+      "num": 3,
+      "kicker_en": "Chapter 3 · 1700–2010",
+      "kicker_ru": "Глава 3 · 1700–2010",
+      "title_en": "Smilgi, Ostrovets & The Vengrovski Name",
+      "title_ru": "Смилги, Островец и фамилия Венгровский",
+      "paragraphs_en": [
+        "For decades, one puzzle stood at the heart of the paternal line: if great-grandfather was Ivan Iosifovich Kondratovich (b. 1901, Mindyany), why does the family carry the surname Vengrovski?",
+        "The answer was an adoption. A December 26, 2022 post on the village page of Smilgi said: 'My father was adopted by Vengrovskaya Viktya in the village of Smilgi.' In December 2026 George's father told the whole story. Cheslav was born a Kondratovich in Mindyany in 1938, the eldest child of Ivan and Stanislava. Viktya was an elderly widow who needed care. By adopting Cheslav on paper she kept him out of the army, and he could stay and help his own parents.",
+        "Cheslav (1938–1992) and Alina (1942–2010), born Senyut in Smilgi, are buried together in Šumskas. Their son has confirmed the grave. Ivan (1901–1983) and Stanislava (1919–1977) lie in Gudogaj. The next questions are two maiden names: Stanislava Kondratovich's and Stanislava Senyut's."
+      ],
+      "paragraphs_ru": [
+        "Долгое время в центре отцовской линии стояла главная загадка: если прадеда звали Иван Иосифович Кондратович (род. 1901, Миндяны), откуда в семье фамилия Венгровский?",
+        "Ответ – усыновление. В записи от 26 декабря 2022 года на странице деревни Смилги говорилось: «Мой отец был усыновлён Виктей Венгровской в деревне Смилги». В декабре 2026 года отец Георгия рассказал всю историю. Чеслав родился Кондратовичем в Миндянах в 1938 году и был старшим ребёнком Ивана и Станиславы. Виктя была пожилой вдовой, ей нужен был уход. Она усыновила Чеслава по документам, поэтому его не взяли в армию, и он мог помогать своим родителям.",
+        "Чеслав (1938–1992) и Алина (1942–2010), урождённая Сенють из Смилг, похоронены вместе в Шумскасе. Их сын подтвердил, что это их могила. Иван (1901–1983) и Станислава (1919–1977) лежат в Гудогае. Следующая задача – узнать две девичьи фамилии: Станиславы Кондратович и Станиславы Сенють."
+      ],
+      "svgMap": "corridor"
+    },
+    {
+      "id": "ch-4",
+      "num": 4,
+      "kicker_en": "Chapter 4 · 1850–2024",
+      "kicker_ru": "Глава 4 · 1850–2024",
+      "title_en": "The Old Believers of Aukštakalniai & Nečėnai",
+      "title_ru": "Старообрядцы Аукштакальняя и Неченая",
+      "paragraphs_en": [
+        "A hundred kilometers north of Mindyany lies the lake country of Eastern Lithuania, long home to Old Believer communities. The family pointed us to two small village cemeteries about seventeen kilometers apart. The names on the graves fit both pairs of great-grandparents on George's mother's side, though the birth entries that would show it have not been read yet.",
+        "In Aukštakalniai, which a 1909 survey describes as seven households on 160 desyatinas, Zakhary Mikhailovich Kuznetsov (1869–1963) and Tatyana Mikhailovna (1876–1977) lie under a stone with porcelain portraits. They are probably Savva's parents. Prov Kuznetsov (1871–1945), a church reader buried five meters away, may have been Zakhary's brother. Inside the same fence are portraits of an unidentified couple from about 1910.",
+        "In Nečėnai lie Timofej Fomich Konstantinov (1898–1980) and Domna Grigorjevna (1907–1990), probably Anna's parents. Foma Konstantinov (d. 1937), probably Timofej's father, is listed in the same plot. A Grigory Babakhin held 47 hectares in the village in 1940 and may have been Domna's father."
+      ],
+      "paragraphs_ru": [
+        "В ста километрах севернее Миндян лежит озёрный край Восточной Литвы, где издавна жили старообрядцы. Семья указала нам два небольших сельских кладбища примерно в семнадцати километрах друг от друга. Имена на могилах подходят обеим парам прадедов по матери Георгия, но записи о рождении, которые это докажут, ещё не прочитаны.",
+        "В Аукштакальняе, который описание 1909 года называет селением из семи дворов на 160 десятинах, под камнем с фарфоровыми портретами лежат Захарий Михайлович Кузнецов (1869–1963) и Татьяна Михайловна (1876–1977). Вероятно, это родители Саввы. Причетник Пров Кузнецов (1871–1945), похороненный в пяти метрах, возможно, брат Захария. В той же ограде – портреты неизвестной пары примерно 1910 года.",
+        "В Неченае лежат Тимофей Фомич Константинов (1898–1980) и Домна Григорьевна (1907–1990), вероятно, родители Анны. На том же участке записан Фома Константинов (ум. 1937), вероятно, отец Тимофея. Григорий Бабахин, у которого в 1940 году было в деревне 47 гектаров, возможно, отец Домны."
+      ],
+      "svgMap": "oldbelievers",
+      "figure": {
+        "src": "/assets/genealogy/portraits/aukstakalniai_zakhary_tatyana_headstone_2024.jpg",
+        "caption_en": "Zakhary Mikhailovich (1869–1963) & Tatyana Mikhailovna (1876–1977) Kuznetsov at Aukštakalniai Old Believer Cemetery II (July 7, 2024).",
+        "caption_ru": "Памятник Захария Михайловича (1869–1963) и Татьяны Михайловны (1876–1977) Кузнецовых на II старообрядческом кладбище в Аукштакальняе (7 июля 2024 г.)."
+      }
+    },
+    {
+      "id": "ch-5",
+      "num": 5,
+      "kicker_en": "Chapter 5 · 1907–1983",
+      "kicker_ru": "Глава 5 · 1907–1983",
+      "title_en": "From Šiauliai Aboard SS Moskwa to Boston & Brooklyn",
+      "title_ru": "Из Шяуляя на пароходе «Москва» в Бостон и Бруклин",
+      "paragraphs_en": [
+        "On Jessica Bukantas's paternal side, a companion Baltic story unfolded along the same Libau–Romny railway. Born in Šiauliai to Jakubas Bukantis and Emilija Bartašiūtė, Alexander Bukantis sailed from the port of Libau (Liepāja) aboard the SS Moskwa in 1907, followed by his brother Julius in 1908.",
+        "In April 1914 Alexander married Šiauliai-born Maria Jankauskaitė (Mary Yankaskis) in Brooklyn; ten months later their son Jacob George Bukantas was born in Boston (Feb 23, 1915). After Alexander's death, very probably in 1924, Mary and young Jacob settled in Brooklyn alongside Prienai-born cousin Anthony Babrovicus (1890–1956), who shares Mary's Green-Wood Cemetery grave. Official New York State death records confirm Jacob George Bukantas died February 25, 1983 at age sixty-eight."
+      ],
+      "paragraphs_ru": [
+        "По отцовской линии Джессики Букантас развернулась параллельная балтийская история вдоль той же Либаво-Роменской железной дороги. Уроженец Шяуляя, сын Якубаса Букантиса и Эмилии Барташюте, Александр Букантис отплыл из порта Либава на пароходе «Москва» в 1907 году; в 1908-м за ним последовал брат Юлиус.",
+        "В апреле 1914 года Александр женился в Бруклине на уроженке Шяуляя Марии Янкаускайте; десять месяцев спустя в Бостоне родился их сын Джейкоб Джордж Букантас (23 февр. 1915). После смерти Александра, вероятнее всего, в 1924 году Мария и маленький Джейкоб обосновались в Бруклине рядом с кузеном из Приеная Антоном Бабравичюсом (1890–1956), похороненным в одной могиле с Марией на кладбище Грин-Вуд. Официальный реестр штата Нью-Йорк подтверждает дату смерти Джейкоба Букантаса — 25 февраля 1983 года (68 лет)."
+      ],
+      "figure": {
+        "src": "/assets/genealogy/portraits/ss_moskwa_1898_painting.jpg",
+        "caption_en": "SS Moskwa, the Russian East Asiatic liner that carried Alexander Bukantis from Libau to America in 1907.",
+        "caption_ru": "Пароход «Москва» Русско-Восточноазиатского общества, доставивший Александра Букантиса из Либавы в Америку в 1907 г."
+      }
+    }
+  ]
+}

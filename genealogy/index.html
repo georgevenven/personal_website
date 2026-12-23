@@ -1,0 +1,363 @@
+---
+layout: genealogy
+title: Family Tree & Archival Atlas
+description: Interactive 7-generation family tree, annotated archival documents, chronological timeline, interactive places map, and illustrated family history for the Vengrovski, Kondratovich, Kuznetsov, and Bukantas families.
+permalink: /genealogy/
+extra_css:
+  - /assets/genealogy.css
+extra_js:
+  - /assets/genealogy.js
+---
+
+<div
+  id="genealogy-app"
+  class="ft-app"
+  data-url="./data.json"
+  data-url-ru="./data.ru.json"
+  data-atlas="./atlas.json"
+  data-evidence="./evidence.json"
+  data-baseurl="{{ site.baseurl }}"
+  data-blog="{{ '/blog/' | relative_url }}"
+  aria-label="Family Tree and Archival Atlas"
+>
+  <!-- Top Floating Chrome -->
+  <header class="ft-top-chrome">
+    <div class="ft-top-left">
+      <div class="ft-dropdown-wrap" id="ft-family-menu-wrap">
+        <button type="button" id="ft-family-btn" class="ft-pill ft-brand-pill" aria-haspopup="menu" aria-expanded="false">
+          <span id="ft-brand-label" class="ft-brand-serif">Family Tree</span>
+          <svg class="ft-chev" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">
+            <path d="M2.5 4.2L6 7.8L9.5 4.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <div id="ft-family-menu" class="ft-popover ft-family-menu" role="menu" hidden>
+          <div class="ft-menu-section-label" id="ft-menu-trees-label">Family Trees</div>
+          <button type="button" class="ft-menu-item is-selected" role="menuitem" data-tree="core-vengrovski">
+            <span class="ft-menu-item-title" id="ft-menu-vengrovski">Vengrovski · Kondratovich · Kuznetsov</span>
+            <span class="ft-menu-item-sub" id="ft-menu-vengrovski-sub">7 generations · Belarus &amp; Lithuania</span>
+          </button>
+          <button type="button" class="ft-menu-item" role="menuitem" data-tree="core-bukantas">
+            <span class="ft-menu-item-title" id="ft-menu-bukantas">Bukantas · Jankauskaitė · Malinowski</span>
+            <span class="ft-menu-item-sub" id="ft-menu-bukantas-sub">5 generations · Šiauliai → Boston &amp; Brooklyn</span>
+          </button>
+          <button type="button" class="ft-menu-item" role="menuitem" data-tree="wildcards">
+            <span class="ft-menu-item-title" id="ft-menu-wildcards">Wildcards &amp; Archival Mysteries</span>
+            <span class="ft-menu-item-sub" id="ft-menu-wildcards-sub">7 disconnected investigative clusters</span>
+          </button>
+          <div class="ft-menu-sep"></div>
+          <a id="ft-menu-blog" class="ft-menu-item ft-menu-link" href="{{ '/blog/' | relative_url }}">&larr; Back to Blog</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contextual Top-Center Segmented Pill (Gallery/Index on Artifacts, Stories/All events on Timeline) -->
+    <div class="ft-top-center">
+      <div id="ft-submode-pill" class="ft-pill ft-seg-pill" role="tablist" hidden>
+        <button type="button" id="ft-submode-a" class="ft-seg-btn is-active" role="tab" aria-selected="true"></button>
+        <button type="button" id="ft-submode-b" class="ft-seg-btn" role="tab" aria-selected="false"></button>
+      </div>
+    </div>
+
+    <div class="ft-top-right">
+      <div class="ft-pill ft-lang-pill" role="group" aria-label="Language / Язык">
+        <button type="button" id="btn-lang-en" class="ft-lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" id="btn-lang-ru" class="ft-lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+      </div>
+      <button type="button" id="ft-search-trigger" class="ft-pill ft-search-pill" aria-label="Search archive">
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+          <circle cx="6.8" cy="6.8" r="4.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10.6 10.6L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span id="ft-search-label">Search</span>
+        <kbd class="ft-kbd">⌘K</kbd>
+      </button>
+    </div>
+  </header>
+
+  <!-- Loading / Error Banner -->
+  <div id="ft-loading" class="ft-status-overlay" role="status">
+    <div class="ft-status-card">
+      <div class="ft-spinner" aria-hidden="true"></div>
+      <p id="ft-loading-text">Loading archival family atlas&hellip;</p>
+    </div>
+  </div>
+
+  <!-- MAIN VIEWPORTS -->
+  <main class="ft-main">
+    <!-- 1. TREE VIEW (Fan Chart + Pedigree + Wildcards) -->
+    <section id="view-tree" class="ft-view ft-view-tree is-active" aria-label="Family Tree">
+      <div id="ft-fan-stage" class="ft-fan-stage" tabindex="0">
+        <svg id="ft-fan-svg" class="ft-fan-svg" aria-label="Interactive fan chart"></svg>
+        <div id="ft-fan-tooltip" class="ft-fan-tooltip" hidden></div>
+      </div>
+
+      <div id="ft-pedigree-stage" class="ft-pedigree-stage" hidden>
+        <div class="ft-pedigree-top-bar">
+          <div class="ft-pill ft-seg-pill ft-scope-pill" role="group">
+            <button type="button" id="btn-scope-direct" class="ft-seg-btn is-active" data-scope="direct">Direct Lineage</button>
+            <button type="button" id="btn-scope-all" class="ft-seg-btn" data-scope="all">With Siblings</button>
+          </div>
+        </div>
+        <div id="ft-pedigree-scroll" class="ft-pedigree-scroll">
+          <div id="ft-pedigree-canvas" class="ft-pedigree-canvas">
+            <div id="ft-pedigree-bands" class="ft-pedigree-bands" aria-hidden="true"></div>
+            <svg id="ft-pedigree-edges" class="ft-pedigree-edges" aria-hidden="true"></svg>
+            <div id="ft-pedigree-nodes" class="ft-pedigree-nodes"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="ft-wildcards-stage" class="ft-wildcards-stage" hidden>
+        <div class="ft-wildcards-inner">
+          <div id="ft-wc-header" class="ft-wc-header"></div>
+          <div id="ft-wc-pills" class="ft-wc-pills"></div>
+          <div id="ft-wc-sections" class="ft-wc-sections"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ARTIFACTS VIEW (Gallery Wall + Index Table) -->
+    <section id="view-artifacts" class="ft-view ft-view-artifacts" aria-label="Artifacts" hidden>
+      <div id="ft-artifacts-gallery" class="ft-artifacts-gallery"></div>
+      <div id="ft-artifacts-index" class="ft-artifacts-index" hidden></div>
+    </section>
+
+    <!-- 3. TIMELINE VIEW (Stories + All Events) -->
+    <section id="view-timeline" class="ft-view ft-view-timeline" aria-label="Timeline" hidden>
+      <div id="ft-timeline-stream" class="ft-timeline-stream"></div>
+    </section>
+
+    <!-- 4. PLACES VIEW (Interactive Archival Map + Floating Inspector) -->
+    <section id="view-places" class="ft-view ft-view-places" aria-label="Places" hidden>
+      <div id="ft-map-canvas" class="ft-map-canvas"></div>
+      <aside id="ft-place-sheet" class="ft-floating-sheet ft-place-sheet" hidden>
+        <div class="ft-sheet-top-row">
+          <span id="ft-place-nearby" class="ft-sheet-kicker"></span>
+          <button type="button" id="ft-place-close" class="ft-icon-btn" aria-label="Close place details">&times;</button>
+        </div>
+        <h2 id="ft-place-title" class="ft-sheet-serif-title"></h2>
+        <p id="ft-place-meta" class="ft-sheet-meta"></p>
+        <div id="ft-place-thumbs" class="ft-sheet-thumb-strip" hidden></div>
+        <div class="ft-sheet-filter-wrap">
+          <h3 id="ft-place-list-h3" class="ft-sheet-subhead">People &amp; events</h3>
+          <input type="search" id="ft-place-filter" class="ft-sheet-filter" placeholder="Filter by name, year or event…">
+        </div>
+        <div id="ft-place-list" class="ft-place-list"></div>
+      </aside>
+    </section>
+
+    <!-- 5. SUMMARY VIEW (Illustrated Family History Book) -->
+    <section id="view-summary" class="ft-view ft-view-summary" aria-label="Family History Summary" hidden>
+      <nav id="ft-chapter-ticks" class="ft-chapter-ticks" aria-label="Chapters"></nav>
+      <article id="ft-book" class="ft-book"></article>
+    </section>
+  </main>
+
+  <!-- Bottom Floating Navigation & Controls -->
+  <footer class="ft-bottom-chrome">
+    <nav class="ft-pill ft-nav-pill" role="tablist" aria-label="Views">
+      <button type="button" class="ft-nav-btn is-active" role="tab" aria-selected="true" data-view="tree" id="nav-tree">Tree</button>
+      <button type="button" class="ft-nav-btn" role="tab" aria-selected="false" data-view="artifacts" id="nav-artifacts">Artifacts</button>
+      <button type="button" class="ft-nav-btn" role="tab" aria-selected="false" data-view="timeline" id="nav-timeline">Timeline</button>
+      <button type="button" class="ft-nav-btn" role="tab" aria-selected="false" data-view="places" id="nav-places">Places</button>
+      <button type="button" class="ft-nav-btn" role="tab" aria-selected="false" data-view="summary" id="nav-summary">Summary</button>
+    </nav>
+
+    <div class="ft-bottom-right" id="ft-bottom-controls">
+      <!-- Tree controls -->
+      <div id="ft-ctrl-tree" class="ft-ctrl-group">
+        <div class="ft-dropdown-wrap">
+          <button type="button" id="ft-gen-btn" class="ft-pill ft-ctrl-pill">
+            <span id="ft-gen-label">7 generations</span>
+            <svg class="ft-chev" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.2L6 7.8L9.5 4.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div id="ft-gen-menu" class="ft-popover ft-popover-up" hidden>
+            <button type="button" class="ft-menu-item" data-gen="4">4 generations</button>
+            <button type="button" class="ft-menu-item" data-gen="5">5 generations</button>
+            <button type="button" class="ft-menu-item" data-gen="6">6 generations</button>
+            <button type="button" class="ft-menu-item is-selected" data-gen="7">7 generations</button>
+          </div>
+        </div>
+
+        <div class="ft-dropdown-wrap">
+          <button type="button" id="ft-layout-btn" class="ft-pill ft-ctrl-pill">
+            <span id="ft-layout-label">Fan chart</span>
+            <svg class="ft-chev" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.2L6 7.8L9.5 4.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div id="ft-layout-menu" class="ft-popover ft-popover-up" hidden>
+            <button type="button" class="ft-menu-item is-selected" data-layout="fan" id="ft-opt-fan">Fan chart</button>
+            <button type="button" class="ft-menu-item" data-layout="pedigree" id="ft-opt-pedigree">Pedigree chart</button>
+            <button type="button" class="ft-menu-item" data-layout="wildcards" id="ft-opt-wildcards">Wildcards &amp; mysteries</button>
+          </div>
+        </div>
+
+        <div class="ft-pill ft-zoom-pill">
+          <button type="button" id="btn-zoom-out" class="ft-zoom-btn" aria-label="Zoom out">&minus;</button>
+          <button type="button" id="btn-zoom-readout" class="ft-zoom-readout" aria-label="Reset zoom">100%</button>
+          <button type="button" id="btn-zoom-in" class="ft-zoom-btn" aria-label="Zoom in">+</button>
+        </div>
+
+        <button type="button" id="btn-recenter" class="ft-pill ft-icon-pill" title="Center view" aria-label="Center view">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <circle cx="8" cy="8" r="2.2" fill="none" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M8 2v2M8 12v2M2 8h2M12 8h2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Places controls -->
+      <div id="ft-ctrl-places" class="ft-ctrl-group" hidden>
+        <div class="ft-dropdown-wrap">
+          <button type="button" id="ft-era-btn" class="ft-pill ft-ctrl-pill">
+            <span id="ft-era-label">All years</span>
+            <svg class="ft-chev" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.2L6 7.8L9.5 4.2" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </button>
+          <div id="ft-era-menu" class="ft-popover ft-popover-up" hidden>
+            <button type="button" class="ft-menu-item is-selected" data-era="all">All years</button>
+            <button type="button" class="ft-menu-item" data-era="pre1900">Before 1900</button>
+            <button type="button" class="ft-menu-item" data-era="1900-1950">1900 – 1950</button>
+            <button type="button" class="ft-menu-item" data-era="post1950">1950 – Present</button>
+          </div>
+        </div>
+        <div class="ft-pill ft-zoom-pill">
+          <button type="button" id="btn-map-out" class="ft-zoom-btn" aria-label="Zoom out map">&minus;</button>
+          <button type="button" id="btn-map-fit" class="ft-zoom-readout" aria-label="Fit map">Fit</button>
+          <button type="button" id="btn-map-in" class="ft-zoom-btn" aria-label="Zoom in map">+</button>
+        </div>
+      </div>
+
+      <!-- Summary controls -->
+      <div id="ft-ctrl-summary" class="ft-ctrl-group" hidden>
+        <button type="button" id="btn-print-book" class="ft-pill ft-ctrl-pill">
+          <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
+            <path d="M8 2.5v7.5M5 7.2L8 10.2L11 7.2M3 12.8h10" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span id="ft-download-label">Print / PDF</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Right-Hand Person Dossier Sheet (Matches Tyler's Video 00:04–00:06) -->
+  <div id="ft-dossier-backdrop" class="ft-dossier-backdrop" hidden></div>
+  <aside id="ft-dossier" class="ft-floating-sheet ft-dossier" role="dialog" aria-label="Person Dossier" hidden>
+    <div class="ft-sheet-top-row">
+      <div class="ft-dossier-badges">
+        <span id="dossier-tier" class="ft-badge"></span>
+        <span id="dossier-branch" class="ft-branch-chip"></span>
+      </div>
+      <button type="button" id="dossier-close" class="ft-icon-btn" aria-label="Close dossier">&times;</button>
+    </div>
+
+    <div class="ft-dossier-hero">
+      <button type="button" id="dossier-avatar-btn" class="ft-dossier-avatar" aria-label="View portrait">
+        <img id="dossier-avatar-img" src="" alt="" hidden>
+        <span id="dossier-avatar-initials"></span>
+      </button>
+      <div class="ft-dossier-id">
+        <h2 id="dossier-name" class="ft-sheet-serif-title"></h2>
+        <p id="dossier-relation" class="ft-sheet-meta"></p>
+        <p id="dossier-altnames" class="ft-dossier-altnames" hidden></p>
+      </div>
+    </div>
+
+    <div class="ft-dossier-actions">
+      <button type="button" id="dossier-show-tree" class="ft-action-btn ft-action-primary">
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="11.5" r="2" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M3 7a5 5 0 0110 0M5 9a3 3 0 016 0" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <span id="dossier-show-tree-lbl">Show in tree</span>
+      </button>
+      <button type="button" id="dossier-show-map" class="ft-action-btn" hidden>
+        <svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><path d="M8 14s4.5-4.2 4.5-7.8A4.5 4.5 0 003.5 6.2C3.5 9.8 8 14 8 14z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="6.2" r="1.4" fill="currentColor"/></svg>
+        <span id="dossier-show-map-lbl">Map</span>
+      </button>
+    </div>
+
+    <button type="button" id="dossier-evidence" class="ft-action-btn ft-ev-open" hidden>
+      <span id="dossier-evidence-lbl">How we reached this conclusion</span>
+    </button>
+
+    <div class="ft-dossier-tabs" role="tablist">
+      <button type="button" class="ft-dtab is-active" role="tab" data-dtab="story" id="dtab-story">Story</button>
+      <button type="button" class="ft-dtab" role="tab" data-dtab="family" id="dtab-family">Family</button>
+      <button type="button" class="ft-dtab" role="tab" data-dtab="sources" id="dtab-sources">Sources</button>
+      <button type="button" class="ft-dtab" role="tab" data-dtab="notes" id="dtab-notes">Notes</button>
+    </div>
+
+    <div id="dossier-body" class="ft-dossier-body"></div>
+  </aside>
+
+  <!-- "How we reached this conclusion" -->
+  <div id="ft-evidence" class="ft-evidence" role="dialog" aria-modal="true" aria-labelledby="ft-evidence-title" hidden>
+    <div class="ft-ev-panel">
+      <header class="ft-ev-head">
+        <div>
+          <p id="ft-evidence-title" class="ft-ev-kicker"></p>
+          <h2 id="ft-evidence-name"></h2>
+        </div>
+        <button type="button" id="ft-evidence-close" class="ft-icon-btn" aria-label="Close">&times;</button>
+      </header>
+      <div id="ft-evidence-body" class="ft-ev-body"></div>
+    </div>
+  </div>
+  <div id="ft-evbig" class="ft-evbig" role="dialog" aria-modal="true" aria-label="Document" hidden>
+    <div id="ft-evbig-scroll" class="ft-evbig-scroll"></div>
+    <div class="ft-evbig-bar">
+      <button type="button" id="ft-evbig-out" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="ft-evbig-in" aria-label="Zoom in">+</button>
+      <button type="button" id="ft-evbig-close" aria-label="Close">&times;</button>
+    </div>
+  </div>
+
+  <!-- Dark-Room Annotated Artifact Viewer (Matches Tyler's Video 00:16–00:22) -->
+  <div id="ft-viewer" class="ft-viewer" role="dialog" aria-modal="true" aria-label="Archival document viewer" hidden>
+    <div class="ft-viewer-stage">
+      <div class="ft-viewer-topbar">
+        <span id="ft-viewer-counter" class="ft-viewer-counter">01 / 54</span>
+        <div class="ft-viewer-top-actions">
+          <a id="ft-viewer-open-raw" class="ft-viewer-icon-btn" href="#" target="_blank" rel="noopener noreferrer" title="Open original">↗</a>
+          <button type="button" id="ft-viewer-close" class="ft-viewer-icon-btn" aria-label="Close viewer (Esc)">&times;</button>
+        </div>
+      </div>
+
+      <button type="button" id="ft-viewer-prev" class="ft-viewer-arrow ft-viewer-prev" aria-label="Previous artifact">&larr;</button>
+      <button type="button" id="ft-viewer-next" class="ft-viewer-arrow ft-viewer-next" aria-label="Next artifact">&rarr;</button>
+
+      <div id="ft-viewer-canvas" class="ft-viewer-canvas">
+        <div id="ft-viewer-img-wrap" class="ft-viewer-img-wrap">
+          <img id="ft-viewer-img" class="ft-viewer-img" src="" alt="">
+          <div id="ft-viewer-pins" class="ft-viewer-pins"></div>
+        </div>
+      </div>
+
+      <div class="ft-viewer-bottombar">
+        <div class="ft-viewer-caption-block">
+          <div id="ft-viewer-bottom-title" class="ft-viewer-bottom-title"></div>
+          <div id="ft-viewer-bottom-sub" class="ft-viewer-bottom-sub"></div>
+        </div>
+        <div class="ft-viewer-zoom-pill">
+          <button type="button" id="ft-vzoom-out" aria-label="Zoom out">&minus;</button>
+          <button type="button" id="ft-vzoom-reset" aria-label="Reset zoom">100%</button>
+          <button type="button" id="ft-vzoom-in" aria-label="Zoom in">+</button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="ft-viewer-inspector" id="ft-viewer-inspector"></aside>
+  </div>
+
+  <!-- Spotlight ⌘K Search Modal -->
+  <div id="ft-search-modal" class="ft-search-modal" role="dialog" aria-modal="true" aria-label="Search family archive" hidden>
+    <div id="ft-search-backdrop" class="ft-search-backdrop"></div>
+    <div class="ft-search-dialog">
+      <div class="ft-search-input-row">
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+          <circle cx="6.8" cy="6.8" r="4.8" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M10.6 10.6L14 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <input type="search" id="ft-search-input" class="ft-search-input" placeholder="Search people, villages, years, documents…" autocomplete="off" spellcheck="false">
+        <button type="button" id="ft-search-close" class="ft-icon-btn" aria-label="Close search">&times;</button>
+      </div>
+      <div id="ft-search-results" class="ft-search-results"></div>
+    </div>
+  </div>
+</div>

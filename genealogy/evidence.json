@@ -1,0 +1,1460 @@
+{
+ "steps": {
+  "fam": {
+   "kind": "family",
+   "title_en": "What Cheslav's son told us",
+   "title_ru": "Рассказ сына Чеслава",
+   "source_en": "Ivan Vengrovski, December 2026",
+   "source_ru": "Иван Венгровский, декабрь 2026",
+   "text_en": "Ivan is Cheslav and Alina's son. He named his grandparents, uncles and aunts and explained the adoption: Cheslav was born a Kondratovich and was adopted by Viktya Vengrovskaya of Smilgi.",
+   "text_ru": "Иван – сын Чеслава и Алины. Он назвал своих дедушек и бабушек, дядей и тётей и объяснил усыновление: Чеслав родился Кондратовичем, а усыновила его Виктя Венгровская из Смилг."
+  },
+  "b65": {
+   "kind": "document",
+   "title_en": "Ivan Vengrovski's birth certificate",
+   "title_ru": "Свидетельство о рождении Ивана Венгровского",
+   "source_en": "Family document. We have seen it but do not publish it, because he is living",
+   "source_ru": "Семейный документ. Мы его видели, но не публикуем: он жив",
+   "text_en": "It names his father, Cheslav Ivanovich, and his mother, Alina Konstantinovna. The patronymics tell us that Cheslav's father was Ivan and Alina's father was Konstantin.",
+   "text_ru": "В нём записаны отец Чеслав Иванович и мать Алина Константиновна. Из отчеств видно, что отца Чеслава звали Иван, а отца Алины – Константин."
+  },
+  "g872": {
+   "kind": "stone",
+   "title_en": "Headstone in Šumskas, plot 872",
+   "title_ru": "Памятник в Шумскасе, участок 872",
+   "source_en": "Family photo; the plot is in the GraveAtlas register",
+   "source_ru": "Фото из семейного архива; участок есть в реестре GraveAtlas",
+   "text_en": "The two names stand together, with full dates. Their son confirmed that this is his parents' grave.",
+   "text_ru": "Оба имени стоят рядом, есть полные даты. Сын подтвердил, что это могила его родителей.",
+   "src": "/assets/genealogy/evidence/sumskas872.jpg",
+   "w": 1140,
+   "h": 680,
+   "marks": [
+    {
+     "x": 14.5,
+     "y": 51,
+     "w": 26,
+     "h": 20.5,
+     "label_en": "Alina, 06.03.1942 – 03.06.2010",
+     "label_ru": "Алина, 06.03.1942 – 03.06.2010"
+    },
+    {
+     "x": 56,
+     "y": 49,
+     "w": 28.5,
+     "h": 21.5,
+     "label_en": "Czesław, 08.07.1938 – 14.01.1992",
+     "label_ru": "Чеслав, 08.07.1938 – 14.01.1992"
+    }
+   ],
+   "link": "https://app.graveatlas.lt/lt/vrsa/map?lat=54.60368963594353&lng=25.72092388830894&zoom=22&graveId=5755"
+  },
+  "zen": {
+   "kind": "document",
+   "title_en": "Zenon Kondratovich's birth certificate, 1957",
+   "title_ru": "Свидетельство о рождении Зенона Кондратовича, 1957 год",
+   "source_en": "Ostrovets civil registry, entry no. 313. Family archive",
+   "source_ru": "Островецкий ЗАГС, запись № 313. Семейный архив",
+   "text_en": "This paper names both parents and the farmstead. The father's patronymic, Ivanovich, is probably a mistake: his own certificate says Iosifovich.",
+   "text_ru": "В документе названы оба родителя и хутор. Отчество отца, Иванович, скорее всего, ошибка: в его собственном свидетельстве он Иосифович.",
+   "src": "/assets/genealogy/evidence/zenon.jpg",
+   "w": 1080,
+   "h": 794,
+   "marks": [
+    {
+     "x": 12,
+     "y": 19.5,
+     "w": 34.5,
+     "h": 12.5,
+     "label_en": "Kondratovich, Zenon Ivanovich",
+     "label_ru": "Кондратович Зенон Иванович"
+    },
+    {
+     "x": 15,
+     "y": 33,
+     "w": 28,
+     "h": 5.5,
+     "label_en": "Born November 13, 1942",
+     "label_ru": "Родился 13 ноября 1942 года"
+    },
+    {
+     "x": 34,
+     "y": 54,
+     "w": 16,
+     "h": 6,
+     "label_en": "Stasyunishki, the Stasyukishki farmstead",
+     "label_ru": "«Стасюнишки», хутор Стасюкишки"
+    },
+    {
+     "x": 59,
+     "y": 14.5,
+     "w": 30,
+     "h": 10.5,
+     "label_en": "Father: Kondratovich, Ivan",
+     "label_ru": "Отец: Кондратович Иван"
+    },
+    {
+     "x": 59,
+     "y": 30.5,
+     "w": 40,
+     "h": 9.5,
+     "label_en": "Mother: Kondratovich, Stanislava Kazimirovna",
+     "label_ru": "Мать: Кондратович Станислава Казимировна"
+    }
+   ]
+  },
+  "gud": {
+   "kind": "stone",
+   "title_en": "Headstone in Gudogaj",
+   "title_ru": "Памятник в Гудогае",
+   "source_en": "Family photo",
+   "source_ru": "Фото из семейного архива",
+   "text_en": "Jan is Ivan in Polish. The names are the same as Zenon's parents, and Jan's birth date is the same as on Ivan's 1965 certificate.",
+   "text_ru": "Jan – это Иван по-польски. Имена те же, что у родителей Зенона, а дата рождения Яна та же, что в свидетельстве Ивана 1965 года.",
+   "src": "/assets/genealogy/evidence/gudogaj.jpg",
+   "w": 1140,
+   "h": 900,
+   "marks": [
+    {
+     "x": 34.5,
+     "y": 41.5,
+     "w": 30,
+     "h": 8.5,
+     "label_en": "Surname: Kondratowicz",
+     "label_ru": "Фамилия: Кондратович"
+    },
+    {
+     "x": 27.8,
+     "y": 51.5,
+     "w": 20.4,
+     "h": 17,
+     "label_en": "Stanisława, 19.07.1919 – 11.02.1977",
+     "label_ru": "Станислава, 19.07.1919 – 11.02.1977"
+    },
+    {
+     "x": 50.3,
+     "y": 51.5,
+     "w": 20,
+     "h": 17,
+     "label_en": "Jan (Ivan), 24.01.1901 – 25.12.1983",
+     "label_ru": "Jan (Иван), 24.01.1901 – 25.12.1983"
+    }
+   ]
+  },
+  "g748": {
+   "kind": "stone",
+   "title_en": "Grave in Šumskas, plot 748",
+   "title_ru": "Могила в Шумскасе, участок 748",
+   "source_en": "GraveAtlas register; we read the stone in its photo",
+   "source_ru": "Реестр GraveAtlas; надпись прочитана по фотографии",
+   "text_en": "The stone reads \"Zenon Kondratowicz, 1942 – 1993\". The birth year matches the certificate, and it is the cemetery where Cheslav is buried.",
+   "text_ru": "На камне написано «Zenon Kondratowicz, 1942 – 1993». Год рождения тот же, что в свидетельстве. На этом же кладбище похоронен Чеслав.",
+   "link": "https://app.graveatlas.lt/lt/vrsa/map?lat=54.60435337171616&lng=25.72063809411139&zoom=22&graveId=6143"
+  },
+  "g117": {
+   "kind": "stone",
+   "title_en": "Grave in Šumskas, plot 117",
+   "title_ru": "Могила в Шумскасе, участок 117",
+   "source_en": "GraveAtlas register",
+   "source_ru": "Реестр GraveAtlas",
+   "text_en": "The register gives Eduard Kondratovič, May 15, 1945 – April 11, 2018. These are the dates the family gave for Cheslav's brother.",
+   "text_ru": "В реестре записан Eduard Kondratovič, 15.05.1945 – 11.04.2018. Те же даты семья называет для брата Чеслава.",
+   "link": "https://app.graveatlas.lt/lt/vrsa/map?lat=54.61110489277752&lng=25.72050278651042&zoom=22&graveId=10823"
+  },
+  "i65": {
+   "kind": "document",
+   "title_en": "Ivan Kondratovich's birth certificate, reissued 1965",
+   "title_ru": "Повторное свидетельство о рождении Ивана Кондратовича, 1965 год",
+   "source_en": "Issued in Smorgon from Soly church entry no. 47, February 10, 1901. Family archive",
+   "source_ru": "Выдано в Сморгони по записи № 47 Сольского костёла от 10 февраля 1901 года. Семейный архив",
+   "text_en": "Iosif, Osip and Józef are forms of one name. So are Frantishka and Franciszka. The next step is a couple with these names who married before 1901.",
+   "text_ru": "Иосиф, Осип и Юзеф – одно и то же имя. Франтишка и Францишка – тоже. Значит, дальше ищем пару с такими именами, которая венчалась до 1901 года.",
+   "src": "/assets/genealogy/evidence/ded-doc.jpg",
+   "w": 1100,
+   "h": 740,
+   "marks": [
+    {
+     "x": 15,
+     "y": 33.5,
+     "w": 24.5,
+     "h": 6,
+     "label_en": "Born January 24, 1901",
+     "label_ru": "Родился 24 января 1901 года"
+    },
+    {
+     "x": 32,
+     "y": 54,
+     "w": 17,
+     "h": 6.5,
+     "label_en": "Village of Mindyany",
+     "label_ru": "Деревня Миндяны"
+    },
+    {
+     "x": 61,
+     "y": 10.5,
+     "w": 29,
+     "h": 12,
+     "label_en": "Father: Kondratovich, Iosif",
+     "label_ru": "Отец: Кондратович Иосиф"
+    },
+    {
+     "x": 63,
+     "y": 26.5,
+     "w": 29,
+     "h": 11,
+     "label_en": "Mother: Kondratovich, Frantishka",
+     "label_ru": "Мать: Кондратович Франтишка"
+    }
+   ]
+  },
+  "m95": {
+   "kind": "document",
+   "title_en": "Marriage of Osip Kondratowicz and Franciszka Mikulewicz, 1895",
+   "title_ru": "Венчание Осипа Кондратовича и Францишки Микулевич, 1895 год",
+   "source_en": "Ławaryszki church, entry no. 30, February 5, 1895. Lithuanian State Historical Archives, 1401/1/12, p. 34",
+   "source_ru": "Лаваришки, запись № 30 от 5 февраля 1895 года. Литовский исторический архив, 1401/1/12, с. 34",
+   "text_en": "The first names, the surname and the parish all match Ivan's parents. The entry also names the parents of both bride and groom. Still to check: the mother's maiden name in Ivan's own 1901 baptism, kept in Grodno.",
+   "text_ru": "Имена, фамилия и приход те же, что у родителей Ивана. Здесь же названы родители жениха и невесты. Осталось проверить девичью фамилию матери в самой записи о крещении Ивана 1901 года: книга хранится в Гродно.",
+   "src": "/assets/genealogy/evidence/m1895.jpg",
+   "w": 1200,
+   "h": 978,
+   "marks": [
+    {
+     "x": 37,
+     "y": 4,
+     "w": 37.5,
+     "h": 15,
+     "label_en": "Groom: Osip Kondratowicz, 23, of Soly parish",
+     "label_ru": "Жених: Осип Кондратович, 23 года, Сольский приход"
+    },
+    {
+     "x": 37,
+     "y": 21.5,
+     "w": 37.5,
+     "h": 9,
+     "label_en": "Bride: Franciszka Mikulewicz, recorded age 16",
+     "label_ru": "Невеста: Францишка Микулевич, записано 16 лет"
+    },
+    {
+     "x": 74.5,
+     "y": 2.5,
+     "w": 25,
+     "h": 8.5,
+     "label_en": "His parents: Ivan and Maria, née Pilecka",
+     "label_ru": "Его родители: Иван и Мария из Пелецких"
+    },
+    {
+     "x": 74.5,
+     "y": 17,
+     "w": 25,
+     "h": 14,
+     "label_en": "Her parents: Piotr and Magdalena, née Chałkowska",
+     "label_ru": "Её родители: Пётр и Магдалена из Халковских"
+    },
+    {
+     "x": 73,
+     "y": 91.5,
+     "w": 25,
+     "h": 7.5,
+     "label_en": "Witness: Wincenty Pilecki",
+     "label_ru": "Свидетель: Викентий Пилецкий"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F12"
+  },
+  "m88": {
+   "kind": "document",
+   "title_en": "Marriage of Wincenty Kondratowicz, 1888",
+   "title_ru": "Венчание Викентия Кондратовича, 1888 год",
+   "source_en": "Ławaryszki, entry no. 17, February 14, 1888. 1401/1/5, f. 191",
+   "source_ru": "Лаваришки, запись № 17 от 14 февраля 1888 года. 1401/1/5, л. 191",
+   "text_en": "His parents have the same names as Osip's, and here the village is written out: Mindyany, where Ivan was later born. That is why we think Wincenty was Osip's elder brother.",
+   "text_ru": "Родители названы так же, как у Осипа, а деревня записана прямо: Миндяны, где потом родился Иван. Поэтому мы считаем Викентия старшим братом Осипа.",
+   "src": "/assets/genealogy/evidence/m1888.jpg",
+   "w": 752,
+   "h": 594,
+   "marks": [
+    {
+     "x": 45,
+     "y": 20.5,
+     "w": 24,
+     "h": 17.5,
+     "label_en": "Wincenty Kondratowicz, 24, of Mindyany",
+     "label_ru": "Викентий Кондратович, 24 года, из Миндян"
+    },
+    {
+     "x": 69.3,
+     "y": 21,
+     "w": 27,
+     "h": 11.5,
+     "label_en": "Parents: Ivan and Marianna, née Pilecka",
+     "label_ru": "Родители: Иван и Марианна из Пилецких"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F5"
+  },
+  "b77": {
+   "kind": "document",
+   "title_en": "Baptism of Franciszka Mikulewicz, 1877",
+   "title_ru": "Крещение Францишки Микулевич, 1877 год",
+   "source_en": "Ławaryszki, entry no. 248, September 18, 1877. 1401/1/6, p. 35",
+   "source_ru": "Лаваришки, запись № 248 от 18 сентября 1877 года. 1401/1/6, с. 35",
+   "text_en": "The parents are the same as the bride's in 1895. By this entry she was 17 at her wedding, not 16. The godmother is called a maiden, although Magdalena's sister Tekla had married three years earlier. So this may be another Tekla.",
+   "text_ru": "Родители те же, что у невесты 1895 года. По этой записи ей на венчании было 17 лет, а не 16. Крёстная названа девицей, хотя сестра Магдалены Текля вышла замуж тремя годами раньше. Так что это может быть другая Текля.",
+   "src": "/assets/genealogy/evidence/b1877.jpg",
+   "w": 1200,
+   "h": 208,
+   "marks": [
+    {
+     "x": 23,
+     "y": 47,
+     "w": 27,
+     "h": 18,
+     "label_en": "The child: Franciszka",
+     "label_ru": "Младенец: Францишка"
+    },
+    {
+     "x": 57,
+     "y": 31,
+     "w": 21,
+     "h": 29,
+     "label_en": "Parents: Piotr and Magdalena, née Chałkowska",
+     "label_ru": "Родители: Пётр и Магдалена, урожд. Халковская"
+    },
+    {
+     "x": 57,
+     "y": 80,
+     "w": 23,
+     "h": 11,
+     "label_en": "Village of Kołoboryszki",
+     "label_ru": "Деревня Колоборышки"
+    },
+    {
+     "x": 78,
+     "y": 31,
+     "w": 20,
+     "h": 30,
+     "label_en": "Godparents: Ivan Cepuro and the maiden Tekla Chałkowska",
+     "label_ru": "Крёстные: Иван Цепуро и девица Текля Халковская"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F6"
+  },
+  "m74": {
+   "kind": "document",
+   "title_en": "Marriage of Piotr Mikulewicz and Magdalena Chałkowska, 1874",
+   "title_ru": "Венчание Петра Микулевича и Магдалены Халковской, 1874 год",
+   "source_en": "Ławaryszki, entry no. 17, May 12, 1874. 1401/1/1, p. 79",
+   "source_ru": "Лаваришки, запись № 17 от 12 мая 1874 года. 1401/1/1, с. 79",
+   "text_en": "The same couple, from the same village, as in Franciszka's baptism three years later. The entry names all four of their parents.",
+   "text_ru": "Та же пара и та же деревня, что при крещении Францишки три года спустя. В записи названы все четверо родителей.",
+   "src": "/assets/genealogy/evidence/m1874.jpg",
+   "w": 1200,
+   "h": 1068,
+   "marks": [
+    {
+     "x": 43.5,
+     "y": 21.5,
+     "w": 25.5,
+     "h": 17.5,
+     "label_en": "Piotr Mikulewicz, 28, and Magdalena Chałkowska, 20",
+     "label_ru": "Пётр Микулевич, 28 лет, и Магдалена Халковская, 20 лет"
+    },
+    {
+     "x": 43.5,
+     "y": 48.7,
+     "w": 25.5,
+     "h": 4.2,
+     "label_en": "Of Kołoboryszki",
+     "label_ru": "Из Колоборышек"
+    },
+    {
+     "x": 69,
+     "y": 19,
+     "w": 26,
+     "h": 13,
+     "label_en": "His parents: Ivan and Ewa, née Narwojsz",
+     "label_ru": "Его родители: Иван и Ева из Нарвойшей"
+    },
+    {
+     "x": 69,
+     "y": 35,
+     "w": 25.5,
+     "h": 14,
+     "label_en": "Her parents: Dominik and Krystyna, née Pietrulewicz",
+     "label_ru": "Её родители: Доминик и Кристина из Петрулевичей"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F1"
+  },
+  "d78": {
+   "kind": "document",
+   "title_en": "Death of Dominik Chałkowski, 1878",
+   "title_ru": "Смерть Доминика Халковского, 1878 год",
+   "source_en": "Ławaryszki, entry no. 92, September 18, 1878. 1401/1/2, f. 78",
+   "source_ru": "Лаваришки, запись № 92 от 18 сентября 1878 года. 1401/1/2, л. 78",
+   "text_en": "His wife and his daughter Magdalena have the same names as in the 1874 marriage.",
+   "text_ru": "Жена и дочь Магдалена названы так же, как в записи о венчании 1874 года.",
+   "src": "/assets/genealogy/evidence/d1878.jpg",
+   "w": 736,
+   "h": 434,
+   "marks": [
+    {
+     "x": 15,
+     "y": 66.5,
+     "w": 5.5,
+     "h": 7,
+     "label_en": "Age 60, so born about 1818",
+     "label_ru": "60 лет, значит, родился около 1818 года"
+    },
+    {
+     "x": 20.7,
+     "y": 81,
+     "w": 26.3,
+     "h": 7.5,
+     "label_en": "Dominik Chałkowski",
+     "label_ru": "Доминик Халковский"
+    },
+    {
+     "x": 47.3,
+     "y": 67.5,
+     "w": 25.5,
+     "h": 14,
+     "label_en": "Widow: Krystyna, née Pietrulewicz",
+     "label_ru": "Вдова: Кристина из Петрулевичей"
+    },
+    {
+     "x": 47.3,
+     "y": 82.5,
+     "w": 26,
+     "h": 12.5,
+     "label_en": "Daughters: Rozalia, Magdalena, Tekla",
+     "label_ru": "Дочери: Розалия, Магдалена, Текля"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F2"
+  },
+  "d92": {
+   "kind": "document",
+   "title_en": "Death of Krystyna Chałkowska, 1892",
+   "title_ru": "Смерть Кристины Халковской, 1892 год",
+   "source_en": "Ławaryszki, entry no. 72, February 19, 1892. 1401/1/10, f. 42",
+   "source_ru": "Лаваришки, запись № 72 от 19 февраля 1892 года. 1401/1/10, л. 42",
+   "text_en": "The same three daughters as in Dominik's entry. The recorded age is probably overstated, because her daughter Tekla was then about 36.",
+   "text_ru": "Те же три дочери, что в записи о смерти Доминика. Возраст, скорее всего, преувеличен: дочери Текле было тогда около 36.",
+   "src": "/assets/genealogy/evidence/d1892.jpg",
+   "w": 704,
+   "h": 566,
+   "marks": [
+    {
+     "x": 17.3,
+     "y": 75.3,
+     "w": 5.2,
+     "h": 5.5,
+     "label_en": "Recorded age: 95",
+     "label_ru": "Записано: 95 лет"
+    },
+    {
+     "x": 21.5,
+     "y": 88,
+     "w": 28.5,
+     "h": 6.5,
+     "label_en": "Krystyna Kazimirovna: her father was Kazimierz",
+     "label_ru": "Кристина Казимировна: её отца звали Казимир"
+    },
+    {
+     "x": 50,
+     "y": 85.5,
+     "w": 26.5,
+     "h": 11,
+     "label_en": "Daughters: Rozalia, Magdalena and Fyokla (Tekla)",
+     "label_ru": "Дочери: Розалия, Магдалена и Фёкла (Текля)"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F10"
+  },
+  "k82": {
+   "kind": "document",
+   "title_en": "Witnesses' crosses, 1882",
+   "title_ru": "Крестики свидетелей, 1882 год",
+   "source_en": "Pre-marriage testimony, Ławaryszki, January 31, 1882. 1401/1/62",
+   "source_ru": "Показания перед венчанием, Лаваришки, 31 января 1882 года. 1401/1/62",
+   "text_en": "The bride was Piotr's niece. The priest wrote the names; the crosses stand for people who could not sign. The witnesses' names fit Piotr and his brothers, so this is probably our Piotr.",
+   "text_ru": "Невеста – племянница Петра. Имена написал священник, а крестики ставили те, кто не умел писать. Имена свидетелей подходят Петру и его братьям, поэтому это, вероятно, наш Пётр.",
+   "src": "/assets/genealogy/evidence/k1882.jpg",
+   "w": 1100,
+   "h": 290,
+   "marks": [
+    {
+     "x": 41,
+     "y": 14,
+     "w": 57,
+     "h": 18,
+     "label_en": "Bride: Magdalena Mikulewicz",
+     "label_ru": "Невеста: Магдалена Микулевич"
+    },
+    {
+     "x": 56.5,
+     "y": 57,
+     "w": 41,
+     "h": 15,
+     "label_en": "Dominik Mikulewicz",
+     "label_ru": "Доминик Микулевич"
+    },
+    {
+     "x": 17,
+     "y": 73,
+     "w": 35.5,
+     "h": 13,
+     "label_en": "Antoni Mikulewicz",
+     "label_ru": "Антон Микулевич"
+    },
+    {
+     "x": 53.5,
+     "y": 73,
+     "w": 44.5,
+     "h": 20,
+     "label_en": "Piotr Mikulewicz",
+     "label_ru": "Пётр Микулевич"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F62"
+  },
+  "t74": {
+   "kind": "document",
+   "title_en": "Marriage of Tekla Chałkowska, 1874",
+   "title_ru": "Венчание Текли Халковской, 1874 год",
+   "source_en": "Ławaryszki, entry no. 47, July 28, 1874. 1401/1/1, p. 85",
+   "source_ru": "Лаваришки, запись № 47 от 28 июля 1874 года. 1401/1/1, с. 85",
+   "text_en": "Her parents are Dominik and Krystyna, née Pietrulewicz, the same as Magdalena's.",
+   "text_ru": "Её родители – Доминик и Кристина из Петрулевичей, те же, что у Магдалены.",
+   "src": "/assets/genealogy/evidence/m1874t.jpg",
+   "w": 730,
+   "h": 1240,
+   "marks": [
+    {
+     "x": 47.5,
+     "y": 65,
+     "w": 26.5,
+     "h": 5,
+     "label_en": "Groom: Jan Żukowski, 23",
+     "label_ru": "Жених: Ян Жуковский, 23 года"
+    },
+    {
+     "x": 47.5,
+     "y": 70.5,
+     "w": 26,
+     "h": 7,
+     "label_en": "Bride: Tekla Chałkowska, 18",
+     "label_ru": "Невеста: Текля Халковская, 18 лет"
+    },
+    {
+     "x": 73.8,
+     "y": 71,
+     "w": 24.5,
+     "h": 9,
+     "label_en": "Parents: Dominik and Krystyna Chałkowski",
+     "label_ru": "Родители: Доминик и Кристина Халковские"
+    }
+   ],
+   "link": "https://www.epaveldas.lt/preview?id=1401%2F1%2F1"
+  },
+  "b60": {
+   "kind": "document",
+   "title_en": "A baptism in Kołoboryszki, 1760",
+   "title_ru": "Крещение в Колоборышках, 1760 год",
+   "source_en": "Szumsk church, entry no. 10. Vilnius University Library, VUB01-000472323, p. 160",
+   "source_ru": "Шумский костёл, запись № 10. Библиотека Вильнюсского университета, VUB01-000472323, с. 160",
+   "text_en": "The surname and the village match our Chałkowski family, but nobody has linked these people to us. The godparents are Jacob Stankiewicz and Marianna Karwielowa.",
+   "text_ru": "Фамилия и деревня те же, что у наших Халковских, но связь этих людей с нами не доказана. Крёстные – Якуб Станкевич и Марианна Карвелёва.",
+   "src": "/assets/genealogy/evidence/b1760.jpg",
+   "w": 1680,
+   "h": 760,
+   "marks": [
+    {
+     "x": 2.5,
+     "y": 66,
+     "w": 15,
+     "h": 28,
+     "label_en": "Kołoboryszki",
+     "label_ru": "Колоборышки"
+    },
+    {
+     "x": 17,
+     "y": 78,
+     "w": 60.5,
+     "h": 17,
+     "label_en": "Agatha, daughter of Lawrence and Christina Chołchowski",
+     "label_ru": "Агата, дочь Лаврентия и Кристины Холховских"
+    }
+   ]
+  },
+  "i61": {
+   "kind": "index",
+   "title_en": "Marriage of Jan Kondratowicz and Marianna Pilecka, 1861",
+   "title_ru": "Венчание Яна Кондратовича и Марианны Пилецкой, 1861 год",
+   "source_en": "Słobódka, entry no. 47. Published index; we have not seen the original page",
+   "source_ru": "Слободка, запись № 47. Опубликованный указатель; подлинной страницы мы не видели",
+   "text_en": "The couple's names match the parents in the 1888 and 1895 marriages, and the date fits their sons' ages. The index names Jan's parents as Michał and Rozalia, and Marianna's as Maciej and Wiktoria. Another couple with the same names married in 1836, but that bride would have been about 55 when Osip was born.",
+   "text_ru": "Имена те же, что у родителей в записях 1888 и 1895 годов, и год подходит к возрасту сыновей. В указателе родители Яна – Михаил и Розалия, родители Марианны – Мацей и Виктория. Была и другая пара с такими же именами, 1836 года, но той невесте к рождению Осипа было бы около 55 лет."
+  },
+  "i25k": {
+   "kind": "index",
+   "title_en": "Marriage of Michał Kondratowicz and Rozalia Dziemidowicz, 1825",
+   "title_ru": "Венчание Михаила Кондратовича и Розалии Демидович, 1825 год",
+   "source_en": "Gudogaj, entry no. 15, July 27, 1825. Published index",
+   "source_ru": "Гудогай, запись № 15 от 27 июля 1825 года. Опубликованный указатель",
+   "text_en": "The same couple then baptized children in Mindyany.",
+   "text_ru": "Потом та же пара крестила детей в Миндянах."
+  },
+  "i25m": {
+   "kind": "index",
+   "title_en": "Marriage of Jan Mikulicz and Ewa Narwojsz, 1825",
+   "title_ru": "Венчание Яна Микулича и Евы Нарвойш, 1825 год",
+   "source_en": "Rukojnie, entry no. 19. Published index",
+   "source_ru": "Рукойни, запись № 19. Опубликованный указатель",
+   "text_en": "The names match Piotr's parents in his 1874 marriage.",
+   "text_ru": "Имена те же, что у родителей Петра в записи о его венчании 1874 года."
+  },
+  "mk": {
+   "kind": "document",
+   "title_en": "Other children of Piotr and Magdalena",
+   "title_ru": "Другие дети Петра и Магдалены",
+   "source_en": "Ławaryszki baptisms 1875–1895 (1401/1/4, /6, /7, /8, /11, /69)",
+   "source_ru": "Крещения в Лаваришках, 1875–1895 (1401/1/4, /6, /7, /8, /11, /69)",
+   "text_en": "We read each baptism in the original. Every one names the same parents: Piotr Mikulewicz and Magdalena, née Chałkowska.",
+   "text_ru": "Каждое крещение мы прочитали в подлиннике. Везде те же родители: Пётр Микулевич и Магдалена, урождённая Халковская."
+  },
+  "mtree": {
+   "kind": "family",
+   "title_en": "The family tree on George's mother's side",
+   "title_ru": "Семейное древо по линии матери Георгия",
+   "source_en": "Family knowledge",
+   "source_ru": "Сведения семьи",
+   "text_en": "The family names Savva Kuznetsov and Anna Konstantinova; Savva's parents Zakhar and Tatyana; and Anna's parents T. Konstantinov and Domna Babakhina.",
+   "text_ru": "Семья называет Савву Кузнецова и Анну Константинову, родителей Саввы – Захара и Татьяну, родителей Анны – Т. Константинова и Домну Бабахину."
+  },
+  "gsav": {
+   "kind": "stone",
+   "title_en": "Headstone in Vilnius, Old Believer cemetery",
+   "title_ru": "Памятник в Вильнюсе, старообрядческое кладбище",
+   "source_en": "Section 13, plot 126H",
+   "source_ru": "Сектор 13, участок 126H",
+   "text_en": "Husband and wife on one stone. The names and years match the family's account.",
+   "text_ru": "Муж и жена на одном памятнике. Имена и годы совпадают с рассказом семьи.",
+   "src": "/assets/genealogy/evidence/savva.jpg",
+   "w": 680,
+   "h": 540,
+   "marks": [
+    {
+     "x": 11,
+     "y": 61,
+     "w": 49.5,
+     "h": 10.5,
+     "label_en": "Savva Kuznetsov, 1926–2007",
+     "label_ru": "Савва Кузнецов, 1926–2007"
+    },
+    {
+     "x": 12.5,
+     "y": 71.2,
+     "w": 47,
+     "h": 9.5,
+     "label_en": "Anna Kuznetsova, 1929–2017",
+     "label_ru": "Анна Кузнецова, 1929–2017"
+    }
+   ]
+  },
+  "gzak": {
+   "kind": "stone",
+   "title_en": "Headstone in Aukštakalniai",
+   "title_ru": "Памятник в Аукштакальняе",
+   "source_en": "Photographed by the family, July 7, 2024",
+   "source_ru": "Сфотографирован семьёй 7 июля 2024 года",
+   "text_en": "The family visited this grave. Zakhary and Tatyana are the names given for Savva's parents. By the stone, Tatyana was about 50 when Savva was born, which is unusual, so his 1926 birth entry still needs to be checked.",
+   "text_ru": "Семья ездила к этой могиле. Захарий и Татьяна – так зовут родителей Саввы в семейном древе. Но по камню Татьяне было около 50 лет, когда родился Савва. Это необычно, поэтому запись о его рождении 1926 года ещё нужно проверить.",
+   "src": "/assets/genealogy/evidence/zakhary.jpg",
+   "w": 610,
+   "h": 788,
+   "marks": [
+    {
+     "x": 17.5,
+     "y": 52,
+     "w": 47,
+     "h": 8,
+     "label_en": "Kuznetsov",
+     "label_ru": "Кузнецовы"
+    },
+    {
+     "x": 10.5,
+     "y": 58.5,
+     "w": 73,
+     "h": 14.5,
+     "label_en": "Zakhary Mikhailovich, 1869–1963",
+     "label_ru": "Захарий Михайлович, 1869–1963"
+    },
+    {
+     "x": 13.5,
+     "y": 70.8,
+     "w": 67,
+     "h": 13.5,
+     "label_en": "Tatyana Mikhailovna, 1876–1977",
+     "label_ru": "Татьяна Михайловна, 1876–1977"
+    },
+    {
+     "x": 18.5,
+     "y": 87,
+     "w": 52,
+     "h": 10,
+     "label_en": "\"From sons and daughters\"",
+     "label_ru": "«От сынов и дочерей»"
+    }
+   ]
+  },
+  "giz": {
+   "kind": "stone",
+   "title_en": "Headstone of Ivan Zakharovich Kuznetsov, Vilnius",
+   "title_ru": "Памятник Ивану Захаровичу Кузнецову, Вильнюс",
+   "source_en": "The same Old Believer cemetery, section 14",
+   "source_ru": "То же старообрядческое кладбище, сектор 14",
+   "text_en": "The surname, the patronymic Zakharovich and the cemetery fit a brother of Savva. No record says so, and the family has not confirmed it yet.",
+   "text_ru": "Фамилия, отчество Захарович и кладбище подходят брату Саввы. Но ни в одном документе этого нет, и семья это пока не подтвердила.",
+   "src": "/assets/genealogy/evidence/ivanz.jpg",
+   "w": 680,
+   "h": 980,
+   "marks": [
+    {
+     "x": 18.5,
+     "y": 41,
+     "w": 68.5,
+     "h": 17.5,
+     "label_en": "Kuznetsov Ivan Zakharovich, 1920–1980",
+     "label_ru": "Кузнецов Иван Захарович, 1920–1980"
+    },
+    {
+     "x": 45.5,
+     "y": 80,
+     "w": 19.5,
+     "h": 4.5,
+     "label_en": "\"From his son\"",
+     "label_ru": "«От сына»"
+    }
+   ]
+  },
+  "gprov": {
+   "kind": "stone",
+   "title_en": "Family plaque in Aukštakalniai",
+   "title_ru": "Семейная плита в Аукштакальняе",
+   "source_en": "Photographed by the family, July 7, 2024",
+   "source_ru": "Сфотографирована семьёй 7 июля 2024 года",
+   "text_en": "Prov is buried near Zakhary. The stone has no patronymic; \"Mikhailovich\" comes from a published book about church readers. A brother is possible, not proven.",
+   "text_ru": "Пров похоронен рядом с Захарием. На камне нет отчества: «Михайлович» известно из книги о церковных чтецах. Возможно, это брат, но это не доказано.",
+   "src": "/assets/genealogy/evidence/prov.jpg",
+   "w": 1400,
+   "h": 788,
+   "marks": [
+    {
+     "x": 19,
+     "y": 37.5,
+     "w": 53,
+     "h": 14,
+     "label_en": "Prov, 1871–1945",
+     "label_ru": "Прова, 1871–1945"
+    }
+   ]
+  },
+  "nec": {
+   "kind": "index",
+   "title_en": "Family grave in Nečėnai",
+   "title_ru": "Семейная могила в Неченае",
+   "source_en": "Lithuanian cemetery register, plot 42",
+   "source_ru": "Литовский реестр кладбищ, участок 42",
+   "text_en": "The register lists Timofej Fomich and Domna Grigorjevna Konstantinov. The initial, the rare name Domna, the surname and the cemetery the family pointed to all match. Anna's 1929 birth entry has not been seen yet.",
+   "text_ru": "В реестре записаны Тимофей Фомич и Домна Григорьевна Константиновы. Совпадают инициал, редкое имя Домна, фамилия и кладбище, которое указала семья. Запись о рождении Анны 1929 года мы ещё не видели."
+  },
+  "j15": {
+   "kind": "document",
+   "title_en": "Birth return of Jacob Bukantis, Boston, 1915",
+   "title_ru": "Запись о рождении Джейкоба Букантиса, Бостон, 1915 год",
+   "source_en": "City of Boston, no. 2594",
+   "source_ru": "Город Бостон, № 2594",
+   "text_en": "It names both parents. Shavli is the old name of Šiauliai, in Kovno province.",
+   "text_ru": "Названы оба родителя. Шавли – старое название Шяуляя в Ковенской губернии.",
+   "src": "/assets/genealogy/evidence/jacob.jpg",
+   "w": 960,
+   "h": 1090,
+   "marks": [
+    {
+     "x": 11.5,
+     "y": 28.5,
+     "w": 69,
+     "h": 9.5,
+     "label_en": "Child: Jacob Bukantis",
+     "label_ru": "Ребёнок: Jacob Bukantis"
+    },
+    {
+     "x": 28,
+     "y": 53.3,
+     "w": 48.5,
+     "h": 5,
+     "label_en": "Father: Alex Bukantis",
+     "label_ru": "Отец: Alex Bukantis"
+    },
+    {
+     "x": 28,
+     "y": 58.4,
+     "w": 38,
+     "h": 4.2,
+     "label_en": "Mother: Mary Jankauskaas",
+     "label_ru": "Мать: Mary Jankauskaas"
+    },
+    {
+     "x": 31.5,
+     "y": 71.8,
+     "w": 56.5,
+     "h": 7.2,
+     "label_en": "Birthplace: Shavli, Kowna",
+     "label_ru": "Место рождения: Шавли, Ковно"
+    }
+   ]
+  },
+  "c50": {
+   "kind": "document",
+   "title_en": "US census, 1940 and 1950",
+   "title_ru": "Переписи США 1940 и 1950 годов",
+   "source_en": "US National Archives; read by us, not shown because they list living people",
+   "source_ru": "Национальный архив США; мы их прочитали, но не показываем: там записаны ныне живущие",
+   "text_en": "Jacob lives with his mother Mary in 1940, and with his wife Valentina. In 1950 Valentina says both her parents were born in Poland.",
+   "text_ru": "В 1940 году Джейкоб живёт с матерью Мэри и женой Валентиной. В 1950 году Валентина указала, что оба её родителя родились в Польше."
+  },
+  "s08": {
+   "kind": "document",
+   "title_en": "Passenger lists, 1907 and 1908",
+   "title_ru": "Списки пассажиров, 1907 и 1908 годы",
+   "source_en": "Arrivals of Alexander and Julius Bukantis",
+   "source_ru": "Прибытие Александра и Юлиуса Букантисов",
+   "text_en": "In 1908 Julius names his father, Jakub Bukantis, and says he is going to his brother Aleksander. So the two men are brothers with the same father.",
+   "text_ru": "В 1908 году Юлиус назвал отца, Якуба Букантиса, и сказал, что едет к брату Александру. Значит, это родные братья, и отец у них один."
+  },
+  "m15": {
+   "kind": "document",
+   "title_en": "Marriage of Julius Bukantis, Boston, 1915",
+   "title_ru": "Брак Юлиуса Букантиса, Бостон, 1915 год",
+   "source_en": "Massachusetts, no. 1045",
+   "source_ru": "Массачусетс, № 1045",
+   "text_en": "His parents are written as Jacob and Amelia, her maiden name roughly as Bartasivitch.",
+   "text_ru": "Родители записаны как Jacob и Amelia, её девичья фамилия – примерно Bartasivitch."
+  },
+  "d24": {
+   "kind": "document",
+   "title_en": "Death of Alex Bukentis, Pennsylvania, 1924",
+   "title_ru": "Смерть Алекса Букентиса, Пенсильвания, 1924 год",
+   "source_en": "Pennsylvania certificate no. 72522",
+   "source_ru": "Свидетельство штата Пенсильвания № 72522",
+   "text_en": "The trade, machinist, and the parents, Jacob and Amelia, match Alexander. The birth date differs by a year, so this is very probable but not certain.",
+   "text_ru": "Совпадают профессия, механик, и родители, Jacob и Amelia. Дата рождения отличается на год, поэтому это очень вероятно, но не точно."
+  },
+  "m80": {
+   "kind": "document",
+   "title_en": "Marriage of Jakub Bukantis and Emilia Bartoszewicz, 1880",
+   "title_ru": "Венчание Якуба Букантиса и Эмилии Бартошевич, 1880 год",
+   "source_en": "Kelmė church, entry no. 12, January 29, 1880. Lithuanian State Historical Archives, 1644/1/24",
+   "source_ru": "Кельме, запись № 12 от 29 января 1880 года. Литовский исторический архив, 1644/1/24",
+   "text_en": "The couple's names match the parents in Julius's Boston marriage, and the wedding was a year before Alexander's stated birth. The entry also gives the next generation back.",
+   "text_ru": "Имена те же, что у родителей в бостонской записи Юлиуса, а венчание было за год до указанного рождения Александра. Здесь же названо следующее поколение.",
+   "src": "/assets/genealogy/evidence/m1880.jpg",
+   "w": 1600,
+   "h": 740,
+   "marks": [
+    {
+     "x": 39,
+     "y": 14,
+     "w": 26,
+     "h": 11.5,
+     "label_en": "Groom: Jakub Bukantis, 27",
+     "label_ru": "Жених: Яков Букантис, 27 лет"
+    },
+    {
+     "x": 39,
+     "y": 25.5,
+     "w": 26,
+     "h": 11.5,
+     "label_en": "Bride: Emilia Bartoszewicz, 22",
+     "label_ru": "Невеста: Эмилия Бартошевич, 22 года"
+    },
+    {
+     "x": 65.5,
+     "y": 14,
+     "w": 26.5,
+     "h": 16.5,
+     "label_en": "His parents: Benedykt and Marta, née Andrzejewska",
+     "label_ru": "Его родители: Бенедикт и Марта из Андржеевских"
+    },
+    {
+     "x": 65.5,
+     "y": 31,
+     "w": 27.5,
+     "h": 12.5,
+     "label_en": "Her parents: Bartłomiej and Tekla, née Pacewicz",
+     "label_ru": "Её родители: Балтромей и Текля из Пацевичей"
+    }
+   ]
+  }
+ },
+ "people": {
+  "george-vengrovski": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "ivan-vengrovski": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "diana-kuznetsova": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "jessica-bukantas": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "robert-anthony-bukantas": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "carl-bukantas": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "kenneth-bukantas": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "jacqueline-audrey-bukantas": {
+   "level": "family",
+   "steps": [],
+   "conclusion_en": "A close relative who is living. The information comes from the family, and we do not publish documents of living people.",
+   "conclusion_ru": "Близкий ныне живущий родственник. Сведения от семьи; документы живых людей мы не публикуем."
+  },
+  "cheslav-ivanovich-vengrovski": {
+   "level": "family",
+   "steps": [
+    "b65",
+    "g872",
+    "i65",
+    "gud",
+    "fam"
+   ],
+   "conclusion_en": "This is George's grandfather. His son's certificate names him, and his son confirmed the grave and the adoption. We have not yet seen a document that names Ivan and Stanislava as his parents; that would be his 1938 baptism.",
+   "conclusion_ru": "Это дед Георгия. Он назван в свидетельстве сына, а сын подтвердил могилу и усыновление. Документа, где его родителями названы Иван и Станислава, мы пока не видели. Это была бы запись о крещении 1938 года.",
+   "names_en": "Czesław Wiengrowski, 1937–1993, buried at Grigaičiai with a different wife: only the name matches.",
+   "names_ru": "Czesław Wiengrowski, 1937–1993, похоронен в Grigaičiai с другой женой: совпало только имя."
+  },
+  "alina-konstantinovna-vengrovskaya": {
+   "level": "family",
+   "steps": [
+    "b65",
+    "g872",
+    "fam"
+   ],
+   "conclusion_en": "This is George's grandmother. Her first name and patronymic are in her son's certificate. Her maiden name, Senyut, comes from the family; no document with it has been found yet.",
+   "conclusion_ru": "Это бабушка Георгия. Имя и отчество есть в свидетельстве сына. Девичью фамилию, Сенють, назвала семья; документа с ней пока нет."
+  },
+  "zenon-kondratovich": {
+   "level": "document",
+   "steps": [
+    "zen",
+    "gud",
+    "g748",
+    "fam"
+   ],
+   "conclusion_en": "Zenon was Cheslav's brother. The certificate and the two headstones agree, and the family confirms it.",
+   "conclusion_ru": "Зенон – родной брат Чеслава. Свидетельство и два памятника сходятся, и семья это подтверждает."
+  },
+  "eduard-kondratovich": {
+   "level": "family",
+   "steps": [
+    "g117",
+    "fam"
+   ],
+   "conclusion_en": "Eduard was Cheslav's brother. The grave gives his dates; that they were brothers comes from the family.",
+   "conclusion_ru": "Эдуард – брат Чеслава. Даты есть в реестре могил, а то, что они братья, известно от семьи.",
+   "names_en": "Józef Kondratowicz, 1949–2012, Šumskas plot 874, is not one of the brothers: he is buried with another family.",
+   "names_ru": "Józef Kondratowicz, 1949–2012, Шумскас, участок 874 – не из этих братьев: он похоронен с другой семьёй."
+  },
+  "jadwiga-lapshevich": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Jadwiga was Cheslav's sister. The family told us, and we saw a family document with her patronymic, Ivanovna. We do not publish it.",
+   "conclusion_ru": "Ядвига – сестра Чеслава. Это рассказала семья, и мы видели семейный документ, где её отчество Ивановна. Мы его не публикуем."
+  },
+  "grigory-kondratovich": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Grigory was Cheslav's brother, according to the family. There is no document yet.",
+   "conclusion_ru": "Григорий – брат Чеслава, так рассказала семья. Документа пока нет."
+  },
+  "ivan-iosifovich-kondratovich": {
+   "level": "document",
+   "steps": [
+    "i65",
+    "gud",
+    "zen",
+    "fam"
+   ],
+   "conclusion_en": "This is George's great-grandfather. The birth date on the certificate and on the stone is the same. The link from him to Cheslav rests on the family's account.",
+   "conclusion_ru": "Это прадед Георгия. Дата рождения в свидетельстве и на памятнике одна и та же. Связь между ним и Чеславом известна со слов семьи."
+  },
+  "stanislava-kazimirovna-kondratovich": {
+   "level": "document",
+   "steps": [
+    "zen",
+    "gud",
+    "fam"
+   ],
+   "conclusion_en": "This is George's great-grandmother. She is named in her son Zenon's certificate and on the stone beside her husband. Her maiden name is not known yet.",
+   "conclusion_ru": "Это прабабушка Георгия. Она названа в свидетельстве сына Зенона и на памятнике рядом с мужем. Девичья фамилия пока неизвестна."
+  },
+  "kazimir-father-of-stanislava": {
+   "level": "document",
+   "steps": [
+    "zen"
+   ],
+   "conclusion_en": "In Russian a patronymic is made from the father's name. Kazimirovna means her father was Kazimir. Nothing else about him is known.",
+   "conclusion_ru": "Отчество образуется от имени отца. Казимировна – значит, отца звали Казимир. Больше о нём ничего не известно."
+  },
+  "kozyulyanka-smilgi": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "The family remembers Stanislava's mother only by this nickname. Her real name has not been found.",
+   "conclusion_ru": "Мать Станиславы семья помнит только по этому прозвищу. Настоящее имя не найдено."
+  },
+  "konstantin-senyut": {
+   "level": "family",
+   "steps": [
+    "b65",
+    "fam"
+   ],
+   "conclusion_en": "This is Alina's father. The certificate shows her patronymic, Konstantinovna. The surname and the rest come from the family.",
+   "conclusion_ru": "Это отец Алины. В свидетельстве есть её отчество – Константиновна. Фамилия и остальное известны от семьи."
+  },
+  "stanislava-senyut": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Known only from the family's account so far. Photos of the headstones in Ostrovets or a birth certificate would confirm it.",
+   "conclusion_ru": "Пока известно только из рассказа семьи. Подтвердить могут фотографии памятников в Островце или свидетельство о рождении.",
+   "names_en": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), and Mieczysław Sieniuć, 1928–2021 and 1941–1997, only share the names: the dates or places do not fit.",
+   "names_ru": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), и Mieczysław Sieniuć, 1928–2021 и 1941–1997, – только тёзки: не сходятся даты или места."
+  },
+  "mechislav-senyut": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Known only from the family's account so far. Photos of the headstones in Ostrovets or a birth certificate would confirm it.",
+   "conclusion_ru": "Пока известно только из рассказа семьи. Подтвердить могут фотографии памятников в Островце или свидетельство о рождении.",
+   "names_en": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), and Mieczysław Sieniuć, 1928–2021 and 1941–1997, only share the names: the dates or places do not fit.",
+   "names_ru": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), и Mieczysław Sieniuć, 1928–2021 и 1941–1997, – только тёзки: не сходятся даты или места."
+  },
+  "zenon-senyut": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Known only from the family's account so far. Photos of the headstones in Ostrovets or a birth certificate would confirm it.",
+   "conclusion_ru": "Пока известно только из рассказа семьи. Подтвердить могут фотографии памятников в Островце или свидетельство о рождении.",
+   "names_en": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), and Mieczysław Sieniuć, 1928–2021 and 1941–1997, only share the names: the dates or places do not fit.",
+   "names_ru": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), и Mieczysław Sieniuć, 1928–2021 и 1941–1997, – только тёзки: не сходятся даты или места."
+  },
+  "maria-stekh": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Known only from the family's account so far. Photos of the headstones in Ostrovets or a birth certificate would confirm it.",
+   "conclusion_ru": "Пока известно только из рассказа семьи. Подтвердить могут фотографии памятников в Островце или свидетельство о рождении.",
+   "names_en": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), and Mieczysław Sieniuć, 1928–2021 and 1941–1997, only share the names: the dates or places do not fit.",
+   "names_ru": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), и Mieczysław Sieniuć, 1928–2021 и 1941–1997, – только тёзки: не сходятся даты или места."
+  },
+  "jozef-kondratowicz": {
+   "level": "probable",
+   "steps": [
+    "i65",
+    "m95"
+   ],
+   "conclusion_en": "Everything in the two records agrees, so this is almost certainly Ivan's father. The last check is Ivan's 1901 baptism in Grodno, which should give his mother's maiden name.",
+   "conclusion_ru": "Обе записи во всём сходятся, поэтому это почти наверняка отец Ивана. Последняя проверка – крещение Ивана 1901 года в Гродно: там должна быть девичья фамилия матери."
+  },
+  "franciszka-mikulewicz": {
+   "level": "probable",
+   "steps": [
+    "i65",
+    "m95",
+    "b77"
+   ],
+   "conclusion_en": "Her own parents are proven by two original records. That she is Ivan's mother is almost certain; his 1901 baptism would settle it.",
+   "conclusion_ru": "Её родители доказаны двумя подлинными записями. То, что она мать Ивана, почти наверняка так; точку поставит запись о его крещении 1901 года."
+  },
+  "wincenty-kondratowicz": {
+   "level": "probable",
+   "steps": [
+    "m95",
+    "m88"
+   ],
+   "conclusion_en": "Probably Osip's elder brother: the parents' names are the same and the village is Mindyany.",
+   "conclusion_ru": "Вероятно, старший брат Осипа: родителей зовут так же, а деревня – Миндяны."
+  },
+  "jan-kondratowicz": {
+   "level": "probable",
+   "steps": [
+    "m95",
+    "m88",
+    "i61"
+   ],
+   "conclusion_en": "Their names as Osip's parents are proven by his 1895 marriage. That they are the couple who married in 1861 is probable; we still need to see the original page.",
+   "conclusion_ru": "То, что родителей Осипа звали именно так, доказывает запись 1895 года. Что это пара, венчавшаяся в 1861 году, – вероятно; нужно ещё увидеть подлинную страницу."
+  },
+  "marianna-pilecka": {
+   "level": "probable",
+   "steps": [
+    "m95",
+    "m88",
+    "i61"
+   ],
+   "conclusion_en": "Their names as Osip's parents are proven by his 1895 marriage. That they are the couple who married in 1861 is probable; we still need to see the original page.",
+   "conclusion_ru": "То, что родителей Осипа звали именно так, доказывает запись 1895 года. Что это пара, венчавшаяся в 1861 году, – вероятно; нужно ещё увидеть подлинную страницу."
+  },
+  "michal-rozalia-kondratowicz": {
+   "level": "probable",
+   "steps": [
+    "i61",
+    "i25k"
+   ],
+   "conclusion_en": "Probable. It rests on a published index, not on originals we have read.",
+   "conclusion_ru": "Вероятно. Это основано на опубликованном указателе, а не на подлинниках."
+  },
+  "maciej-wiktoria-pilecki": {
+   "level": "probable",
+   "steps": [
+    "i61"
+   ],
+   "conclusion_en": "Probable. It rests on a published index, not on an original we have read.",
+   "conclusion_ru": "Вероятно. Это основано на опубликованном указателе, а не на подлиннике."
+  },
+  "piotr-mikulewicz": {
+   "level": "document",
+   "steps": [
+    "b77",
+    "m74",
+    "d78",
+    "k82"
+   ],
+   "conclusion_en": "Proven: Franciszka's baptism and marriage both name them, and their own 1874 marriage names their parents.",
+   "conclusion_ru": "Доказано: они названы и при крещении, и при венчании Францишки, а в записи об их венчании 1874 года названы их родители."
+  },
+  "magdalena-chalkowska": {
+   "level": "document",
+   "steps": [
+    "b77",
+    "m74",
+    "d78",
+    "d92"
+   ],
+   "conclusion_en": "Proven: Franciszka's baptism and marriage both name them, and their own 1874 marriage names their parents.",
+   "conclusion_ru": "Доказано: они названы и при крещении, и при венчании Францишки, а в записи об их венчании 1874 года названы их родители."
+  },
+  "jozef-mikulewicz": {
+   "level": "document",
+   "steps": [
+    "b77",
+    "mk"
+   ],
+   "conclusion_en": "Proven: the baptisms name the same parents as Franciszka's.",
+   "conclusion_ru": "Доказано: в крещениях названы те же родители, что у Францишки."
+  },
+  "ludwik-mikulewicz": {
+   "level": "document",
+   "steps": [
+    "b77",
+    "mk"
+   ],
+   "conclusion_en": "Proven: the baptisms name the same parents as Franciszka's.",
+   "conclusion_ru": "Доказано: в крещениях названы те же родители, что у Францишки."
+  },
+  "mikulewicz-younger-siblings": {
+   "level": "document",
+   "steps": [
+    "b77",
+    "mk"
+   ],
+   "conclusion_en": "Proven: the baptisms name the same parents as Franciszka's.",
+   "conclusion_ru": "Доказано: в крещениях названы те же родители, что у Францишки."
+  },
+  "tekla-chalkowska": {
+   "level": "document",
+   "steps": [
+    "m74",
+    "t74",
+    "d78",
+    "d92",
+    "b77"
+   ],
+   "conclusion_en": "Magdalena's sisters: their parents' records name all three daughters. Whether the 1877 godmother was this Tekla is not clear.",
+   "conclusion_ru": "Сёстры Магдалены: в записях родителей названы все три дочери. Та ли это Текля была крёстной в 1877 году, неясно."
+  },
+  "jan-ewa-mikulicz": {
+   "level": "document",
+   "steps": [
+    "m74",
+    "i25m"
+   ],
+   "conclusion_en": "Their names as Piotr's parents are proven by his 1874 marriage. The 1825 wedding is known only from an index.",
+   "conclusion_ru": "То, что родителей Петра звали так, доказывает запись 1874 года. Венчание 1825 года известно только по указателю."
+  },
+  "dominik-krystyna-chalkowski": {
+   "level": "document",
+   "steps": [
+    "m74",
+    "d78",
+    "d92"
+   ],
+   "conclusion_en": "Proven by three original records that agree with each other. Dominik's own parents are not known; earlier suggestions have no proof.",
+   "conclusion_ru": "Доказано тремя подлинными записями, которые сходятся между собой. Родители самого Доминика неизвестны: у прежних предположений нет доказательств."
+  },
+  "rukojnie-szumsk-1798-roots": {
+   "level": "lead",
+   "steps": [
+    "b60"
+   ],
+   "conclusion_en": "This card shows people with the same surnames in the same villages. It does not prove they are our ancestors.",
+   "conclusion_ru": "Здесь собраны люди с теми же фамилиями из тех же деревень. Это не доказывает, что они наши предки."
+  },
+  "ostrowiec-1701-roots": {
+   "level": "lead",
+   "steps": [],
+   "conclusion_en": "This card shows people with the same surnames in the same parish. It does not prove they are our ancestors.",
+   "conclusion_ru": "Здесь собраны люди с теми же фамилиями из того же прихода. Это не доказывает, что они наши предки."
+  },
+  "savva-kuznetsov": {
+   "level": "family",
+   "steps": [
+    "mtree",
+    "gsav"
+   ],
+   "conclusion_en": "George's maternal grandparents, known to the family.",
+   "conclusion_ru": "Дедушка и бабушка Георгия по матери, их знает семья."
+  },
+  "anna-konstantinova": {
+   "level": "family",
+   "steps": [
+    "mtree",
+    "gsav"
+   ],
+   "conclusion_en": "George's maternal grandparents, known to the family.",
+   "conclusion_ru": "Дедушка и бабушка Георгия по матери, их знает семья."
+  },
+  "zakhar-kuznetsov": {
+   "level": "probable",
+   "steps": [
+    "mtree",
+    "gzak"
+   ],
+   "conclusion_en": "Probably Savva's parents: both first names match, and the family visited this grave. Savva's 1926 birth entry would settle it.",
+   "conclusion_ru": "Вероятно, родители Саввы: совпадают оба имени, и семья ездила к этой могиле. Точку поставит запись о рождении Саввы 1926 года."
+  },
+  "tatyana-kuznetsova": {
+   "level": "probable",
+   "steps": [
+    "mtree",
+    "gzak"
+   ],
+   "conclusion_en": "Probably Savva's parents: both first names match, and the family visited this grave. Savva's 1926 birth entry would settle it.",
+   "conclusion_ru": "Вероятно, родители Саввы: совпадают оба имени, и семья ездила к этой могиле. Точку поставит запись о рождении Саввы 1926 года."
+  },
+  "ivan-zakharovich-kuznetsov": {
+   "level": "lead",
+   "steps": [
+    "gsav",
+    "giz"
+   ],
+   "conclusion_en": "Possibly Savva's brother. The family still needs to confirm it.",
+   "conclusion_ru": "Возможно, брат Саввы. Семья это ещё должна подтвердить."
+  },
+  "prov-mikhailovich-kuznetsov": {
+   "level": "lead",
+   "steps": [
+    "gzak",
+    "gprov"
+   ],
+   "conclusion_en": "Possibly Zakhary's brother. No record says so directly.",
+   "conclusion_ru": "Возможно, брат Захария. Прямо это нигде не записано."
+  },
+  "mikhail-kuznetsov": {
+   "level": "probable",
+   "steps": [
+    "gzak"
+   ],
+   "conclusion_en": "Zakhary's patronymic, Mikhailovich, tells us his father was Mikhail. Nothing else about him is known.",
+   "conclusion_ru": "Отчество Захария, Михайлович, говорит, что его отца звали Михаил. Больше о нём ничего не известно."
+  },
+  "t-konstantinov": {
+   "level": "probable",
+   "steps": [
+    "mtree",
+    "nec"
+   ],
+   "conclusion_en": "Probably Anna's parents. Her 1929 birth entry would settle it.",
+   "conclusion_ru": "Вероятно, родители Анны. Точку поставит запись о её рождении 1929 года."
+  },
+  "domna-babakhina": {
+   "level": "probable",
+   "steps": [
+    "mtree",
+    "nec"
+   ],
+   "conclusion_en": "Probably Anna's parents. Her 1929 birth entry would settle it.",
+   "conclusion_ru": "Вероятно, родители Анны. Точку поставит запись о её рождении 1929 года."
+  },
+  "foma-konstantinov": {
+   "level": "probable",
+   "steps": [
+    "nec"
+   ],
+   "conclusion_en": "Timofej's patronymic, Fomich, tells us his father was Foma. A Foma Konstantinov who died in 1937 is listed in the same plot and is probably him.",
+   "conclusion_ru": "Отчество Тимофея, Фомич, говорит, что его отца звали Фома. На том же участке записан Фома Константинов, умерший в 1937 году: вероятно, это он."
+  },
+  "grigory-babakhin": {
+   "level": "lead",
+   "steps": [
+    "nec"
+   ],
+   "conclusion_en": "Domna's patronymic, Grigorjevna, tells us her father was Grigory. That he is the Grigory Babakhin who farmed in Nečėnai is likely but not proven.",
+   "conclusion_ru": "Отчество Домны, Григорьевна, говорит, что её отца звали Григорий. Что это Григорий Бабахин, хозяин из Неченая, – похоже на правду, но не доказано."
+  },
+  "jacob-george-bukantas": {
+   "level": "document",
+   "steps": [
+    "j15",
+    "c50"
+   ],
+   "conclusion_en": "Proven: his 1915 birth return names both parents.",
+   "conclusion_ru": "Доказано: в записи о рождении 1915 года названы оба родителя."
+  },
+  "valentina-malinowski": {
+   "level": "document",
+   "steps": [
+    "c50"
+   ],
+   "conclusion_en": "Census records show her as Jacob's wife. Her parents' names are not known yet.",
+   "conclusion_ru": "По переписям она жена Джейкоба. Имена её родителей пока неизвестны."
+  },
+  "malinowski-polish-parents": {
+   "level": "document",
+   "steps": [
+    "c50"
+   ],
+   "conclusion_en": "Only their birthplace, Poland, is recorded. Their names are not known.",
+   "conclusion_ru": "Записано только место рождения, Польша. Имена неизвестны."
+  },
+  "alexander-bukantis": {
+   "level": "document",
+   "steps": [
+    "j15",
+    "s08",
+    "d24"
+   ],
+   "conclusion_en": "Proven as Jacob's father and Julius's brother. The 1924 death is very probably his.",
+   "conclusion_ru": "Доказано, что он отец Джейкоба и брат Юлиуса. Смерть 1924 года, очень вероятно, его."
+  },
+  "mary-yankaskis": {
+   "level": "document",
+   "steps": [
+    "j15",
+    "c50"
+   ],
+   "conclusion_en": "Proven as Jacob's mother by his birth return.",
+   "conclusion_ru": "Запись о рождении Джейкоба доказывает, что она его мать."
+  },
+  "julius-bukantis": {
+   "level": "document",
+   "steps": [
+    "s08",
+    "m15"
+   ],
+   "conclusion_en": "Proven as Alexander's brother by the 1908 passenger list.",
+   "conclusion_ru": "Список пассажиров 1908 года доказывает, что он брат Александра."
+  },
+  "joseph-bukantis": {
+   "level": "lead",
+   "steps": [],
+   "conclusion_en": "Only the surname and the Boston neighborhood match. Kinship is not proven.",
+   "conclusion_ru": "Совпали только фамилия и район Бостона. Родство не доказано."
+  },
+  "jakubas-bukantis": {
+   "level": "probable",
+   "steps": [
+    "s08",
+    "m15",
+    "m80"
+   ],
+   "conclusion_en": "Their names as the brothers' parents are recorded in America. That the 1880 couple is the same one is very probable.",
+   "conclusion_ru": "Имена родителей братьев записаны в Америке. Что пара 1880 года – это они, очень вероятно."
+  },
+  "emilija-bartasiute": {
+   "level": "probable",
+   "steps": [
+    "s08",
+    "m15",
+    "m80"
+   ],
+   "conclusion_en": "Their names as the brothers' parents are recorded in America. That the 1880 couple is the same one is very probable.",
+   "conclusion_ru": "Имена родителей братьев записаны в Америке. Что пара 1880 года – это они, очень вероятно."
+  },
+  "kraziai-1658-samogitia": {
+   "level": "lead",
+   "steps": [],
+   "conclusion_en": "Only the surname matches. No link to the family has been found.",
+   "conclusion_ru": "Совпадает только фамилия. Связь с семьёй не найдена."
+  },
+  "vengrovskaya-viktya-smilgi": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Viktya was Cheslav's mother by adoption, so the surname came from her. A blood tie is unknown. The adoption paper should be in the archive in Lida.",
+   "conclusion_ru": "Виктя – приёмная мать Чеслава, фамилия пришла от неё. Была ли она роднёй по крови, неизвестно. Документ об усыновлении надо искать в архиве в Лиде.",
+   "names_en": "Viktoria Vengrovskaya, 1895–1977, buried at Sudervė, is another woman: a daughter of Karol Węgrowski of Vilnius.",
+   "names_ru": "Виктория Венгровская, 1895–1977, похороненная в Судерве, – другая женщина, дочь Кароля Венгровского из Вильны."
+  },
+  "khutor-stasiukiszki": {
+   "level": "document",
+   "steps": [
+    "zen",
+    "fam"
+   ],
+   "conclusion_en": "The certificate shows that Zenon was born here in 1942.",
+   "conclusion_ru": "Свидетельство показывает, что Зенон родился здесь в 1942 году."
+  }
+ }
+}

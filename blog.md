@@ -6,6 +6,12 @@ permalink: /blog/
 
 # Blog
 
+## Interactive Archives
+
+- **[Interactive Family Tree & Archival Wildcards — Kondratovich, Vengrovski, Kuznetsov & Bukantas]({{ '/genealogy/' | relative_url }})** — Interactive pan-and-zoom archival genealogy explorer mapping confirmed family lines alongside disconnected 19th- and 20th-century archival wildcards, primary document scans, and source citations.
+
+## Posts
+
 {% if site.posts.size == 0 %}
 No posts yet.
 {% endif %}
