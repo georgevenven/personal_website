@@ -480,6 +480,20 @@ html, body.gen-body {
 }
 .ft-ped-band-num { display: block; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-muted); }
 
+/* Pedigree lines: one color per family, dots where a line meets a couple or a child */
+.ft-ped-family { fill: none; stroke: var(--fam); stroke-width: 2.6; stroke-linecap: round; }
+.ft-ped-family .is-couple { stroke-dasharray: 7 6; }
+.ft-ped-family circle { r: 4px; fill: var(--fam); stroke: none; }
+.ft-ped-family .is-union { r: 6px; fill: #fff; stroke: var(--fam); }
+.ft-ped-link { fill: none; stroke: rgba(27, 26, 24, 0.55); stroke-width: 1.8; stroke-dasharray: 1 6; stroke-linecap: round; }
+@media (max-width: 760px) {
+  .ft-ped-family { stroke-width: 4; }
+  .ft-ped-family .is-couple { stroke-dasharray: 9 8; }
+  .ft-ped-family circle { r: 6px; }
+  .ft-ped-family .is-union { r: 8px; }
+  .ft-ped-link { stroke-width: 2.4; stroke-dasharray: 1 7; }
+}
+
 .ft-ped-card {
   position: absolute;
   display: flex;

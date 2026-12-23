@@ -859,14 +859,20 @@
     els.pedBands.innerHTML = rowKeys.map(r => `<div class="ft-ped-band" style="top:${rowY(r) - 18}px;height:${CARD_H + GAP_Y}px"><div class="ft-ped-band-label"><span class="ft-ped-band-num">${state.lang === 'ru' ? 'Пок.' : 'Gen'} ${r}</span></div></div>`).join('');
 
     // One line per family, with its own height and tint: couple → trunk → that couple's children only
-    const TINTS = ['#4f7a5b', '#b0653f', '#4a6f94', '#8a6d1f', '#7d5a86', '#2f7f80'];
+    const TINTS = ['#1c6dd0', '#d9480f', '#17864a', '#b5179e', '#a86a00', '#5f3dc4'];
     const midX = id => pos.get(id).x + CARD_W / 2;
     const famList = Array.from(families.entries())
       .map(([key, f]) => ({ key, ...f, row: rowOf.get(f.children[0]), left: Math.min(...f.children.map(midX)) }))
       .sort((a, b) => a.row - b.row || a.left - b.left);
+    // Neighbors in a row, and families joined through a person, never share a color
+    famList.forEach((f, idx) => {
+      const taken = famList.slice(0, idx).filter((g, k) =>
+        (g.row === f.row && k >= idx - 2) || g.parents.some(q2 => f.children.includes(q2))).map(g => g.tint);
+      f.tint = [0, 1, 2, 3, 4, 5].map(k => TINTS[(idx + k) % TINTS.length]).find(c => !taken.includes(c)) || TINTS[idx % TINTS.length];
+    });
     let edgeSvg = '';
     const laneOf = new Map();
-    famList.forEach((f, idx) => {
+    famList.forEach(f => {
       const lane = laneOf.get(f.row) || 0;
       laneOf.set(f.row, lane + 1);
       const ps = f.parents.map(q2 => pos.get(q2)).sort((a, b) => a.x - b.x);
@@ -878,9 +884,10 @@
       const trunkY = ps.length > 1 ? first.y + CARD_H / 2 : first.y;
       let d = `M ${trunkX} ${trunkY} V ${busY} M ${Math.min(trunkX, ...kids)} ${busY} H ${Math.max(trunkX, ...kids)}`;
       for (const k of kids) d += ` M ${k} ${busY} V ${top}`;
-      const color = TINTS[idx % TINTS.length];
-      edgeSvg += `<g data-family="${esc(f.key)}" fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round"><path d="${d}"/>`;
-      if (ps.length > 1) edgeSvg += `<path d="M ${first.x + CARD_W} ${trunkY} H ${last.x}" stroke-dasharray="4 4"/>`;
+      const color = f.tint;
+      edgeSvg += `<g data-family="${esc(f.key)}" class="ft-ped-family" style="--fam:${color}"><path d="${d}"/>`;
+      if (ps.length > 1) edgeSvg += `<path d="M ${first.x + CARD_W} ${trunkY} H ${last.x}" class="is-couple"/><circle class="is-union" cx="${trunkX}" cy="${trunkY}"/>`;
+      for (const k of kids) edgeSvg += `<circle cx="${k}" cy="${top}"/>`;
       edgeSvg += '</g>';
     });
     // Unproven neighbors and background records: thin gray dots, never joined to a family line.
@@ -899,7 +906,7 @@
         const sx = a.x + CARD_W * (refs.indexOf(e.target) + 1) / (refs.length + 1);
         d = `M ${sx} ${a.y} V ${a.y - 24 - k * 12} H ${b.x + CARD_W / 2} V ${b.y + CARD_H}`;
       }
-      edgeSvg += `<path data-link="${esc(e.source)}" d="${d}" fill="none" stroke="rgba(27,26,24,0.38)" stroke-width="1.3" stroke-dasharray="1.5 4" stroke-linecap="round"/>`;
+      edgeSvg += `<path data-link="${esc(e.source)}" class="ft-ped-link" d="${d}"/>`;
     }
     els.pedEdges.innerHTML = edgeSvg;
 
