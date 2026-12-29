@@ -1261,8 +1261,8 @@
       "summary_ru": "Вильнюсское старообрядческое кладбище (сектор 14, место 14): памятник Ивана Захаровича Кузнецова (1920–1980, «ОТ СЫНА») и семейный памятник супруги Юльяны (1926–1994), дочери Надежды и внука Руслана.",
       "source_en": "Vilnius, Lithuania (bur. Vilnius Old Believer Cemetery, Sec. 14 Plot 14)",
       "source_ru": "Вильнюс, Литва (Вильнюсское старообрядческое кладбище, сектор 14, уч. 14)",
-      "parsed_en": "Ivan Zakharovich Kuznetsov is buried in the same Vilnius cemetery as Savva and Anna, in section 14, plot 14. The surname, the patronymic Zakharovich and the birth year fit an older brother of Savva. No record says so, and the family has not confirmed it.\n\nBuried beside him are Juljana Kuznetsova (1926–1994), probably his wife; Nadežda Ivanovna Sereikienė (1950–1974), probably his daughter; and Ruslanas Sereika (1970–2005). The stone is dedicated \"From his son\".",
-      "parsed_ru": "Иван Захарович Кузнецов похоронен на том же вильнюсском кладбище, что Савва и Анна: сектор 14, участок 14. Фамилия, отчество Захарович и год рождения подходят старшему брату Саввы. Но ни в одном документе этого нет, и семья это пока не подтвердила.\n\nРядом похоронены Юлиана Кузнецова (1926–1994), вероятно, жена; Надежда Ивановна Серейкене (1950–1974), вероятно, дочь; и Руслан Серейка (1970–2005). На камне надпись «От сына».",
+      "parsed_en": "Ivan Zakharovich Kuznetsov is buried in the same Vilnius cemetery as Savva and Anna, in section 14, plot 14. Diana remembers that her father had a brother Ivan. The surname, the patronymic and the birth year fit, so this is probably his grave, but the family has not confirmed the grave itself.\n\nBuried beside him are Juljana Kuznetsova (1926–1994), probably his wife; Nadežda Ivanovna Sereikienė (1950–1974), probably his daughter; and Ruslanas Sereika (1970–2005). The stone is dedicated \"From his son\".",
+      "parsed_ru": "Иван Захарович Кузнецов похоронен на том же вильнюсском кладбище, что Савва и Анна: сектор 14, участок 14. Диана помнит, что у отца был брат Иван. Фамилия, отчество и год рождения подходят, поэтому это, вероятно, его могила, но саму могилу семья пока не подтвердила.\n\nРядом похоронены Юлиана Кузнецова (1926–1994), вероятно, жена; Надежда Ивановна Серейкене (1950–1974), вероятно, дочь; и Руслан Серейка (1970–2005). На камне надпись «От сына».",
       "callouts": [],
       "linkedNodeIds": [
         "ivan-zakharovich-kuznetsov"
@@ -1867,7 +1867,9 @@
         "konstantin-senyut",
         "stanislava-senyut",
         "mechislav-senyut",
-        "maria-stekh"
+        "maria-stekh",
+        "vaclav-senyut",
+        "frantsisk-stekh"
       ]
     },
     {
@@ -2035,7 +2037,12 @@
         "rogozin-necenu-jefrem-kesar",
         "rogozin-aukstakalniai-mentor",
         "shared-vilna-kovno-map",
-        "oldbelievers-ww2-postwar-crossfire"
+        "oldbelievers-ww2-postwar-crossfire",
+        "ekaterina-babakhina",
+        "domna-siblings",
+        "evdokia-iosif-nikitin",
+        "anna-siblings",
+        "ananij-konstantinov"
       ]
     },
     {
@@ -2055,7 +2062,9 @@
         "mikhail-kuznetsov",
         "aukstakalniai-zacharij-tatjana",
         "aukstakalniai-cantors-deguciai",
-        "rogozin-aukstakalniai-mentor"
+        "rogozin-aukstakalniai-mentor",
+        "savva-siblings",
+        "evdokia-iosif-nikitin"
       ]
     },
     {
@@ -2257,12 +2266,12 @@
       "paragraphs_en": [
         "For decades, one puzzle stood at the heart of the paternal line: if great-grandfather was Ivan Iosifovich Kondratovich (b. 1901, Mindyany), why does the family carry the surname Vengrovski?",
         "The answer was an adoption. A December 26, 2022 post on the village page of Smilgi said: 'My father was adopted by Vengrovskaya Viktya in the village of Smilgi.' In December 2026 George's father told the whole story. Cheslav was born a Kondratovich in Mindyany in 1938, the eldest child of Ivan and Stanislava. Viktya was an elderly widow who needed care. By adopting Cheslav on paper she kept him out of the army, and he could stay and help his own parents.",
-        "Cheslav (1938–1992) and Alina (1942–2010), born Senyut in Smilgi, are buried together in Šumskas. Their son has confirmed the grave. Ivan (1901–1983) and Stanislava (1919–1977) lie in Gudogaj. The next questions are two maiden names: Stanislava Kondratovich's and Stanislava Senyut's."
+        "Cheslav (1938–1992) and Alina (1942–2010), born Senyut in Smilgi, are buried together in Šumskas. Their son has confirmed the grave. Ivan (1901–1983) and Stanislava (1919–1977) lie in the township of Gudogaj. The next questions are two maiden names: Stanislava Kondratovich's and Stanislava Senyut's."
       ],
       "paragraphs_ru": [
         "Долгое время в центре отцовской линии стояла главная загадка: если прадеда звали Иван Иосифович Кондратович (род. 1901, Миндяны), откуда в семье фамилия Венгровский?",
         "Ответ – усыновление. В записи от 26 декабря 2022 года на странице деревни Смилги говорилось: «Мой отец был усыновлён Виктей Венгровской в деревне Смилги». В декабре 2026 года отец Георгия рассказал всю историю. Чеслав родился Кондратовичем в Миндянах в 1938 году и был старшим ребёнком Ивана и Станиславы. Виктя была пожилой вдовой, ей нужен был уход. Она усыновила Чеслава по документам, поэтому его не взяли в армию, и он мог помогать своим родителям.",
-        "Чеслав (1938–1992) и Алина (1942–2010), урождённая Сенють из Смилг, похоронены вместе в Шумскасе. Их сын подтвердил, что это их могила. Иван (1901–1983) и Станислава (1919–1977) лежат в Гудогае. Следующая задача – узнать две девичьи фамилии: Станиславы Кондратович и Станиславы Сенють."
+        "Чеслав (1938–1992) и Алина (1942–2010), урождённая Сенють из деревни Смилги, похоронены вместе в Шумскасе. Их сын подтвердил, что это их могила. Иван (1901–1983) и Станислава (1919–1977) лежат в местечке Гудогай. Следующая задача – узнать две девичьи фамилии: Станиславы Кондратович и Станиславы Сенють."
       ],
       "svgMap": "corridor"
     },
@@ -2275,13 +2284,13 @@
       "title_ru": "Старообрядцы Аукштакальняя и Неченая",
       "paragraphs_en": [
         "A hundred kilometers north of Mindyany lies the lake country of Eastern Lithuania, long home to Old Believer communities. The family pointed us to two small village cemeteries about seventeen kilometers apart. The names on the graves fit both pairs of great-grandparents on George's mother's side, though the birth entries that would show it have not been read yet.",
-        "In Aukštakalniai, which a 1909 survey describes as seven households on 160 desyatinas, Zakhary Mikhailovich Kuznetsov (1869–1963) and Tatyana Mikhailovna (1876–1977) lie under a stone with porcelain portraits. They are probably Savva's parents. Prov Kuznetsov (1871–1945), a church reader buried five meters away, may have been Zakhary's brother. Inside the same fence are portraits of an unidentified couple from about 1910.",
-        "In Nečėnai lie Timofej Fomich Konstantinov (1898–1980) and Domna Grigorjevna (1907–1990), probably Anna's parents. Foma Konstantinov (d. 1937), probably Timofej's father, is listed in the same plot. A Grigory Babakhin held 47 hectares in the village in 1940 and may have been Domna's father."
+        "In Aukštakalniai, which a 1909 survey describes as seven households on 160 desyatinas, Zakhary Mikhailovich Kuznetsov (1869–1963) and Tatyana Mikhailovna (1876–1977) lie under a stone with porcelain portraits. According to the family, they are Savva's parents. Prov Kuznetsov (1871–1945), a church reader buried five meters away, may have been Zakhary's brother. Inside the same fence are portraits of an unidentified couple from about 1910.",
+        "In Nečėnai lie Timofej Fomich Konstantinov (1898–1980) and Domna Grigorjevna (1907–1990), Anna's parents. Foma Konstantinov (d. 1937), probably Timofej's father, is listed in the same plot. Domna's father was Grigory Babakhin. A man of that name held 47 hectares in the village in 1940; whether it was him is not proven."
       ],
       "paragraphs_ru": [
         "В ста километрах севернее Миндян лежит озёрный край Восточной Литвы, где издавна жили старообрядцы. Семья указала нам два небольших сельских кладбища примерно в семнадцати километрах друг от друга. Имена на могилах подходят обеим парам прадедов по матери Георгия, но записи о рождении, которые это докажут, ещё не прочитаны.",
-        "В Аукштакальняе, который описание 1909 года называет селением из семи дворов на 160 десятинах, под камнем с фарфоровыми портретами лежат Захарий Михайлович Кузнецов (1869–1963) и Татьяна Михайловна (1876–1977). Вероятно, это родители Саввы. Причетник Пров Кузнецов (1871–1945), похороненный в пяти метрах, возможно, брат Захария. В той же ограде – портреты неизвестной пары примерно 1910 года.",
-        "В Неченае лежат Тимофей Фомич Константинов (1898–1980) и Домна Григорьевна (1907–1990), вероятно, родители Анны. На том же участке записан Фома Константинов (ум. 1937), вероятно, отец Тимофея. Григорий Бабахин, у которого в 1940 году было в деревне 47 гектаров, возможно, отец Домны."
+        "В Аукштакальняе, который описание 1909 года называет селением из семи дворов на 160 десятинах, под камнем с фарфоровыми портретами лежат Захарий Михайлович Кузнецов (1869–1963) и Татьяна Михайловна (1876–1977). По рассказу семьи, это родители Саввы. Причетник Пров Кузнецов (1871–1945), похороненный в пяти метрах, возможно, брат Захария. В той же ограде – портреты неизвестной пары примерно 1910 года.",
+        "В Неченае лежат Тимофей Фомич Константинов (1898–1980) и Домна Григорьевна (1907–1990), родители Анны. На том же участке записан Фома Константинов (ум. 1937), вероятно, отец Тимофея. Отца Домны звали Григорий Бабахин. В 1940 году у человека с таким именем было в деревне 47 гектаров; он ли это, не доказано."
       ],
       "svgMap": "oldbelievers",
       "figure": {

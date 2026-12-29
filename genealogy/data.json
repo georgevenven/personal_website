@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Vengrovski, Kondratovich, Kuznetsov & Bukantas — Interactive Family Tree & Archival Wildcards",
-    "updated": "2026-12-22",
+    "updated": "2026-12-28",
     "summary": "An archival genealogy atlas tracing four interconnected borderland histories across Belarus, Lithuania, Poland, the UK, and the United States: the Kondratovich and Mikulewicz peasant lineages of Mindyany, Rukojnie, and Lavoriškės (documented to 1701), the Vengrovski cluster of Ostrovets, Drewieniki, and Smilgi (documented to 1700), the maternal Kuznetsov–Konstantinov–Babakhin–Ragozin Pomorian Old Believer roots in Eastern Lithuania, and the Bukantas–Bartašiūtė–Jankauskaitė–Malinowski trail from Šiauliai aboard SS Moskwa (1907) to Boston, Buffalo, and Brooklyn."
   },
   "branches": [
@@ -230,7 +230,8 @@
           "label": "GraveAtlas: plot 872, Šumskas",
           "url": "https://app.graveatlas.lt/lt/vrsa/map?lat=54.60368963594353&lng=25.72092388830894&zoom=22&graveId=5755"
         }
-      ]
+      ],
+      "relation": "Grandfather"
     },
     {
       "id": "alina-konstantinovna-vengrovskaya",
@@ -281,7 +282,8 @@
           "label": "GraveAtlas: plot 872, Šumskas",
           "url": "https://app.graveatlas.lt/lt/vrsa/map?lat=54.60368963594353&lng=25.72092388830894&zoom=22&graveId=5755"
         }
-      ]
+      ],
+      "relation": "Grandmother"
     },
     {
       "id": "savva-kuznetsov",
@@ -291,14 +293,14 @@
       "generation": 2,
       "name": "Savva Zakharovich Kuznetsov",
       "altNames": "Савва Захарович Кузнецов",
-      "dates": "Mar 1926 – Feb 27, 2007",
+      "dates": "Mar 26, 1926 – Feb 27, 2007",
       "place": "Vilnius (bur. Vilnius Old Believer Cemetery, Sec. 13 Plot 126H) · Roots: Aukštakalniai / Utena–Ignalina",
       "tagline": "Maternal grandfather · buried in Vilnius, Old Believer cemetery",
-      "summary": "George's maternal grandfather, the father of Diana. He is buried with his wife Anna in the Vilnius Old Believer Cemetery, section 13, plot 126H. The register gives his death as February 27, 2007, at age 80.\n\nThe family names his parents as Zakhar and Tatyana. They are probably Zakhary and Tatyana Kuznetsov, buried in Aukštakalniai. Ivan Zakharovich Kuznetsov (1920–1980), buried in the same Vilnius cemetery, may be his brother. Savva's birth entry of March 1926 would settle the question.",
+      "summary": "George's maternal grandfather, the father of Diana. He is buried with his wife Anna in the Vilnius Old Believer Cemetery, section 13, plot 126H.\n\nHis parents were Zakhary and Tatyana Kuznetsov of Aukštakalniai, according to the family. Diana remembers seven brothers and sisters, among them Ivan, Filipp and Filat. Filipp and Filat are recorded in the same plot as Zakhary and Tatyana.\n\nThe family keeps his birthday on March 26. The cemetery register gives only the month, and his birth entry has not been seen.",
       "facts": [
         {
           "label": "Dates",
-          "value": "March 1926 – February 27, 2007 (age 80)"
+          "value": "March 26, 1926 (day from the family) – February 27, 2007 (age 80)"
         },
         {
           "label": "Buried",
@@ -306,11 +308,11 @@
         },
         {
           "label": "Parents",
-          "value": "Zakhar & Tatyana Kuznetsov (from the family)"
+          "value": "Zakhary & Tatyana Kuznetsov of Aukštakalniai (from the family)"
         },
         {
           "label": "Where to look next",
-          "value": "LVIA f. 1832, inv. 2, files 8–9 (Aukštakalniai) and 266 (Nečėnai)"
+          "value": "LVIA f. 1832, inv. 2, files 8–9 (Aukštakalniai). Not online; the archive has to be asked"
         }
       ],
       "images": [
@@ -324,20 +326,21 @@
           "label": "Degučiai Savva Kuznecov (cemety.lt)",
           "url": "https://cemety.lt/public/deceaseds/975325?type=deceased"
         }
-      ]
+      ],
+      "relation": "Grandfather"
     },
     {
       "id": "ivan-zakharovich-kuznetsov",
       "component": "core-vengrovski",
       "branch": "maternal",
-      "tier": "candidate",
+      "tier": "probable",
       "generation": 2,
       "name": "Ivan Zakharovich Kuznetsov",
       "altNames": "Иван Захарович Кузнецов · Ivan Zacharovič Kuznecov",
       "dates": "1920 – bur. Apr 9, 1980",
       "place": "Vilnius, Lithuania (bur. Vilnius Old Believer Cemetery, Sec. 14 Plot 14)",
-      "tagline": "Possible brother of Savva: same patronymic, same cemetery",
-      "summary": "Ivan Zakharovich Kuznetsov is buried in the same Vilnius cemetery as Savva and Anna, in section 14, plot 14. The surname, the patronymic Zakharovich and the birth year fit an older brother of Savva. No record says so, and the family has not confirmed it.\n\nBuried beside him are Juljana Kuznetsova (1926–1994), probably his wife; Nadežda Ivanovna Sereikienė (1950–1974), probably his daughter; and Ruslanas Sereika (1970–2005). The stone is dedicated \"From his son\".",
+      "tagline": "Savva had a brother Ivan; this is probably his grave",
+      "summary": "Ivan Zakharovich Kuznetsov is buried in the same Vilnius cemetery as Savva and Anna, in section 14, plot 14. Diana remembers that her father had a brother Ivan. The surname, the patronymic and the birth year fit, so this is probably his grave, but the family has not confirmed the grave itself.\n\nBuried beside him are Juljana Kuznetsova (1926–1994), probably his wife; Nadežda Ivanovna Sereikienė (1950–1974), probably his daughter; and Ruslanas Sereika (1970–2005). The stone is dedicated \"From his son\".",
       "facts": [
         {
           "label": "Dates",
@@ -345,7 +348,7 @@
         },
         {
           "label": "Kinship",
-          "value": "Possible older brother of Savva; not confirmed"
+          "value": "Savva had a brother Ivan (Diana's memory); that this is his grave is probable"
         },
         {
           "label": "Buried",
@@ -359,7 +362,38 @@
         }
       ],
       "links": [],
-      "relation": "Possible maternal great-uncle"
+      "relation": "Probable maternal great-uncle"
+    },
+    {
+      "id": "savva-siblings",
+      "component": "core-vengrovski",
+      "branch": "maternal",
+      "tier": "confirmed",
+      "generation": 2,
+      "name": "Filipp & Filat Kuznetsov",
+      "altNames": "Филипп и Филат Кузнецовы",
+      "dates": "Filipp 1908 – 1977 · Filat 1928 – 1982",
+      "place": "Aukštakalniai, Lithuania",
+      "tagline": "Savva's brothers",
+      "relation": "Maternal grandfather's brothers",
+      "summary": "Diana named seven brothers and sisters of her father. Two of them, Filipp and Filat, are recorded in the same plot as Zakhary and Tatyana. A third, Ivan, is probably buried in Vilnius.\n\nThe other four are not named here, because we have no record of when they died.",
+      "facts": [
+        {
+          "label": "Recorded with their parents",
+          "value": "Filipp, 1908–1977; Filat, 1928–1982"
+        }
+      ],
+      "images": [],
+      "links": [
+        {
+          "label": "Filipp in the register",
+          "url": "https://cemety.lt/public/deceaseds/2655141?type=deceased"
+        },
+        {
+          "label": "Filat in the register",
+          "url": "https://cemety.lt/public/deceaseds/2655132?type=deceased"
+        }
+      ]
     },
     {
       "id": "anna-konstantinova",
@@ -368,15 +402,15 @@
       "tier": "confirmed",
       "generation": 2,
       "name": "Anna Kuznetsova (née Konstantinova)",
-      "altNames": "Анна Тимофеевна(?) Кузнецова (Константинова)",
+      "altNames": "Анна Тимофеевна Кузнецова (Константинова)",
       "dates": "Feb 25, 1929 – Dec 14, 2017",
-      "place": "Vilnius (bur. Vilnius Old Believer Cemetery, Sec. 13 Plot 126H) · Candidate birthplace: Nečėnai, Utena Dist.",
+      "place": "Nečėnai area, Utena Dist. → Vilnius, Lithuania",
       "tagline": "Maternal grandmother · buried in Vilnius, Old Believer cemetery",
-      "summary": "George's maternal grandmother. She is buried with her husband Savva in the Vilnius Old Believer Cemetery, section 13, plot 126H. The register gives both of her dates.\n\nThe family names her parents as T. Konstantinov and Domna Babakhina. They are probably Timofej and Domna Konstantinov of Nečėnai, who were 30 and 22 when she was born. Her 1929 birth entry would settle it.",
+      "summary": "George's maternal grandmother, one of eleven children of Timofej and Domna Konstantinov. She is buried with her husband Savva in the Vilnius Old Believer Cemetery, section 13, plot 126H.\n\nHer birthday is uncertain. The register gives February 25, 1929; the family remembers February 16. Her birth entry in the Nečėnai book would decide it.",
       "facts": [
         {
           "label": "Dates",
-          "value": "February 25, 1929 – December 14, 2017 (age 88)"
+          "value": "February 25, 1929 in the register, February 16 in family memory – December 14, 2017"
         },
         {
           "label": "Buried",
@@ -384,11 +418,11 @@
         },
         {
           "label": "Parents",
-          "value": "T. Konstantinov & Domna Babakhina (from the family)"
+          "value": "Timofej Konstantinov & Domna Babakhina (from the family)"
         },
         {
           "label": "Where to look next",
-          "value": "LVIA f. 1832, inv. 2, file 267 (Nečėnai births, 1928–1930)"
+          "value": "LVIA f. 1832, inv. 2, files 265 and 267 (Nečėnai). Not online; the archive has to be asked"
         }
       ],
       "images": [
@@ -402,7 +436,47 @@
           "label": "Domna Konstantinova Plot NCNSK-1-000-042 (cemety.lt)",
           "url": "https://cemety.lt/public/deceaseds/1347103?type=deceased"
         }
-      ]
+      ],
+      "relation": "Grandmother"
+    },
+    {
+      "id": "anna-siblings",
+      "component": "core-vengrovski",
+      "branch": "maternal",
+      "tier": "confirmed",
+      "generation": 2,
+      "name": "Efrosinya, Neopij, Feodora & Yakov Konstantinov",
+      "altNames": "Ефросинья, Неопий, Федора и Яков Константиновы",
+      "dates": "1927 – 2016",
+      "place": "Nečėnai & Jovainiškės, Utena Dist., Lithuania",
+      "tagline": "Anna's brothers and sisters buried in Nečėnai",
+      "relation": "Maternal grandmother's brothers and sisters",
+      "summary": "Timofej and Domna had eleven children. Besides Anna, these four are buried in the family plot in Nečėnai: Efrosinya Mikhailova, the eldest according to the family, Neopij, Feodora and Yakov.\n\nThe other six are not named here, because some of them may be living.",
+      "facts": [
+        {
+          "label": "Efrosinya Mikhailova",
+          "value": "1927–1955"
+        },
+        {
+          "label": "Neopij",
+          "value": "1934–1988"
+        },
+        {
+          "label": "Feodora (Dora)",
+          "value": "February 26, 1940 – July 30, 2006"
+        },
+        {
+          "label": "Yakov",
+          "value": "October 15, 1945 – January 13, 2016"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/genealogy/evidence/necenai_efrosinya.jpg",
+          "caption": "Headstone of Efrosinya Timofeevna Mikhailova, 1927–1955, Nečėnai. Family photo."
+        }
+      ],
+      "links": []
     },
     {
       "id": "ivan-iosifovich-kondratovich",
@@ -415,7 +489,7 @@
       "dates": "Jan 24, 1901 (OS) – Dec 25, 1983",
       "place": "Mindyany, Ostrovets Dist., Grodno Oblast, Belarus",
       "tagline": "Great-grandfather · the 1965 birth certificate that started the search",
-      "summary": "Born January 24, 1901 (Old Style; February 6 New Style) in the Roman Catholic peasant village of Mindyany, Oshmyany uyezd, Vilna Governorate, and baptized February 10, 1901 at Soly Roman Catholic Church (Entry #47) as son of Iosif (Józef) and Frantishka (Franciszka) Kondratovich.\n\nOn March 27, 1965—at age 64, just weeks after the landmark Soviet kolkhoz pension law took effect—Smorgon ZAGS issued him duplicate birth certificate V-ПЯ № 217750. A purple Ostrovets ROVD stamp confirms he received Soviet passport ██ [number hidden] on March 4, 1980.\n\nHe died on December 25, 1983 and is buried in Gudogaj with his wife, Stanislava Kazimirovna. The stone reads Jan Kondratowicz and gives the same birth date as the certificate. Their eldest son, Cheslav, was born in Mindyany; the family says the other children were born on the Stasyukishki farmstead, so they moved between July 1938 and November 1942. In the village everyone called him Mikhas; nobody remembers why.",
+      "summary": "Born January 24, 1901 (Old Style; February 6 New Style) in the Roman Catholic peasant village of Mindyany, Oshmyany uyezd, Vilna Governorate, and baptized February 10, 1901 at Soly Roman Catholic Church (Entry #47) as son of Iosif (Józef) and Frantishka (Franciszka) Kondratovich.\n\nOn March 27, 1965—at age 64, just weeks after the landmark Soviet kolkhoz pension law took effect—Smorgon ZAGS issued him duplicate birth certificate V-ПЯ № 217750. A purple Ostrovets ROVD stamp confirms he received Soviet passport ██ [number hidden] on March 4, 1980.\n\nHe died on December 25, 1983 and is buried in the township of Gudogaj with his wife, Stanislava Kazimirovna. The stone reads Jan Kondratowicz and gives the same birth date as the certificate. Their eldest son, Cheslav, was born in Mindyany; the family says the other children were born on the Stasyukishki farmstead, so they moved between July 1938 and November 1942. In the village everyone called him Mikhas; nobody remembers why.",
       "facts": [
         {
           "label": "Born",
@@ -431,7 +505,7 @@
         },
         {
           "label": "Died",
-          "value": "Dec 25, 1983; buried in Gudogaj (headstone)"
+          "value": "Dec 25, 1983; buried in the township of Gudogaj (headstone)"
         },
         {
           "label": "Wife & children",
@@ -440,6 +514,10 @@
         {
           "label": "WWII TsAMO Audit",
           "value": "No Red Army combat card or 1985 Jubilee Card (age 43 at July 1944 liberation)"
+        },
+        {
+          "label": "Cemetery",
+          "value": "Township of Gudogaj, where the church and cemetery are, not the settlement at the railway station (54.552, 25.900)"
         }
       ],
       "images": [
@@ -457,20 +535,21 @@
           "label": "NIAB Grodno Archive",
           "url": "https://niab-grodno.by"
         }
-      ]
+      ],
+      "relation": "Great-grandfather"
     },
     {
       "id": "zakhar-kuznetsov",
       "component": "core-vengrovski",
       "branch": "maternal",
-      "tier": "probable",
+      "tier": "confirmed",
       "generation": 3,
       "name": "Zakhary Mikhailovich Kuznetsov",
       "altNames": "Захарий Михайлович Кузнецов · Zacharij Kuznecov (AKSTKII)",
       "dates": "1869 – 1963 (age 94)",
       "place": "Aukštakalniai, Dūkštas Eldership, Ignalina Dist., Lithuania",
-      "tagline": "Probable great-grandfather on the mother's side",
-      "summary": "The family photographed this headstone in Aukštakalniai on July 7, 2024. It reads Zakhary Mikhailovich, 1869–1963, and Tatyana Mikhailovna, 1876–1977, \"From sons and daughters\", with porcelain portraits of both.\n\nThe names and the family's visit suggest that these are Savva's parents. It is not proven: by the stone, Tatyana was about 50 when Savva was born.\n\nInside the same fence stands an older stone with portraits, from about 1900–1915, of a young man in uniform and a woman in a lace dress. Nobody has identified them yet. Filip (1908–1977) and Filat Kuznetsov (1928–1982) are listed in the same plot.",
+      "tagline": "Great-grandfather on the mother's side; Aukštakalniai was the Kuznetsovs' village",
+      "summary": "Zakhary and Tatyana lived in Aukštakalniai and are buried there. The headstone, photographed by the family on July 7, 2024, reads Zakhary Mikhailovich, 1869–1963, and Tatyana Mikhailovna, 1876–1977, \"From sons and daughters\".\n\nDiana remembers eight children, among them Filipp, Ivan, Savva and Filat. The cemetery register lists Filipp (1908–1977) and Filat (1928–1982) in the same plot, which agrees with her. No birth record has been seen yet.\n\nInside the same fence stands an older stone with portraits, from about 1900–1915, of a young man in uniform and a woman in a lace dress. Nobody has identified them yet.",
       "facts": [
         {
           "label": "Inscription",
@@ -487,6 +566,10 @@
         {
           "label": "Possible brother",
           "value": "Prov Kuznetsov (1871–1945), buried nearby"
+        },
+        {
+          "label": "Lost church books",
+          "value": "The Aukštakalniai books for all years before 1923 were reported missing in 1934"
         }
       ],
       "images": [
@@ -509,20 +592,21 @@
           "url": "https://cemety.lt/public/deceaseds/2655170?type=deceased"
         }
       ],
-      "photo": "/assets/genealogy/portraits/zakhary_mikhailovich_kuznetsov.jpg"
+      "photo": "/assets/genealogy/portraits/zakhary_mikhailovich_kuznetsov.jpg",
+      "relation": "Great-grandfather"
     },
     {
       "id": "tatyana-kuznetsova",
       "component": "core-vengrovski",
       "branch": "maternal",
-      "tier": "probable",
+      "tier": "confirmed",
       "generation": 3,
       "name": "Tatyana Mikhailovna Kuznetsova",
       "altNames": "Татьяна Михайловна Кузнецова · Tatjana Kuznecova (AKSTKII)",
-      "dates": "1876 – 1977 (age 101)",
+      "dates": "1876 (?) – 1977",
       "place": "Aukštakalniai, Dūkštas Eldership, Ignalina Dist., Lithuania",
-      "tagline": "Probable great-grandmother on the mother's side; the stone says she lived to 101",
-      "summary": "Tatyana Mikhailovna is buried beside Zakhary in Aukštakalniai. The stone gives 1876–1977 and carries her portrait in a white headscarf.\n\nShe is probably Savva's mother, but by these dates she was about 50 when he was born. Her maiden name is unknown. Savva's birth entry of 1926 should answer both questions.",
+      "tagline": "Great-grandmother on the mother's side; the stone says she lived to 101",
+      "summary": "Tatyana Mikhailovna is buried beside Zakhary in Aukštakalniai. The stone gives 1876–1977 and carries her portrait in a white headscarf.\n\nThe family names her as Savva's mother. By the dates on the stone she was about 50 when Savva was born and 52 when Filat was born in 1928, so the year 1876 may be wrong. Her maiden name is unknown. The birth entries of Savva (1926) and Filat (1928) should answer both questions.",
       "facts": [
         {
           "label": "Headstone Inscription",
@@ -557,7 +641,8 @@
           "url": "https://cemety.lt/public/deceaseds/2655137?type=deceased"
         }
       ],
-      "photo": "/assets/genealogy/portraits/tatyana_mikhailovna_kuznetsova.jpg"
+      "photo": "/assets/genealogy/portraits/tatyana_mikhailovna_kuznetsova.jpg",
+      "relation": "Great-grandmother"
     },
     {
       "id": "prov-mikhailovich-kuznetsov",
@@ -612,14 +697,14 @@
       "id": "t-konstantinov",
       "component": "core-vengrovski",
       "branch": "maternal",
-      "tier": "probable",
+      "tier": "confirmed",
       "generation": 3,
       "name": "Timofej Fomich Konstantinov",
-      "altNames": "Тимофей Константинов · T. Konstantinov (Nečėnai NCNSK)",
+      "altNames": "Тимофей Фомич Константинов",
       "dates": "Dec 19, 1898 – Aug 30, 1980",
-      "place": "Nečėnai Old Believer Cemetery (NCNSK), Utena Dist., Lithuania",
-      "tagline": "Probable great-grandfather on the mother's side; buried in Nečėnai",
-      "summary": "The family tree names Anna's father only as T. Konstantinov, and the family pointed to the Old Believer cemetery in Nečėnai. The cemetery register lists Timofej Fomich Konstantinov there with his wife Domna Grigorjevna. The initial, the rare name Domna, the surname and the place all agree, so this is probably Anna's father. Her 1929 birth entry would settle it.\n\nIn 1935 a folklorist interviewed a Timofėjus Konstantinovas, who said he was born in Jovainiškės, about a kilometer from Nečėnai.",
+      "place": "Jovainiškės & Nečėnai, Utena Dist., Lithuania",
+      "tagline": "Great-grandfather on the mother's side; buried in Nečėnai",
+      "summary": "Timofej was born in Jovainiškės, which the family calls Ivanishki, about a kilometer from Nečėnai. In 1935 a folklorist wrote down his stories there. He and Domna had eleven children and are buried in Nečėnai. Their granddaughters confirmed both names and patronymics.\n\nThe family also remembers that Timofej went to Chelyabinsk for two years with some of the older children, so that the land would not be taken away. Domna stayed with the younger children, then came and told him that was enough and it was time to go home.",
       "facts": [
         {
           "label": "Dates",
@@ -630,53 +715,177 @@
           "value": "Nečėnai Old Believer Cemetery, plot 42"
         },
         {
-          "label": "Others in the cemetery",
-          "value": "Neopij (1934–1988), Feodora Timofejevna (1940–2006), Ijakov Timofejevič (1945–2016)"
+          "label": "Others in the plot",
+          "value": "Foma (d. 1937), Efrosinya Mikhailova (1927–1955), Neopij (1934–1988), Feodora (1940–2006), Yakov (1945–2016)"
         },
         {
           "label": "Where to look next",
-          "value": "LVIA f. 1832, inv. 2, file 267 (1928–1930)"
+          "value": "His marriage to Domna, 1923–1927: LVIA f. 1832, inv. 2, files 265 and 266"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/genealogy/portraits/domna_timofej_konstantinov.jpg",
+          "caption": "Domna and Timofej Konstantinov. Family photo, date unknown."
+        },
+        {
+          "src": "/assets/genealogy/evidence/necenai_timofej_domna.jpg",
+          "caption": "Headstone in Nečėnai. Family photo."
+        }
+      ],
       "links": [
         {
           "label": "Nečėnai Cemetery Search (cemety.lt)",
           "url": "https://cemety.lt"
         }
-      ]
+      ],
+      "relation": "Great-grandfather",
+      "photo": "/assets/genealogy/portraits/timofej_konstantinov.jpg"
+    },
+    {
+      "id": "ananij-konstantinov",
+      "component": "core-vengrovski",
+      "branch": "maternal",
+      "tier": "probable",
+      "generation": 3,
+      "name": "Ananij Konstantinov & his son Prokhor",
+      "altNames": "Анания Константинов и его сын Прохор",
+      "dates": "Ananij probably 1877 – 1973 · Prokhor b. about 1907",
+      "place": "Jovainiškės, Lithuania → Daugavpils, Latvia",
+      "tagline": "Timofej's brother or cousin: the family remembers it both ways",
+      "relation": "Great-grandfather's brother or cousin",
+      "summary": "Ananij lived in Jovainiškės, the same small village as Timofej. Some in the family say he was Timofej's brother, others his cousin. A local history also lists an Ananijus Konstantinovas there in 1944. The family sold half of the house and took the other half apart and moved it to Daugavpils. An Ananij Konstantinov, October 1, 1877 – December 7, 1973, is buried there and is probably him.\n\nHis son Prokhor applied to the Old Believer courses on December 1, 1930, aged 23. The family had already named Prokhor among Ananij's children, and the document bears it out.",
+      "facts": [
+        {
+          "label": "Prokhor's application",
+          "value": "December 1, 1930. Lithuanian Central State Archive, f. 391, inv. 4, file 712, sheets 86a–89"
+        },
+        {
+          "label": "After that",
+          "value": "He sat the entrance exam on March 31, 1931, but is not on the 1932 list of students"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/genealogy/evidence/prokhor_1930.jpg",
+          "caption": "Prokhor Konstantinov's application, December 1, 1930."
+        }
+      ],
+      "links": []
     },
     {
       "id": "domna-babakhina",
       "component": "core-vengrovski",
       "branch": "maternal",
-      "tier": "probable",
+      "tier": "confirmed",
       "generation": 3,
       "name": "Domna Grigorjevna Babakhina (Konstantinova)",
-      "altNames": "Домна Григорьевна Бабахина · Domna Grigorjevna Konstantinova (NCNSK)",
+      "altNames": "Домна Григорьевна Константинова, урождённая Бабахина",
       "dates": "Jan 16, 1907 – Jan 1, 1990",
-      "place": "Nečėnai Old Believer Cemetery (NCNSK), Utena Dist., Lithuania",
-      "tagline": "Probable great-grandmother on the mother's side; buried in Nečėnai",
-      "summary": "The family tree names Anna's mother as Domna Babakhina. The register of the Nečėnai cemetery lists Domna Grigorjevna Konstantinova beside Timofej. She is probably the same person; her maiden name does not appear in the register.\n\nHer patronymic shows that her father was called Grigory. Aleksej Grigorjevič Babachin, buried in the same small cemetery, may have been her brother.",
+      "place": "Nečėnai & Jovainiškės, Utena Dist., Lithuania",
+      "tagline": "Great-grandmother on the mother's side; buried in Nečėnai",
+      "summary": "Domna was the daughter of Grigory and Ekaterina Babakhin of Nečėnai, one of six children. During the First World War the family lived in Ufa and came back in 1917. Her mother died soon afterwards, and the eldest sister, Ksenia, brought up the younger ones.\n\nThis comes from a booklet made by the family of her sister Evdokia. Domna's own birth entry has not been found.",
       "facts": [
         {
           "label": "Dates",
           "value": "January 16, 1907 – January 1, 1990"
         },
         {
-          "label": "Father",
-          "value": "Grigory, from the patronymic"
-        },
-        {
           "label": "Buried",
           "value": "Nečėnai Old Believer Cemetery, plot 42"
+        },
+        {
+          "label": "Parents",
+          "value": "Grigory & Ekaterina Babakhin (Nikitin family booklet)"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/genealogy/portraits/domna_timofej_konstantinov.jpg",
+          "caption": "Domna and Timofej Konstantinov. Family photo, date unknown."
+        },
+        {
+          "src": "/assets/genealogy/evidence/necenai_timofej_domna.jpg",
+          "caption": "Headstone in Nečėnai. Family photo."
+        }
+      ],
       "links": [
         {
           "label": "Domna Konstantinova Plot NCNSK-1-000-042 (cemety.lt)",
           "url": "https://cemety.lt/public/deceaseds/1347103?type=deceased"
+        }
+      ],
+      "relation": "Great-grandmother",
+      "photo": "/assets/genealogy/portraits/domna_konstantinova.jpg"
+    },
+    {
+      "id": "domna-siblings",
+      "component": "core-vengrovski",
+      "branch": "maternal",
+      "tier": "confirmed",
+      "generation": 3,
+      "name": "Ksenia, Foma, Kilikia & Aleksey Babakhin",
+      "altNames": "Ксения, Фома, Киликия и Алексей Бабахины",
+      "dates": "Aleksey 1902 – 1947",
+      "place": "Nečėnai, Utena Dist., Lithuania",
+      "tagline": "Domna's brothers and sisters",
+      "relation": "Great-grandmother's brothers and sisters",
+      "summary": "Ksenia was the eldest and brought up the younger ones after their mother died. Of Kilikia only the name is known. Foma's wife was Marfa (1897–1982), called Fomikha.\n\nAleksey Grigorjevich, 1902–1947, is buried in Nečėnai. The patronymic, the village and the family's memory all fit Domna's brother. One thing does not: the booklet lists him after Domna, who was born in 1907. If that list goes by age, one of the dates is wrong.",
+      "facts": [
+        {
+          "label": "Known from",
+          "value": "Nikitin family booklet; headstones in Nečėnai"
+        }
+      ],
+      "images": [],
+      "links": []
+    },
+    {
+      "id": "evdokia-iosif-nikitin",
+      "component": "core-vengrovski",
+      "branch": "maternal",
+      "tier": "confirmed",
+      "generation": 3,
+      "name": "Evdokia (Babakhina) & Iosif Nikitin",
+      "altNames": "Евдокия (Бабахина) и Иосиф Никитины",
+      "dates": "Evdokia b. Mar 7, 1912 · Iosif Jul 27, 1905 – 1996",
+      "place": "Nečėnai & Aukštakalniai → Kaunas, Lithuania",
+      "tagline": "Domna's sister and her husband, an Old Believer mentor",
+      "relation": "Great-grandmother's sister and her husband",
+      "photo": "/assets/genealogy/portraits/evdokia_nikitina.jpg",
+      "summary": "Evdokia, called Dunya, was the youngest sister of Domna. When she was fourteen, Iosif Nikitin came from Aukštakalniai for the consecration of the church in Nečėnai and noticed her. They married six years later and had four sons.\n\nIosif was from the same village as the Kuznetsovs. In March 1931, at 25, he applied in his own hand to the Old Believer courses in Kaunas. He later served as mentor in Aukštakalniai and, from 1950, in Kaunas, and in 1966 he was elected chairman of the Supreme Old Believer Council of Lithuania.\n\nGuests recalled her cabbage soup in their letters. Her family remembered her good voice, and that she could recite Pushkin's long poems by heart.",
+      "facts": [
+        {
+          "label": "Married",
+          "value": "About 1932 (from the booklet); no record seen"
+        },
+        {
+          "label": "Iosif's application",
+          "value": "March 9, 1931. Lithuanian Central State Archive, f. 391, inv. 4, file 712, sheets 116–118"
+        },
+        {
+          "label": "Not known yet",
+          "value": "The year of Evdokia's death"
+        }
+      ],
+      "images": [
+        {
+          "src": "/assets/genealogy/portraits/evdokia_nikitina.jpg",
+          "caption": "Evdokia Nikitina when young. From the family booklet."
+        },
+        {
+          "src": "/assets/genealogy/portraits/iosif_evdokia_nikitin.jpg",
+          "caption": "Iosif and Evdokia Nikitin. From the family booklet."
+        },
+        {
+          "src": "/assets/genealogy/evidence/nikitin_1931.jpg",
+          "caption": "Iosif Nikitin's application to the Old Believer courses, March 9, 1931."
+        }
+      ],
+      "links": [
+        {
+          "label": "Old Believer newspaper no. 16, about Iosif Nikitin",
+          "url": "https://www.starover-pomorec.eu/en/files/newspaper/16.pdf"
         }
       ]
     },
@@ -699,7 +908,7 @@
         },
         {
           "label": "Where to look next",
-          "value": "LVIA f. 1832 (Aukštakalniai); Kovno Governorate revision lists, 1850 and 1858"
+          "value": "Lists of townsmen of Vidžiai, Salakas and Novoaleksandrovsk, 1850 and 1858. The Aukštakalniai church books from before 1923 were reported lost in 1934"
         }
       ],
       "images": [],
@@ -708,7 +917,8 @@
           "label": "LVIA — Lithuanian State Historical Archives",
           "url": "https://www.archyvai.lt/"
         }
-      ]
+      ],
+      "relation": "2nd great-grandfather"
     },
     {
       "id": "foma-konstantinov",
@@ -717,18 +927,27 @@
       "tier": "probable",
       "generation": 4,
       "name": "Foma Konstantinov",
-      "altNames": "Фома Константинов",
+      "altNames": "Фома Д. Константинов",
       "dates": "? – 1937",
       "place": "Jovainiškės & Nečėnai, Tauragnai Volost, Utena Dist., Lithuania",
-      "tagline": "Probably Timofej's father; listed in the same plot",
-      "summary": "Timofej's patronymic, Fomich, tells us that his father was called Foma. The cemetery register lists a Foma Konstantinov, who died in 1937, in the same fenced plot. He is probably the father.\n\nNikita Prokopjevič Konstantinov (1868–1949), buried nearby, was of the same generation. How they were related is unknown.",
+      "tagline": "Timofej's father; an old stone in the family plot is probably his",
+      "summary": "Timofej's patronymic, Fomich, tells us that his father was called Foma. A worn stone in the family plot in Nečėnai reads \"the body of Foma D. Konstantinov\", 1937. The letter D is faint; it may be the start of his patronymic.\n\nNikita Prokopjevich Konstantinov (1868–1949), buried nearby, was of the same generation. How they were related is unknown.",
       "facts": [
         {
           "label": "Evidence",
           "value": "The patronymic Fomich and the shared plot 42 in Nečėnai"
+        },
+        {
+          "label": "Where to look next",
+          "value": "Death entry, 1937: LVIA f. 1832, inv. 2, files 265 and 269"
         }
       ],
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/genealogy/evidence/necenai_foma_1937.jpg",
+          "caption": "Old headstone of Foma Konstantinov, Nečėnai. Family photo."
+        }
+      ],
       "links": [
         {
           "label": "Cemety.lt — Foma Konstantinov (d. 1937)",
@@ -738,28 +957,29 @@
           "label": "Cemety.lt — Timofej Fomič Konstantinov (1898–1980)",
           "url": "https://cemety.lt/public/deceaseds/1347100"
         }
-      ]
+      ],
+      "relation": "2nd great-grandfather"
     },
     {
       "id": "grigory-babakhin",
       "component": "core-vengrovski",
       "branch": "maternal",
-      "tier": "candidate",
+      "tier": "confirmed",
       "generation": 4,
       "name": "Grigory Babakhin",
       "altNames": "Григорий Бабахин · Grigorius Babachinas",
-      "dates": "listed in 1940",
+      "dates": "dates unknown",
       "place": "Nečėnai, Daugailiai Eldership, Utena Dist., Lithuania",
-      "tagline": "Possible father of Domna; farmed 47 hectares in Nečėnai in 1940",
-      "summary": "Domna's patronymic tells us that her father was called Grigory. Land records of 1940 list a Grigorius Babachinas with 47 hectares in Nečėnai. The first name, the surname and the village fit, but no record names him as her father.\n\nA list of 1889 shows an Egor Grigorjevich Babakhin with 113.5 desyatinas in the same district. No link between them has been found.",
+      "tagline": "Domna's father; the family remembers a large farm in Nečėnai",
+      "summary": "Domna's father. The booklet made by the family of his daughter Evdokia names him and his wife Ekaterina and their six children: Ksenia, Foma, Kilikia, Domna, Aleksey and Evdokia. He loved the children, it says, and never scolded them for pranks.\n\nAccording to the booklet the family had 150 hectares, and the prayer house and the cemetery were laid out on their land. Land records of 1940 list a Grigorius Babachinas with 47 hectares in Nečėnai. He may be the same man, but that is not proven, and the two figures have not been reconciled.\n\nThe family left for Ufa during the First World War and came back in 1917.",
       "facts": [
         {
           "label": "1940",
-          "value": "Grigorius Babachinas, 47 hectares in Nečėnai"
+          "value": "Grigorius Babachinas, 47 hectares in Nečėnai; possibly the same man"
         },
         {
           "label": "Where to look next",
-          "value": "Domna's birth entry of 1907"
+          "value": "Birth entries of Domna (1907) and Evdokia (1912). Nečėnai is not on the 1934 list of lost church books, so they may survive"
         }
       ],
       "images": [],
@@ -768,7 +988,34 @@
           "label": "Cemety.lt — Nečėnai Old Believer Cemetery",
           "url": "https://cemety.lt/"
         }
-      ]
+      ],
+      "relation": "2nd great-grandfather"
+    },
+    {
+      "id": "ekaterina-babakhina",
+      "component": "core-vengrovski",
+      "branch": "maternal",
+      "tier": "confirmed",
+      "generation": 4,
+      "name": "Ekaterina Babakhina",
+      "altNames": "Екатерина Бабахина",
+      "dates": "d. soon after 1917",
+      "place": "Nečėnai, Utena Dist., Lithuania",
+      "tagline": "Domna's mother; her maiden name is unknown",
+      "relation": "2nd great-grandmother",
+      "summary": "Wife of Grigory Babakhin and mother of Domna. She went with the family to Ufa during the First World War and died soon after they came back in 1917. The eldest daughter, Ksenia, brought up the younger children. All of this comes from the Nikitin family booklet.",
+      "facts": [
+        {
+          "label": "Known from",
+          "value": "Nikitin family booklet"
+        },
+        {
+          "label": "Where to look next",
+          "value": "Birth entries of Domna (January 16, 1907) or Evdokia (March 7, 1912), which should give her maiden name"
+        }
+      ],
+      "images": [],
+      "links": []
     },
     {
       "id": "jozef-kondratowicz",
@@ -827,7 +1074,8 @@
           "label": "ePaveldas LVIA 1401/1/25 (1905 Witness)",
           "url": "https://www.epaveldas.lt/preview?id=1401%2F1%2F25"
         }
-      ]
+      ],
+      "relation": "2nd great-grandfather"
     },
     {
       "id": "wincenty-kondratowicz",
@@ -928,7 +1176,8 @@
           "label": "ePaveldas LVIA 1401/1/12 (1895 Marriage)",
           "url": "https://www.epaveldas.lt/preview?id=1401%2F1%2F12"
         }
-      ]
+      ],
+      "relation": "2nd great-grandmother"
     },
     {
       "id": "jozef-mikulewicz",
@@ -1089,7 +1338,8 @@
           "label": "FamilySearch 1841 Słobódka #39",
           "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9CT-3ZTB?i=1149"
         }
-      ]
+      ],
+      "relation": "3rd great-grandfather"
     },
     {
       "id": "marianna-pilecka",
@@ -1123,7 +1373,8 @@
           "label": "FamilySearch Ignacy Pielecki 1842 Birth",
           "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9BF-LWX?i=749"
         }
-      ]
+      ],
+      "relation": "3rd great-grandmother"
     },
     {
       "id": "piotr-mikulewicz",
@@ -1174,7 +1425,8 @@
           "label": "ePaveldas LVIA 1401/1/1 (1874 Marriage)",
           "url": "https://www.epaveldas.lt/preview?id=1401%2F1%2F1"
         }
-      ]
+      ],
+      "relation": "3rd great-grandfather"
     },
     {
       "id": "magdalena-chalkowska",
@@ -1213,7 +1465,8 @@
           "label": "ePaveldas LVIA 1401/1/1 (1874 Marriage)",
           "url": "https://www.epaveldas.lt/preview?id=1401%2F1%2F1"
         }
-      ]
+      ],
+      "relation": "3rd great-grandmother"
     },
     {
       "id": "tekla-chalkowska",
@@ -3094,14 +3347,14 @@
       "id": "necenu-timofej-domna",
       "component": "wc-old-believers",
       "branch": "maternal",
-      "tier": "probable",
+      "tier": "confirmed",
       "generation": 3,
       "name": "Timofej (1898–1980) & Domna Grigorjevna Konstantinova (1907–1990)",
       "altNames": "Тимофей и Домна Григорьевна Константиновы (Nečėnai NCNSK)",
       "dates": "Dec 19, 1898–Aug 30, 1980 & Jan 16, 1907–Jan 1, 1990",
       "place": "Nečėnai Old Believer Cemetery (NCNSK), Utena Dist., Lithuania",
-      "tagline": "Probably Anna's parents, buried in Nečėnai",
-      "summary": "The family tree names Anna's father only as T. Konstantinov, and the family pointed to the Old Believer cemetery in Nečėnai. The cemetery register lists Timofej Fomich Konstantinov there with his wife Domna Grigorjevna. The initial, the rare name Domna, the surname and the place all agree, so this is probably Anna's father. Her 1929 birth entry would settle it.\n\nIn 1935 a folklorist interviewed a Timofėjus Konstantinovas, who said he was born in Jovainiškės, about a kilometer from Nečėnai.",
+      "tagline": "Anna's parents, buried in Nečėnai",
+      "summary": "Timofej was born in Jovainiškės, which the family calls Ivanishki, about a kilometer from Nečėnai. In 1935 a folklorist wrote down his stories there. He and Domna had eleven children and are buried in Nečėnai. Their granddaughters confirmed both names and patronymics.\n\nThe family also remembers that Timofej went to Chelyabinsk for two years with some of the older children, so that the land would not be taken away. Domna stayed with the younger children, then came and told him that was enough and it was time to go home.",
       "facts": [
         {
           "label": "Timofej",
@@ -3112,8 +3365,8 @@
           "value": "Jan 16, 1907 – Jan 1, 1990 (plot NCNSK-1-000-042)"
         },
         {
-          "label": "Probable Siblings of Anna",
-          "value": "Neopij (1934–88), Feodora Timofejevna (1940–2006), Ijakov Timofejevič (1945–2016)"
+          "label": "Anna's brothers and sisters",
+          "value": "Efrosinya (1927–55), Neopij (1934–88), Feodora Timofejevna (1940–2006), Ijakov Timofejevič (1945–2016)"
         },
         {
           "label": "Kuznecov Neighbors",
@@ -3173,14 +3426,14 @@
       "id": "aukstakalniai-zacharij-tatjana",
       "component": "wc-old-believers",
       "branch": "maternal",
-      "tier": "probable",
+      "tier": "confirmed",
       "generation": 4,
       "name": "Zacharij (1869–1963) & Tatjana (1876–1977) Kuznecov",
       "altNames": "Захарий и Татьяна Кузнецовы (Plot AKSTKII-1-000-013)",
       "dates": "1869–1963 & 1876–1977",
       "place": "Aukštakalniai Old Believer Cemetery II, Ignalina Dist., Lithuania",
-      "tagline": "Probably Savva's parents, buried in Aukštakalniai",
-      "summary": "The family photographed this headstone in Aukštakalniai on July 7, 2024. It reads Zakhary Mikhailovich, 1869–1963, and Tatyana Mikhailovna, 1876–1977, \"From sons and daughters\", with porcelain portraits of both.\n\nThe names and the family's visit suggest that these are Savva's parents. It is not proven: by the stone, Tatyana was about 50 when Savva was born.\n\nInside the same fence stands an older stone with portraits, from about 1900–1915, of a young man in uniform and a woman in a lace dress. Nobody has identified them yet. Filip (1908–1977) and Filat Kuznetsov (1928–1982) are listed in the same plot.",
+      "tagline": "Savva's parents, buried in Aukštakalniai",
+      "summary": "Zakhary and Tatyana lived in Aukštakalniai and are buried there. The headstone, photographed by the family on July 7, 2024, reads Zakhary Mikhailovich, 1869–1963, and Tatyana Mikhailovna, 1876–1977, \"From sons and daughters\".\n\nDiana remembers eight children, among them Filipp, Ivan, Savva and Filat. The cemetery register lists Filipp (1908–1977) and Filat (1928–1982) in the same plot, which agrees with her. No birth record has been seen yet.\n\nInside the same fence stands an older stone with portraits, from about 1900–1915, of a young man in uniform and a woman in a lace dress. Nobody has identified them yet.",
       "facts": [
         {
           "label": "Zacharij",
@@ -3196,7 +3449,7 @@
         },
         {
           "label": "Distance to Nečėnai",
-          "value": "30 km east (~90–100 km north of Mindyany)"
+          "value": "about 17 km east (~90–100 km north of Mindyany)"
         }
       ],
       "images": [
@@ -3266,7 +3519,7 @@
         },
         {
           "src": "/assets/genealogy/portraits/aukstakalniai_prov_kuznetsov_headstone_2024.jpg",
-          "caption": "Family plaque of church reader Prov Mikhailovich Kuznetsov (1871–1945)—brother of Zakhary Mikhailovich—photographed July 7, 2024."
+          "caption": "Family plaque of church reader Prov Mikhailovich Kuznetsov (1871–1945)—possibly the brother of Zakhary Mikhailovich—photographed July 7, 2024."
         },
         {
           "src": "/assets/genealogy/portraits/aukstakalniai_grigory_kuznetsov_headstone_2024.jpg",
@@ -3300,7 +3553,7 @@
       "dates": "Jefrem d. 1937 · Kesar 1878–1952",
       "place": "Nečėnai (NCNSK) & Adjacent Sirvydžiai, Utena Dist., Lithuania",
       "tagline": "1928 Nečėnai Spiritual Mentor — plot 038 sandwiched between Babachin (037) & Kuznecov (039).",
-      "summary": "SPIRITUAL MENTOR: Official 1928 interwar Lithuanian Old Believer parish lists show that Jefrem Ivanovič Rogozin (Ефрем Иванович Рогозин, d. July 9, 1937) was the official Spiritual Mentor (наставник) of the Nečėnai Old Believer Parish (Tauragnai volost, Utena uyezd).\n\nCEMETERY AND PATRONYMICS: (1) In Nečėnai Old Believer Cemetery Row 1, Jefrem's plot (NCNSK-1-000-038) is located between Jepifan Babachin (plot 037) and Jakov / Uljan / Vassa Kuznecov (plot 039), just 4 plots from Timofej & Domna Grigorjevna Konstantinova (plot 042). (2) Jefrem shares the EXACT patronymic 'Ivanovich' with Mentor Feofilakt (Filat) Ivanovich Ragozin of Aukštakalniai (30 km east)—which may mean the two spiritual leaders of Mom's two ancestral villages were brothers. (3) Jefrem's son Kesar Efremovich Ragozin (1878–1952, buried with Natalija 1888–1961 in Sirvydžiai plot 038) lies 14 plots from Artemij Kuznecov × Efrosinija Kondrašova (plot 024), bridging via Kondrashov directly to the Šeimatis Babachins; Kesar's son Konstantin Kesarevich Rogozin is attested in Tauragnai volost in 1946. LCVA f. 1215, ap. 1, b. 166–167 & Tauragnai (2005, pp. 329–332) show Jefrem Ivanovič Rogozin served as Nečėnai parish mentor for 15 years (1922–1937), directly presiding over Nečėnai parish chairmen A. Konstantinovas and M. Babachinas.",
+      "summary": "SPIRITUAL MENTOR: Official 1928 interwar Lithuanian Old Believer parish lists show that Jefrem Ivanovič Rogozin (Ефрем Иванович Рогозин, d. July 9, 1937) was the official Spiritual Mentor (наставник) of the Nečėnai Old Believer Parish (Tauragnai volost, Utena uyezd).\n\nCEMETERY AND PATRONYMICS: (1) In Nečėnai Old Believer Cemetery Row 1, Jefrem's plot (NCNSK-1-000-038) is located between Jepifan Babachin (plot 037) and Jakov / Uljan / Vassa Kuznecov (plot 039), just 4 plots from Timofej & Domna Grigorjevna Konstantinova (plot 042). (2) Jefrem shares the EXACT patronymic 'Ivanovich' with Mentor Feofilakt (Filat) Ivanovich Ragozin of Aukštakalniai (about 17 km east). Two archive papers bear on this. A list sent to the ministry on October 10, 1935 gives Jefrem's age as 74 and his birthplace as Sirvydžiai, so he was born about 1861. Feofilakt was born on March 8, 1866 in Polivarkas. The patronymic is the same but the birthplaces differ, and no document says they were brothers. (3) Jefrem's son Kesar Efremovich Ragozin (1878–1952, buried with Natalija 1888–1961 in Sirvydžiai plot 038) lies 14 plots from Artemij Kuznecov × Efrosinija Kondrašova (plot 024), bridging via Kondrashov directly to the Šeimatis Babachins; Kesar's son Konstantin Kesarevich Rogozin is attested in Tauragnai volost in 1946. LCVA f. 1215, ap. 1, b. 166–167 & Tauragnai (2005, pp. 329–332) show Jefrem Ivanovič Rogozin served as Nečėnai parish mentor for 15 years (1922–1937), directly presiding over Nečėnai parish chairmen A. Konstantinovas and M. Babachinas.",
       "facts": [
         {
           "label": "Nečėnai Burial",
@@ -3325,6 +3578,10 @@
         {
           "label": "Sirvydžiai & Tauragnai Line",
           "value": "Son Kesar Efremovich (1878–1952, Sirvydžiai 038) → grandson Konstantin Kesarevich (1946 Tauragnai)"
+        },
+        {
+          "label": "Dates that disagree",
+          "value": "A 1926 list says he was appointed in 1909; the book Tauragnai (2005) says he served from 1922. If he was born about 1861, he was only about 17 when Kesar (1878–1952) was born"
         }
       ],
       "images": [],
@@ -3371,6 +3628,14 @@
         {
           "label": "Andrian Leonidovich Ragozin",
           "value": "Brother of Matvey; Mentor of Minovka & Tallinn (1961–65), succeeded by Aukštakalniai cantor Mina Baranov"
+        },
+        {
+          "label": "Feofilakt's questionnaire, 1938",
+          "value": "Born March 8, 1866 in Polivarkas, Salakas volost, to Ivan Rogozin and Yulianiya née Babakhina; never married; mentor in Aukštakalniai from December 21, 1930. Lithuanian Central State Archive, f. 391, inv. 4, file 754, as read by the family"
+        },
+        {
+          "label": "What it shows",
+          "value": "The Rogozins and Babakhins were related by marriage. How Yulianiya was related to Grigory Babakhin of Nečėnai is unknown"
         }
       ],
       "images": [
@@ -4122,7 +4387,7 @@
       "place": "Smilgi (probably), Mindyany & Stasyukishki, Belarus",
       "tagline": "Great-grandmother · maiden name still unknown",
       "relation": "Great-grandmother",
-      "summary": "Wife of Ivan Iosifovich Kondratovich and mother of Cheslav. Her dates come from the headstone in Gudogaj. Her patronymic, Kazimirovna, comes from her son Zenon's 1957 birth certificate, so her father was called Kazimir.\n\nHer maiden name is the biggest open question on this side. She probably came from Smilgi, where her mother lived and was known as \"Kozyulyanka\". A sister of hers with the surname Animutskaya worked in the village shop. She and Ivan probably married between 1935 and 1938.",
+      "summary": "Wife of Ivan Iosifovich Kondratovich and mother of Cheslav. Her dates come from the headstone in the township of Gudogaj. Her patronymic, Kazimirovna, comes from her son Zenon's 1957 birth certificate, so her father was called Kazimir.\n\nHer maiden name is the biggest open question on this side. She probably came from Smilgi, where her mother lived and was known as \"Kozyulyanka\". A sister of hers with the surname Animutskaya worked in the village shop. She and Ivan probably married between 1935 and 1938.",
       "facts": [
         {
           "label": "Born",
@@ -4130,7 +4395,7 @@
         },
         {
           "label": "Died",
-          "value": "Feb 11, 1977; buried in Gudogaj"
+          "value": "Feb 11, 1977; buried in the township of Gudogaj"
         },
         {
           "label": "Father",
@@ -4139,6 +4404,10 @@
         {
           "label": "Where to look next",
           "value": "Zenon's baptism, November 1942, probably Gudogaj (State Historical Archive in Grodno, fond 920, inventory 4, file 35)"
+        },
+        {
+          "label": "Cemetery",
+          "value": "Township of Gudogaj, where the church and cemetery are, not the settlement at the railway station (54.552, 25.900)"
         }
       ],
       "images": [
@@ -4295,11 +4564,11 @@
       "generation": 2,
       "name": "Grigory Kondratovich",
       "altNames": "Григорий Кондратович",
-      "dates": "d. about 2023",
+      "dates": "d. May 6, 2023",
       "place": "Stasyukishki, Belarus → Russia",
       "tagline": "Cheslav's brother",
       "relation": "Paternal great-uncle",
-      "summary": "Son of Ivan and Stanislava Kondratovich. He died in Russia around 2023. This comes from the family; the exact dates are not known yet.",
+      "summary": "Son of Ivan and Stanislava Kondratovich. He died in Russia on May 6, 2023. This comes from the family; his birth date is not known yet.",
       "facts": [
         {
           "label": "Known from",
@@ -4317,11 +4586,11 @@
       "generation": 3,
       "name": "Konstantin Senyut",
       "altNames": "Константин Сенють · Konstanty Sieniuć",
-      "dates": "d. about 1970–1972",
+      "dates": "d. June 1971",
       "place": "Smilgi & Ostrovets, Belarus",
       "tagline": "Great-grandfather · Alina's father",
       "relation": "Great-grandfather",
-      "summary": "Father of Alina. He lived in Smilgi and is buried in the town of Ostrovets. His first name is confirmed by Alina's patronymic on her son's birth certificate; the surname comes from the family. His parents and birth year are not known.",
+      "summary": "Father of Alina. He lived in Smilgi, died in June 1971 and is buried in the town of Ostrovets. His first name is confirmed by Alina's patronymic on her son's birth certificate; the surname and the date of death come from the family. He had a brother, Vatslav. Their parents and his birth year are not known.",
       "facts": [
         {
           "label": "Surname spellings",
@@ -4333,7 +4602,33 @@
         },
         {
           "label": "Where to look next",
-          "value": "Gudogaj parish family lists of 1933 (Grodno archive, fond 920, inventory 4, file 22)"
+          "value": "Gudogaj parish family lists of 1933 (Grodno archive, fond 920, inventory 4, file 22); the 1942 census (Lithuanian Central State Archive, fond R-743), if it has sheets for Smilgi"
+        }
+      ],
+      "images": [],
+      "links": []
+    },
+    {
+      "id": "vaclav-senyut",
+      "component": "core-vengrovski",
+      "branch": "paternal",
+      "tier": "confirmed",
+      "generation": 3,
+      "name": "Vatslav Senyut",
+      "altNames": "Вацлав Сенють",
+      "dates": "b. about 1927, d. probably 1950s",
+      "place": "Ostrovets District, Belarus",
+      "tagline": "Konstantin's brother",
+      "relation": "Great-grandfather's brother",
+      "summary": "Vatslav was Konstantin Senyut's brother. He was born around 1927 and probably died in the 1950s. This comes from the family; no record has been found yet.\n\nHis baptism matters for the whole line, because it should name the parents of both brothers.",
+      "facts": [
+        {
+          "label": "Known from",
+          "value": "Family memory"
+        },
+        {
+          "label": "Where to look next",
+          "value": "Baptism, about 1927: Grodno archive, Gudogaj (fond 920, inventory 4, file 18) or Ostrovets (fond 1840, inventory 2, file 31)"
         }
       ],
       "images": [],
@@ -4422,14 +4717,48 @@
       "name": "Maria (Marysya) Stekh (Senyut)",
       "altNames": "Мария (Марыся) Стех",
       "dates": "1941 – 2014 or 2015",
-      "place": "Smilgi & Ostrovets, Belarus",
+      "place": "Smilgi & Ostrovets District, Belarus",
       "tagline": "Alina's sister",
       "relation": "Paternal great-aunt",
-      "summary": "Daughter of Konstantin and Stanislava Senyut. She is buried in Ostrovets. This comes from the family.",
+      "summary": "Daughter of Konstantin and Stanislava Senyut. She is buried in Kumpyany beside her husband, Frantsisk, and their sons Ivan and Maryan. This comes from the family; there are no photos of the headstones yet.",
       "facts": [
         {
           "label": "Known from",
           "value": "Family memory"
+        },
+        {
+          "label": "Buried",
+          "value": "Kumpyany (family account)"
+        }
+      ],
+      "images": [],
+      "links": []
+    },
+    {
+      "id": "frantsisk-stekh",
+      "component": "core-vengrovski",
+      "branch": "paternal",
+      "tier": "confirmed",
+      "generation": 2,
+      "name": "Frantsisk Stekh",
+      "altNames": "Франциск Стех",
+      "dates": "dates unknown",
+      "place": "Ostrovets District, Belarus",
+      "tagline": "Maria's husband; the spelling of his first name is not certain",
+      "relation": "Husband of Alina's sister",
+      "summary": "Husband of Maria Senyut. The family calls him Frantsisk, but how his name was officially written is not known yet. He is buried in Kumpyany with Maria and their sons Ivan and Maryan.",
+      "facts": [
+        {
+          "label": "Known from",
+          "value": "Family memory"
+        },
+        {
+          "label": "Name",
+          "value": "Not confirmed"
+        },
+        {
+          "label": "Sons buried with him",
+          "value": "Ivan and Maryan; dates unknown"
         }
       ],
       "images": [],
@@ -4903,7 +5232,7 @@
       "source": "aukstakalniai-zacharij-tatjana",
       "target": "stalnioniskis-daugavpils-anna",
       "kind": "candidate",
-      "label": "30 km E of Nečėnai"
+      "label": "about 17 km E of Nečėnai"
     },
     {
       "source": "aukstakalniai-cantors-deguciai",
@@ -5179,7 +5508,7 @@
       "source": "mikhail-kuznetsov",
       "target": "prov-mikhailovich-kuznetsov",
       "kind": "parent",
-      "label": "father (brother of Zakhary)"
+      "label": "possible father"
     },
     {
       "source": "prov-mikhailovich-kuznetsov",
@@ -5197,7 +5526,7 @@
       "source": "grigory-babakhin",
       "target": "necenu-babachin-clan",
       "kind": "bridge",
-      "label": "47-ha Nečėnai patriarch"
+      "label": "same surname and village"
     },
     {
       "source": "foma-konstantinov",
@@ -5336,6 +5665,84 @@
       "target": "ivan-iosifovich-kondratovich",
       "kind": "bridge",
       "label": "home from the early 1940s"
+    },
+    {
+      "source": "konstantin-senyut",
+      "target": "vaclav-senyut",
+      "kind": "sibling",
+      "label": "brother"
+    },
+    {
+      "source": "maria-stekh",
+      "target": "frantsisk-stekh",
+      "kind": "spouse",
+      "label": "married"
+    },
+    {
+      "source": "zakhar-kuznetsov",
+      "target": "savva-siblings",
+      "kind": "parent",
+      "label": "father"
+    },
+    {
+      "source": "tatyana-kuznetsova",
+      "target": "savva-siblings",
+      "kind": "parent",
+      "label": "mother"
+    },
+    {
+      "source": "t-konstantinov",
+      "target": "anna-siblings",
+      "kind": "parent",
+      "label": "father"
+    },
+    {
+      "source": "domna-babakhina",
+      "target": "anna-siblings",
+      "kind": "parent",
+      "label": "mother"
+    },
+    {
+      "source": "grigory-babakhin",
+      "target": "ekaterina-babakhina",
+      "kind": "spouse",
+      "label": "married"
+    },
+    {
+      "source": "ekaterina-babakhina",
+      "target": "domna-babakhina",
+      "kind": "parent",
+      "label": "mother"
+    },
+    {
+      "source": "grigory-babakhin",
+      "target": "domna-siblings",
+      "kind": "parent",
+      "label": "father"
+    },
+    {
+      "source": "ekaterina-babakhina",
+      "target": "domna-siblings",
+      "kind": "parent",
+      "label": "mother"
+    },
+    {
+      "source": "grigory-babakhin",
+      "target": "evdokia-iosif-nikitin",
+      "kind": "parent",
+      "label": "father"
+    },
+    {
+      "source": "ekaterina-babakhina",
+      "target": "evdokia-iosif-nikitin",
+      "kind": "parent",
+      "label": "mother"
+    },
+    {
+      "source": "t-konstantinov",
+      "target": "ananij-konstantinov",
+      "kind": "candidate",
+      "label": "brother or cousin"
     }
   ]
 }

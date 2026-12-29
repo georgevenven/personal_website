@@ -7,7 +7,7 @@
    "source_en": "Ivan Vengrovski, December 2026",
    "source_ru": "Иван Венгровский, декабрь 2026",
    "text_en": "Ivan is Cheslav and Alina's son. He named his grandparents, uncles and aunts and explained the adoption: Cheslav was born a Kondratovich and was adopted by Viktya Vengrovskaya of Smilgi.",
-   "text_ru": "Иван – сын Чеслава и Алины. Он назвал своих дедушек и бабушек, дядей и тётей и объяснил усыновление: Чеслав родился Кондратовичем, а усыновила его Виктя Венгровская из Смилг."
+   "text_ru": "Иван – сын Чеслава и Алины. Он назвал своих дедушек и бабушек, дядей и тётей и объяснил усыновление: Чеслав родился Кондратовичем, а усыновила его Виктя Венгровская из деревни Смилги."
   },
   "b65": {
    "kind": "document",
@@ -105,8 +105,8 @@
   },
   "gud": {
    "kind": "stone",
-   "title_en": "Headstone in Gudogaj",
-   "title_ru": "Памятник в Гудогае",
+   "title_en": "Headstone in the township of Gudogaj",
+   "title_ru": "Памятник в местечке Гудогай",
    "source_en": "Family photo",
    "source_ru": "Фото из семейного архива",
    "text_en": "Jan is Ivan in Polish. The names are the same as Zenon's parents, and Jan's birth date is the same as on Ivan's 1965 certificate.",
@@ -670,8 +670,8 @@
    "title_ru": "Памятник в Аукштакальняе",
    "source_en": "Photographed by the family, July 7, 2024",
    "source_ru": "Сфотографирован семьёй 7 июля 2024 года",
-   "text_en": "The family visited this grave. Zakhary and Tatyana are the names given for Savva's parents. By the stone, Tatyana was about 50 when Savva was born, which is unusual, so his 1926 birth entry still needs to be checked.",
-   "text_ru": "Семья ездила к этой могиле. Захарий и Татьяна – так зовут родителей Саввы в семейном древе. Но по камню Татьяне было около 50 лет, когда родился Савва. Это необычно, поэтому запись о его рождении 1926 года ещё нужно проверить.",
+   "text_en": "Zakhary and Tatyana are the names the family gives for Savva's parents. By the dates on the stone she was about 50 when Savva was born and 52 when Filat was born in 1928, so the year 1876 may be wrong. The 1926 birth entry still needs to be checked.",
+   "text_ru": "Захарий и Татьяна – так зовут родителей Саввы в семье. По датам на камне ей было около 50 лет, когда родился Савва, и 52, когда в 1928 году родился Филат. Возможно, год 1876 неверен. Запись о рождении 1926 года ещё нужно проверить.",
    "src": "/assets/genealogy/evidence/zakhary.jpg",
    "w": 610,
    "h": 788,
@@ -716,8 +716,8 @@
    "title_ru": "Памятник Ивану Захаровичу Кузнецову, Вильнюс",
    "source_en": "The same Old Believer cemetery, section 14",
    "source_ru": "То же старообрядческое кладбище, сектор 14",
-   "text_en": "The surname, the patronymic Zakharovich and the cemetery fit a brother of Savva. No record says so, and the family has not confirmed it yet.",
-   "text_ru": "Фамилия, отчество Захарович и кладбище подходят брату Саввы. Но ни в одном документе этого нет, и семья это пока не подтвердила.",
+   "text_en": "The surname, the patronymic Zakharovich and the cemetery fit. Diana remembers that Savva had a brother Ivan, but the family has not confirmed that this grave is his.",
+   "text_ru": "Фамилия, отчество Захарович и кладбище подходят. Диана помнит, что у Саввы был брат Иван, но что это его могила, семья пока не подтвердила.",
    "src": "/assets/genealogy/evidence/ivanz.jpg",
    "w": 680,
    "h": 980,
@@ -763,13 +763,34 @@
    ]
   },
   "nec": {
-   "kind": "index",
+   "kind": "stone",
    "title_en": "Family grave in Nečėnai",
    "title_ru": "Семейная могила в Неченае",
-   "source_en": "Lithuanian cemetery register, plot 42",
-   "source_ru": "Литовский реестр кладбищ, участок 42",
-   "text_en": "The register lists Timofej Fomich and Domna Grigorjevna Konstantinov. The initial, the rare name Domna, the surname and the cemetery the family pointed to all match. Anna's 1929 birth entry has not been seen yet.",
-   "text_ru": "В реестре записаны Тимофей Фомич и Домна Григорьевна Константиновы. Совпадают инициал, редкое имя Домна, фамилия и кладбище, которое указала семья. Запись о рождении Анны 1929 года мы ещё не видели."
+   "source_en": "Plot 42; family photo and the Lithuanian cemetery register",
+   "source_ru": "Участок 42; снимок семьи и литовский реестр кладбищ",
+   "text_en": "The stone reads Timofej Fomich, December 19, 1898 – August 30, 1980, and Domna Grigorjevna, January 16, 1907 – January 1, 1990. Their granddaughters confirmed the names. Anna's 1929 birth entry has not been seen yet.",
+   "text_ru": "На камне: Тимофей Фомич, 19 декабря 1898 – 30 августа 1980, и Домна Григорьевна, 16 января 1907 – 1 января 1990. Имена подтвердили внучки. Запись о рождении Анны 1929 года мы ещё не видели.",
+   "src": "/assets/genealogy/evidence/necenai_timofej_domna.jpg",
+   "w": 1400,
+   "h": 788,
+   "marks": [
+    {
+     "x": 18,
+     "y": 39,
+     "w": 43,
+     "h": 21,
+     "label_en": "Timofej Fomich, 1898–1980",
+     "label_ru": "Тимофей Фомич, 1898–1980"
+    },
+    {
+     "x": 17,
+     "y": 57,
+     "w": 48,
+     "h": 19,
+     "label_en": "Domna Grigorjevna, 1907–1990",
+     "label_ru": "Домна Григорьевна, 1907–1990"
+    }
+   ]
   },
   "j15": {
    "kind": "document",
@@ -896,6 +917,81 @@
      "h": 12.5,
      "label_en": "Her parents: Bartłomiej and Tekla, née Pacewicz",
      "label_ru": "Её родители: Балтромей и Текля из Пацевичей"
+    }
+   ]
+  },
+  "dkn": {
+   "kind": "family",
+   "title_en": "What Diana and her relatives remember",
+   "title_ru": "Что помнят Диана и её родные",
+   "source_en": "Collected by the family, December 2026",
+   "source_ru": "Собрано семьёй в декабре 2026",
+   "text_en": "Diana named her father Savva's seven brothers and sisters, among them Ivan, Filipp and Filat. Granddaughters of Timofej and Domna confirmed both their names and patronymics and listed eleven children.",
+   "text_ru": "Диана назвала семерых братьев и сестёр своего отца Саввы, среди них Иван, Филипп и Филат. Внучки Тимофея и Домны подтвердили их имена и отчества и перечислили одиннадцать детей."
+  },
+  "nik": {
+   "kind": "family",
+   "title_en": "Booklet for Evdokia Nikitina's 100th birthday",
+   "title_ru": "Буклет к 100-летию Евдокии Никитиной",
+   "source_en": "Made by the Nikitin family; we have read a photo of it",
+   "source_ru": "Сделан семьёй Никитиных; мы прочли его по снимку",
+   "text_en": "Evdokia was born in Nečėnai on March 7, 1912, to Grigory and Ekaterina Babakhin, who had six children: Ksenia, Foma, Kilikia, Domna, Aleksey and Evdokia. It is a family account written about a century later, not a church record.",
+   "text_ru": "Евдокия родилась 7 марта 1912 года в Неченае у Григория и Екатерины Бабахиных. У них было шестеро детей: Ксения, Фома, Киликия, Домна, Алексей и Евдокия. Это рассказ семьи, записанный почти через сто лет, а не церковная запись."
+  },
+  "fom": {
+   "kind": "stone",
+   "title_en": "Old headstone in the same plot",
+   "title_ru": "Старый камень на том же участке",
+   "source_en": "Nečėnai, plot 42; family photo",
+   "source_ru": "Неченай, участок 42; снимок семьи",
+   "text_en": "The worn inscription says that Foma Konstantinov, died 1937, is buried here. A letter before the surname looks like D and may be the start of his patronymic.",
+   "text_ru": "Стёртая надпись говорит, что здесь погребён Фома Константинов, 1937 год. Буква перед фамилией похожа на Д: возможно, с неё начиналось отчество.",
+   "src": "/assets/genealogy/evidence/necenai_foma_1937.jpg",
+   "w": 1400,
+   "h": 788,
+   "marks": [
+    {
+     "x": 12,
+     "y": 34,
+     "w": 76,
+     "h": 42,
+     "label_en": "\"…the body of Foma D. Konstantinov … 1937\"",
+     "label_ru": "«…погребено тѣло Фомы Д. Константинова … 1937»"
+    }
+   ]
+  },
+  "p31": {
+   "kind": "document",
+   "title_en": "Iosif Nikitin's application, 1931",
+   "title_ru": "Прошение Иосифа Никитина, 1931 год",
+   "source_en": "March 9, 1931. Lithuanian Central State Archive, fond 391, inventory 4, file 712, sheet 116",
+   "source_ru": "9 марта 1931 года. Центральный государственный архив Литвы, фонд 391, опись 4, дело 712, лист 116",
+   "text_en": "Written in his own hand from Aukštakalniai, Salakas volost. He is 25 and asks whether he can still join the Old Believer courses, whether they can be finished in under two years, and whether he would have to pay.",
+   "text_ru": "Написано его рукой, из Аукштакальняя. Ему 25 лет. Он спрашивает, не поздно ли поступить на старообрядческие курсы, можно ли окончить их раньше двух лет и придётся ли платить.",
+   "src": "/assets/genealogy/evidence/nikitin_1931.jpg",
+   "w": 1400,
+   "h": 1102,
+   "marks": []
+  },
+  "p30": {
+   "kind": "document",
+   "title_en": "Prokhor Konstantinov's application, 1930",
+   "title_ru": "Прошение Прохора Константинова, 1930 год",
+   "source_en": "December 1, 1930. The same file 712, sheet 86a",
+   "source_ru": "1 декабря 1930 года. То же дело 712, лист 86а",
+   "text_en": "Prokhor Ananyevich, 23, of the hamlet of Ivainishki, Nečėnai parish, asks to join the same courses. The parish stamp is at the top left.",
+   "text_ru": "Прохор Ананьевич, 23 года, житель застенка Ивайнишки Нечанского прихода, просится на те же курсы. Слева вверху штамп прихода.",
+   "src": "/assets/genealogy/evidence/prokhor_1930.jpg",
+   "w": 1400,
+   "h": 1260,
+   "marks": [
+    {
+     "x": 5,
+     "y": 5,
+     "w": 26,
+     "h": 27,
+     "label_en": "Stamp of Nečėnai parish",
+     "label_ru": "Штамп Нечанского прихода"
     }
    ]
   }
@@ -1054,8 +1150,8 @@
     "b65",
     "fam"
    ],
-   "conclusion_en": "This is Alina's father. The certificate shows her patronymic, Konstantinovna. The surname and the rest come from the family.",
-   "conclusion_ru": "Это отец Алины. В свидетельстве есть её отчество – Константиновна. Фамилия и остальное известны от семьи."
+   "conclusion_en": "This is Alina's father. The certificate shows her patronymic, Konstantinovna. The surname, the date of death and the rest come from the family.",
+   "conclusion_ru": "Это отец Алины. В свидетельстве есть её отчество – Константиновна. Фамилия, дата смерти и остальное известны от семьи."
   },
   "stanislava-senyut": {
    "level": "family",
@@ -1092,10 +1188,8 @@
    "steps": [
     "fam"
    ],
-   "conclusion_en": "Known only from the family's account so far. Photos of the headstones in Ostrovets or a birth certificate would confirm it.",
-   "conclusion_ru": "Пока известно только из рассказа семьи. Подтвердить могут фотографии памятников в Островце или свидетельство о рождении.",
-   "names_en": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), and Mieczysław Sieniuć, 1928–2021 and 1941–1997, only share the names: the dates or places do not fit.",
-   "names_ru": "Stanisława Sieniuć, 1909–2000 (Karklėnai), Zenon Sieniuć, 1938–1973 (Sudervė), и Mieczysław Sieniuć, 1928–2021 и 1941–1997, – только тёзки: не сходятся даты или места."
+   "conclusion_en": "Known only from the family's account so far. A photo of the headstone in Kumpyany would confirm it.",
+   "conclusion_ru": "Пока известно только из рассказа семьи. Подтвердить может фотография памятника в Кумпянах."
   },
   "jozef-kondratowicz": {
    "level": "probable",
@@ -1260,46 +1354,51 @@
    "level": "family",
    "steps": [
     "mtree",
-    "gsav"
+    "gsav",
+    "dkn"
    ],
-   "conclusion_en": "George's maternal grandparents, known to the family.",
-   "conclusion_ru": "Дедушка и бабушка Георгия по матери, их знает семья."
+   "conclusion_en": "George's maternal grandparents, known to the family. The day of Savva's birth comes from the family, not from a record.",
+   "conclusion_ru": "Дедушка и бабушка Георгия по матери, их знает семья. День рождения Саввы известен со слов семьи, а не из записи."
   },
   "anna-konstantinova": {
    "level": "family",
    "steps": [
     "mtree",
-    "gsav"
+    "gsav",
+    "dkn"
    ],
-   "conclusion_en": "George's maternal grandparents, known to the family.",
-   "conclusion_ru": "Дедушка и бабушка Георгия по матери, их знает семья."
+   "conclusion_en": "George's maternal grandparents, known to the family. The register and the family give different days for Anna's birth.",
+   "conclusion_ru": "Дедушка и бабушка Георгия по матери, их знает семья. День рождения Анны в реестре и в памяти семьи разный."
   },
   "zakhar-kuznetsov": {
-   "level": "probable",
+   "level": "family",
    "steps": [
     "mtree",
-    "gzak"
+    "gzak",
+    "dkn"
    ],
-   "conclusion_en": "Probably Savva's parents: both first names match, and the family visited this grave. Savva's 1926 birth entry would settle it.",
-   "conclusion_ru": "Вероятно, родители Саввы: совпадают оба имени, и семья ездила к этой могиле. Точку поставит запись о рождении Саввы 1926 года."
+   "conclusion_en": "Savva's parents, according to the family. The brothers Diana named, Filipp and Filat, are recorded in the same plot. Savva's 1926 birth entry is still needed, because Tatyana's age by the stone looks too high.",
+   "conclusion_ru": "Родители Саввы, по рассказу семьи. Братья, которых назвала Диана, Филипп и Филат, записаны на том же участке. Запись о рождении Саввы 1926 года всё равно нужна: возраст Татьяны по камню выглядит слишком большим."
   },
   "tatyana-kuznetsova": {
-   "level": "probable",
+   "level": "family",
    "steps": [
     "mtree",
-    "gzak"
+    "gzak",
+    "dkn"
    ],
-   "conclusion_en": "Probably Savva's parents: both first names match, and the family visited this grave. Savva's 1926 birth entry would settle it.",
-   "conclusion_ru": "Вероятно, родители Саввы: совпадают оба имени, и семья ездила к этой могиле. Точку поставит запись о рождении Саввы 1926 года."
+   "conclusion_en": "Savva's parents, according to the family. The brothers Diana named, Filipp and Filat, are recorded in the same plot. Savva's 1926 birth entry is still needed, because Tatyana's age by the stone looks too high.",
+   "conclusion_ru": "Родители Саввы, по рассказу семьи. Братья, которых назвала Диана, Филипп и Филат, записаны на том же участке. Запись о рождении Саввы 1926 года всё равно нужна: возраст Татьяны по камню выглядит слишком большим."
   },
   "ivan-zakharovich-kuznetsov": {
-   "level": "lead",
+   "level": "probable",
    "steps": [
     "gsav",
+    "dkn",
     "giz"
    ],
-   "conclusion_en": "Possibly Savva's brother. The family still needs to confirm it.",
-   "conclusion_ru": "Возможно, брат Саввы. Семья это ещё должна подтвердить."
+   "conclusion_en": "Savva had a brother Ivan, and this is probably his grave. The family still needs to confirm the grave.",
+   "conclusion_ru": "Брат Иван у Саввы был, и это, вероятно, его могила. Саму могилу семья ещё должна подтвердить."
   },
   "prov-mikhailovich-kuznetsov": {
    "level": "lead",
@@ -1319,38 +1418,43 @@
    "conclusion_ru": "Отчество Захария, Михайлович, говорит, что его отца звали Михаил. Больше о нём ничего не известно."
   },
   "t-konstantinov": {
-   "level": "probable",
+   "level": "family",
    "steps": [
     "mtree",
+    "dkn",
     "nec"
    ],
-   "conclusion_en": "Probably Anna's parents. Her 1929 birth entry would settle it.",
-   "conclusion_ru": "Вероятно, родители Анны. Точку поставит запись о её рождении 1929 года."
+   "conclusion_en": "Anna's parents. The family tree, the granddaughters and the headstone agree. Anna's 1929 birth entry has not been seen.",
+   "conclusion_ru": "Родители Анны. Семейное древо, рассказ внучек и памятник сходятся. Запись о рождении Анны 1929 года мы ещё не видели."
   },
   "domna-babakhina": {
-   "level": "probable",
+   "level": "family",
    "steps": [
     "mtree",
-    "nec"
+    "dkn",
+    "nec",
+    "nik"
    ],
-   "conclusion_en": "Probably Anna's parents. Her 1929 birth entry would settle it.",
-   "conclusion_ru": "Вероятно, родители Анны. Точку поставит запись о её рождении 1929 года."
+   "conclusion_en": "Anna's mother. The family, the headstone and the Nikitin booklet agree on her name and her father's. No church record has been seen.",
+   "conclusion_ru": "Мать Анны. Семья, памятник и буклет Никитиных сходятся в её имени и имени отца. Церковной записи мы не видели."
   },
   "foma-konstantinov": {
    "level": "probable",
    "steps": [
-    "nec"
+    "nec",
+    "fom"
    ],
-   "conclusion_en": "Timofej's patronymic, Fomich, tells us his father was Foma. A Foma Konstantinov who died in 1937 is listed in the same plot and is probably him.",
-   "conclusion_ru": "Отчество Тимофея, Фомич, говорит, что его отца звали Фома. На том же участке записан Фома Константинов, умерший в 1937 году: вероятно, это он."
+   "conclusion_en": "Timofej's patronymic tells us his father was Foma, and a Foma Konstantinov who died in 1937 lies in the same plot. He is very probably the father, but no record says so.",
+   "conclusion_ru": "Отчество Тимофея говорит, что его отца звали Фома, и на том же участке лежит Фома Константинов, умерший в 1937 году. Скорее всего, это отец, но записи об этом нет."
   },
   "grigory-babakhin": {
-   "level": "lead",
+   "level": "family",
    "steps": [
+    "nik",
     "nec"
    ],
-   "conclusion_en": "Domna's patronymic, Grigorjevna, tells us her father was Grigory. That he is the Grigory Babakhin who farmed in Nečėnai is likely but not proven.",
-   "conclusion_ru": "Отчество Домны, Григорьевна, говорит, что её отца звали Григорий. Что это Григорий Бабахин, хозяин из Неченая, – похоже на правду, но не доказано."
+   "conclusion_en": "Domna's father, named by the family of her sister. Whether he is the Grigory Babakhin with 47 hectares in 1940 is not proven.",
+   "conclusion_ru": "Отец Домны, его назвала семья её сестры. Он ли тот Григорий Бабахин, у которого в 1940 году было 47 гектаров, не доказано."
   },
   "jacob-george-bukantas": {
    "level": "document",
@@ -1455,6 +1559,74 @@
    ],
    "conclusion_en": "The certificate shows that Zenon was born here in 1942.",
    "conclusion_ru": "Свидетельство показывает, что Зенон родился здесь в 1942 году."
+  },
+  "vaclav-senyut": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Known only from the family's account. His baptism, about 1927, would confirm it and name the parents.",
+   "conclusion_ru": "Известно только из рассказа семьи. Подтвердить может запись о крещении, около 1927 года: в ней должны быть и родители."
+  },
+  "frantsisk-stekh": {
+   "level": "family",
+   "steps": [
+    "fam"
+   ],
+   "conclusion_en": "Known only from the family's account. A photo of the headstone in Kumpyany would settle his name and dates.",
+   "conclusion_ru": "Известно только из рассказа семьи. Имя и годы может уточнить фотография памятника в Кумпянах."
+  },
+  "savva-siblings": {
+   "level": "family",
+   "steps": [
+    "dkn",
+    "gzak"
+   ],
+   "conclusion_en": "Savva's brothers, named by Diana. The cemetery register lists both of them with Zakhary and Tatyana.",
+   "conclusion_ru": "Братья Саввы, их назвала Диана. В реестре кладбища оба записаны вместе с Захарием и Татьяной."
+  },
+  "anna-siblings": {
+   "level": "family",
+   "steps": [
+    "dkn",
+    "nec"
+   ],
+   "conclusion_en": "The family named them, and all four are in the same plot as Timofej and Domna.",
+   "conclusion_ru": "Их назвала семья, и все четверо похоронены на том же участке, что Тимофей и Домна."
+  },
+  "ekaterina-babakhina": {
+   "level": "family",
+   "steps": [
+    "nik"
+   ],
+   "conclusion_en": "Domna's mother, named in the booklet made by her sister's family. A worn Babakhin stone in Nečėnai also appears to name an Ekaterina beside Grigory and Foma.",
+   "conclusion_ru": "Мать Домны, её назвала в буклете семья её сестры. На стёртом камне Бабахиных в Неченае рядом с Григорием и Фомой, видимо, тоже стоит имя Екатерина."
+  },
+  "domna-siblings": {
+   "level": "family",
+   "steps": [
+    "nik"
+   ],
+   "conclusion_en": "Named in the booklet made by their sister's family. That the grave of Aleksey (1902–1947) is this brother's is probable.",
+   "conclusion_ru": "Названы в буклете, который сделала семья их сестры. Что могила Алексея (1902–1947) – этого брата, вероятно, но не доказано."
+  },
+  "evdokia-iosif-nikitin": {
+   "level": "family",
+   "steps": [
+    "nik",
+    "p31"
+   ],
+   "conclusion_en": "That Evdokia was Domna's sister comes from both families. Iosif's application is in the archive.",
+   "conclusion_ru": "Что Евдокия – сестра Домны, говорят обе семьи. Прошение Иосифа нашлось в архиве."
+  },
+  "ananij-konstantinov": {
+   "level": "probable",
+   "steps": [
+    "dkn",
+    "p30"
+   ],
+   "conclusion_en": "He was a close relative of Timofej, but the family does not agree whether brother or cousin. The application proves only that Prokhor's father was called Ananij and that he lived in the same village.",
+   "conclusion_ru": "Близкий родственник Тимофея, но брат или двоюродный – в семье помнят по-разному. Прошение доказывает только то, что отца Прохора звали Анания и что жил он в той же деревне."
   }
  }
 }

@@ -71,6 +71,7 @@
       tabNotes: 'Notes',
       artifactsTitle: 'Artifacts',
       keyFacts: 'Key facts',
+      childLabel: 'child',
       connectedPeople: 'Connected people & leads',
       primarySources: 'Primary sources & archive links',
       noSources: 'No external links attached to this record yet.',
@@ -158,6 +159,7 @@
       tabNotes: 'Заметки',
       artifactsTitle: 'Артефакты',
       keyFacts: 'Ключевые факты',
+      childLabel: 'ребёнок',
       connectedPeople: 'Связанные лица и зацепки',
       primarySources: 'Первоисточники и ссылки',
       noSources: 'Внешние ссылки для этой записи пока не добавлены.',
@@ -765,8 +767,13 @@
       if (!families.has(key)) families.set(key, { parents: parentsOf.get(n.id), children: [] });
       families.get(key).children.push(n.id);
     }
-    // People tied to someone in their own row only by an unproven link stand next to them
-    const besides = visEdges.filter(e => e.kind === 'candidate' && rowOf.get(e.source) === rowOf.get(e.target));
+    // People tied to someone in their own row only by an unproven link stand next to them,
+    // and so does a known brother, sister or spouse who is not an ancestor and has no parents here
+    const isExtra = id => !direct.has(id) && !famKey(id);
+    const known = visEdges
+      .filter(e => (e.kind === 'sibling' || e.kind === 'spouse') && rowOf.get(e.source) === rowOf.get(e.target) && (isExtra(e.source) || isExtra(e.target)))
+      .map(e => (isExtra(e.target) ? e : { ...e, source: e.target, target: e.source }));
+    const besides = visEdges.filter(e => e.kind === 'candidate' && rowOf.get(e.source) === rowOf.get(e.target)).concat(known);
 
     // A block is a set of placed cards plus its left and right edge in every row
     const placed = new Set();
@@ -907,6 +914,11 @@
         d = `M ${sx} ${a.y} V ${a.y - 24 - k * 12} H ${b.x + CARD_W / 2} V ${b.y + CARD_H}`;
       }
       edgeSvg += `<path data-link="${esc(e.source)}" class="ft-ped-link" d="${d}"/>`;
+    }
+    // Known brothers, sisters and spouses placed beside someone: a short solid line
+    for (const e of known) {
+      const a = pos.get(e.source), b = pos.get(e.target);
+      edgeSvg += `<path data-link="${esc(e.source)}" class="ft-ped-link" style="stroke-dasharray:none" d="M ${Math.min(a.x, b.x) + CARD_W} ${a.y + CARD_H / 2} H ${Math.max(a.x, b.x)}"/>`;
     }
     els.pedEdges.innerHTML = edgeSvg;
 
@@ -1490,7 +1502,7 @@
           const peer = state.nodeMap.get(item.peerId);
           if (!peer) return '';
           return `<button type="button" class="ft-rel-btn" data-nid="${esc(peer.id)}">
-            <div><div class="ft-rel-name">${esc(peer.name)}</div><div class="ft-rel-sub">${esc(item.edge.label || item.edge.kind)} · ${esc(peer.dates || '')}</div></div>
+            <div><div class="ft-rel-name">${esc(peer.name)}</div><div class="ft-rel-sub">${esc(item.dir === 'out' && item.edge.kind === 'parent' ? t.childLabel : item.edge.label || item.edge.kind)} · ${esc(peer.dates || '')}</div></div>
             <span style="color:var(--ink-soft)">&rsaquo;</span>
           </button>`;
         }).join('');
